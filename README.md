@@ -1,7 +1,6 @@
 # Big Bird: planning a birding Big Year
 
-Code for the CS 238 (Decision Making under Uncertainty, Stanford) final project by Emmanuel Zheng, Kunal Arora and
-Lawrence Chen. The report is [`report/final_report.pdf`](report/final_report.pdf). A
+Code for the CS 238 (Decision Making under Uncertainty, Stanford) final project by Emmanuel Zheng, Lawrence Chen, and Kunal Arora. The course report is [`report/final_report.pdf`](report/final_report.pdf), and the
 [video demo](https://drive.google.com/file/d/1pZ3aprBo37aZl3zxCTlSPw7focLKzmJ-/view?usp=sharing) shows the website.
 
 A Big Year is an attempt to see as many bird species as possible in one calendar year. Big Bird models it as a
@@ -10,21 +9,6 @@ finite-horizon MDP over the year and plans it by receding horizon at two levels.
 outing among a hub's hotspots. Detection probabilities come from 28 million eBird checklists (2016–2024), and rare-bird
 alerts are tracked as beliefs over whether the bird is still there. In simulations of the held-out year 2025, an average
 birder with $30,000 following Big Bird sees ~563 species.
-
-## Layout
-
-| Folder | What it holds | Report |
-|---|---|---|
-| `bigbird/` | The planner as a library: detection tables (`inputs.py`, `area_tables.py`), outings (`outings.py`), the regional receding-horizon planner (`planner.py`), rare-bird beliefs (`alerts.py`), road times | Sec. 2–4 |
-| `bigbird/continental/` | The continental planner: hubs, stays and trips, prices, the three-pass plan search | Sec. 2.1, 3.2, 4.1 |
-| `bigbird/website/`, `bigbird/wording/` | The local website and every word it shows | Abstract, demo |
-| `bigbird/screens/`, `bigbird/recommend.py` | The same planner screens as plain data and in the terminal | |
-| `pipeline/` | Builds the tables from the eBird Basic Dataset and public price data; the hub catalog (`pipeline/hubs/`) | Sec. 3 |
-| `experiments/` | The simulated Big Years, the baselines (greedy, paced greedy, random, home only, MCTS, ceiling) and the real-checklist replay | Sec. 4.2, 5 |
-| `figures/` | One script per figure in the report, and `make_all.py` | All figures, Table D1 |
-| `report/` | The report, its figures, and the saved results they are drawn from (`report/results/`) | |
-| `deploy/` | The hosted demo for the course staff | |
-| `bigbird/tests/`, `tests/` | Unit tests on a toy world; integration tests on real tables and in a browser | |
 
 ## Quick start
 
@@ -68,7 +52,7 @@ python -m experiments.real_year_lists --help       # real eBird ABA year lists (
 
 All of Big Bird's detection probabilities and rare-bird alerts come from the
 [eBird Basic Dataset](https://science.ebird.org/en/use-ebird-data/download-ebird-data-products) (EBD) of the Cornell Lab
-of Ornithology. eBird's terms let us use the EBD but not redistribute it. To build the tables yourself, take these three steps.
+of Ornithology. eBird's terms let us use the EBD but not redistribute it. To build the tables yourself, take these three steps!
 
 ### 1. Download the EBD
 
