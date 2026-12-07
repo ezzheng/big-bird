@@ -1,0 +1,292 @@
+hub_id,state,city,county
+al-dauphin-island,AL,Mobile,Mobile
+al-jefferson,AL,Birmingham,Jefferson
+al-lee,AL,Auburn,Lee
+al-limestone,AL,Madison,Madison
+al-pickens,AL,,Pickens
+ar-pulaski,AR,Little Rock,Pulaski
+ar-sebastian,AR,Fort Smith,Sebastian
+ar-washington,AR,Fayetteville,Washington
+az-apache,AZ,Show Low,Navajo
+az-chiricahuas,AZ,Sierra Vista,Cochise
+az-flagstaff,AZ,Prescott Valley,Yavapai
+az-grand-canyon,AZ,Flagstaff,Coconino
+az-maricopa,AZ,Phoenix,Maricopa
+az-mohave,AZ,Lake Havasu City,Mohave
+az-organ-pipe,AZ,Tucson,Pima
+az-phoenix,AZ,Phoenix,Maricopa
+az-santa-cruz,AZ,Green Valley,Pima
+az-southeast,AZ,Sierra Vista,Cochise
+az-tucson,AZ,Tucson,Pima
+ca-bay-area,CA,,San Francisco
+ca-butte,CA,Chico,Butte
+ca-coachella-valley,CA,Riverside,Riverside
+ca-eastern-sierra,CA,Mammoth Lakes,Mono
+ca-fresno,CA,Fresno,Fresno
+ca-humboldt,CA,Eureka,Humboldt
+ca-kern-river,CA,Bakersfield,Kern
+ca-los-angeles,CA,Los Angeles,Los Angeles
+ca-marin,CA,San Rafael,Marin
+ca-mendocino,CA,Ukiah,Mendocino
+ca-monterey,CA,Salinas,Monterey
+ca-orange,CA,Anaheim,Orange
+ca-sacramento,CA,Sacramento,Sacramento
+ca-salton-sea,CA,El Centro,Imperial
+ca-san-diego,CA,San Diego,San Diego
+ca-san-joaquin,CA,Stockton,San Joaquin
+ca-san-luis-obispo,CA,San Luis Obispo,San Luis Obispo
+ca-santa-clara,CA,San Jose,Santa Clara
+ca-santa-cruz,CA,Santa Cruz,Santa Cruz
+ca-stanislaus,CA,Modesto,Stanislaus
+ca-ventura,CA,Santa Maria,Santa Barbara
+co-alamosa,CO,Alamosa,Alamosa
+co-baca,CO,,Baca
+co-boulder,CO,Boulder,Boulder
+co-denver,CO,Lakewood,Jefferson
+co-durango,CO,Durango,La Plata
+co-el-paso,CO,Colorado Springs,El Paso
+co-jackson,CO,,Jackson
+co-lake,CO,,Lake
+co-larimer,CO,Fort Collins,Larimer
+co-mesa,CO,Grand Junction,Mesa
+co-northeast,CO,,Yuma
+ct-hartford,CT,,Hartford
+ct-new-haven,CT,,New Haven
+dc-district-of-columbia,DC,,District of Columbia
+de-bombay-hook,DE,Middletown,New Castle
+de-lewes,DE,Milford,Sussex
+fl-alachua,FL,Gainesville,Alachua
+fl-brevard,FL,Palm Bay,Brevard
+fl-dry-tortugas,FL,Key West,Monroe
+fl-everglades,FL,Miami,Miami-Dade
+fl-indian-river,FL,Sebastian,Indian River
+fl-jacksonville,FL,Ponte Vedra Beach,Saint Johns
+fl-key-west,FL,Key West,Monroe
+fl-lee,FL,Cape Coral,Lee
+fl-miami,FL,Miami,Miami-Dade
+fl-orlando,FL,Orlando,Orange
+fl-palm-beach,FL,West Palm Beach,Palm Beach
+fl-pasco,FL,Pebble Creek,Hillsborough
+fl-sarasota,FL,North Port,Sarasota
+fl-tallahassee,FL,Tallahassee,Leon
+fl-tampa,FL,St. Petersburg,Pinellas
+fl-walton,FL,Santa Rosa Beach,Walton
+ga-dekalb,GA,Brookhaven,DeKalb
+ga-glynn,GA,Brunswick,Glynn
+ga-peach,GA,Fort Valley,Peach
+ga-richmond,GA,Augusta,Richmond
+ia-clinton,IA,Clinton,Clinton
+ia-johnson,IA,Iowa City,Johnson
+ia-polk,IA,Des Moines,Polk
+id-bingham,ID,Blackfoot,Bingham
+id-boise,ID,Boise,Ada
+id-jerome,ID,Jerome,Jerome
+id-latah,ID,Moscow,Latah
+il-champaign,IL,Champaign,Champaign
+il-chicago,IL,Chicago,Cook
+il-cook,IL,Chicago,Cook
+il-jackson,IL,Carbondale,Jackson
+il-kane,IL,West Chicago,DuPage
+il-lake,IL,Waukegan,Lake
+il-peoria,IL,Peoria,Peoria
+in-marion,IN,Indianapolis,Marion
+in-monroe,IN,Bloomington,Monroe
+in-vanderburgh,IN,Evansville,Vanderburgh
+in-whitley,IN,Columbia City,Whitley
+ks-barton,KS,Great Bend,Barton
+ks-johnson,KS,Overland Park,Johnson
+ks-shawnee,KS,Topeka,Shawnee
+ks-wichita,KS,Wichita,Sedgwick
+ky-adair,KY,,Adair
+ky-shelby,KY,Middletown,Jefferson
+la-cameron,LA,Lake Charles,Calcasieu
+la-east-baton-rouge,LA,Baton Rouge,East Baton Rouge
+la-new-orleans,LA,New Orleans,Orleans
+la-ouachita,LA,Monroe,Ouachita
+ma-barnstable,MA,Barnstable,Barnstable
+ma-berkshire,MA,Pittsfield,Berkshire
+ma-boston,MA,Lowell,Middlesex
+ma-bristol,MA,New Bedford,Bristol
+ma-cape-cod,MA,Barnstable,Barnstable
+ma-essex,MA,Lynn,Essex
+ma-pioneer-valley,MA,Amherst,Hampshire
+ma-worcester,MA,Worcester,Worcester
+md-baltimore,MD,Riviera Beach,Anne Arundel
+md-delmarva,MD,Ocean Pines,Worcester
+md-garrett,MD,,Garrett
+me-acadia,ME,Ellsworth,Hancock
+me-cumberland,ME,Portland,Cumberland
+me-lincoln,ME,North Bath,Sagadahoc
+mi-alger,MI,,Alger
+mi-bay,MI,Bay City,Bay
+mi-berrien,MI,Niles,Berrien
+mi-calhoun,MI,Battle Creek,Calhoun
+mi-grand-rapids,MI,Grand Rapids,Kent
+mi-grayling,MI,,Crawford
+mi-houghton,MI,Houghton,Houghton
+mi-macomb,MI,Rochester,Oakland
+mi-traverse-city,MI,Traverse City,Grand Traverse
+mi-washtenaw,MI,Ann Arbor,Washtenaw
+mi-wayne,MI,Detroit,Wayne
+mi-whitefish-point,MI,Sault Ste. Marie,Chippewa
+mn-cass,MN,,Cass
+mn-duluth,MN,,St. Louis
+mn-fargo-moorhead,MN,Moorhead,Clay
+mn-fillmore,MN,,Fillmore
+mn-lyon,MN,Marshall,Lyon
+mn-marshall,MN,,Marshall
+mn-minneapolis,MN,Minneapolis,Hennepin
+mn-sherburne,MN,Elk River,Sherburne
+mo-boone,MO,Columbia,Boone
+mo-dunklin,MO,Kennett,Dunklin
+mo-greene,MO,Springfield,Greene
+mo-st-louis,MO,,St. Louis City
+mo-vernon,MO,Nevada,Vernon
+ms-rankin,MS,Pearl,Rankin
+mt-bozeman,MT,Bozeman,Gallatin
+mt-cascade,MT,Great Falls,Cascade
+mt-glacier,MT,Kalispell,Flathead
+mt-missoula,MT,Missoula,Missoula
+mt-yellowstone,MT,Billings,Yellowstone
+nc-asheville,NC,Asheville,Buncombe
+nc-brunswick,NC,Silver Lake,New Hanover
+nc-craven,NC,New Bern,Craven
+nc-forsyth,NC,Oak Ridge,Guilford
+nc-mecklenburg,NC,Charlotte,Mecklenburg
+nc-outer-banks,NC,Kill Devil Hills,Dare
+nc-wake,NC,Raleigh,Wake
+nd-dunn,ND,,Dunn
+nd-prairie-potholes,ND,Jamestown,Stutsman
+ne-keith,NE,,Keith
+ne-platte,NE,Kearney,Buffalo
+ne-sarpy,NE,Ralston,Douglas
+ne-scotts-bluff,NE,Scottsbluff,Scotts Bluff
+nh-strafford,NH,Dover,Strafford
+nj-cape-may,NJ,Ocean City,Cape May
+nj-ocean,NJ,Toms River,Ocean
+nj-somerset,NJ,Bridgewater,Somerset
+nj-sussex,NY,Port Jervis,Orange
+nm-albuquerque,NM,Albuquerque,Bernalillo
+nm-bosque-del-apache,NM,Socorro,Socorro
+nm-carlsbad,NM,Carlsbad,Eddy
+nm-colfax,NM,Taos,Taos
+nm-las-cruces,NM,Las Cruces,Dona Ana
+nm-los-alamos,NM,Santa Fe,Santa Fe
+nm-roosevelt,NM,Portales,Roosevelt
+nv-las-vegas,NV,Las Vegas,Clark
+nv-ruby-mountains,NV,Elko,Elko
+nv-washoe,NV,Reno,Washoe
+ny-adirondacks,NY,North Elba,Essex
+ny-albany,NY,Albany,Albany
+ny-catskills,NY,Kingston,Ulster
+ny-erie,NY,Buffalo,Erie
+ny-livingston,NY,West Henrietta,Monroe
+ny-long-island,NY,Brentwood,Suffolk
+ny-nassau,NY,Brentwood,Suffolk
+ny-new-york-city,NY,Manhattan,New York
+ny-rochester,NY,Rochester,Monroe
+ny-syracuse,NY,Syracuse,Onondaga
+ny-tompkins,NY,Ithaca,Tompkins
+ny-westchester,NY,Yonkers,Westchester
+oh-athens,OH,Athens,Athens
+oh-butler,OH,Hamilton,Butler
+oh-cuyahoga,OH,Cleveland,Cuyahoga
+oh-franklin,OH,Columbus,Franklin
+oh-magee-marsh,OH,Toledo,Lucas
+oh-portage,OH,Solon,Cuyahoga
+oh-sandusky-bay,OH,Sandusky,Erie
+oh-wayne,OH,Wooster,Wayne
+ok-oklahoma-city,OK,Edmond,Oklahoma
+ok-tillman,OK,,Tillman
+ok-tulsa,OK,Tulsa,Tulsa
+or-bend,OR,Bend,Deschutes
+or-benton,OR,Corvallis,Benton
+or-eugene,OR,Eugene,Lane
+or-malheur,OR,,Harney
+or-portland,OR,Portland,Multnomah
+or-rogue-valley,OR,Medford,Jackson
+or-tillamook,OR,Seaside,Clatsop
+or-union,OR,La Grande,Union
+or-wasco,OR,The Dalles,Wasco
+pa-allegheny,PA,Pittsburgh,Allegheny
+pa-carbon,PA,Lehighton,Carbon
+pa-centre,PA,State College,Centre
+pa-delaware,PA,Havertown,Delaware
+pa-erie,PA,Erie,Erie
+pa-franklin,PA,Chambersburg,Franklin
+pa-lancaster,PA,Lancaster,Lancaster
+pa-lycoming,PA,Williamsport,Lycoming
+pa-montgomery,PA,Abington,Montgomery
+pa-york,PA,Steelton,Dauphin
+ri-washington,RI,Jamestown,Newport
+sc-clemson,SC,Easley,Pickens
+sc-colleton,SC,Beaufort,Beaufort
+sc-georgetown,SC,Garden City,Horry
+sc-richland,SC,Columbia,Richland
+sd-black-hills,SD,Rapid City,Pennington
+sd-clay,SD,Vermillion,Clay
+tn-blount,TN,Knoxville,Knox
+tn-davidson,TN,Nashville,Davidson
+tn-hamilton,TN,Chattanooga,Hamilton
+tn-henry,TN,Paris,Henry
+tn-johnson,TN,,Johnson
+tn-shelby,TN,Memphis,Shelby
+tx-angelina,TX,Lufkin,Angelina
+tx-bexar,TX,San Antonio,Bexar
+tx-big-bend,TX,,Jeff Davis
+tx-big-bend-np,TX,Alpine,Brewster
+tx-brazos,TX,College Station,Brazos
+tx-brownsville,TX,Brownsville,Cameron
+tx-coastal-bend,TX,Portland,San Patricio
+tx-coryell,TX,Copperas Cove,Coryell
+tx-dallas,TX,Dallas,Dallas
+tx-galveston,TX,League City,Galveston
+tx-harris,TX,Houston,Harris
+tx-hidalgo,TX,La Feria,Cameron
+tx-lost-maples,TX,Lakehills,Bandera
+tx-marion,TX,,Marion
+tx-midland,TX,Midland,Midland
+tx-palo-duro,TX,Canyon,Randall
+tx-panhandle,TX,Lubbock,Lubbock
+tx-rio-grande,TX,McAllen,Hidalgo
+tx-taylor,TX,Abilene,Taylor
+tx-tom-green,TX,San Angelo,Tom Green
+tx-travis,TX,Austin,Travis
+tx-upper-coast,TX,League City,Galveston
+tx-zapata,TX,Zapata,Zapata
+ut-salt-lake,UT,Salt Lake City,Salt Lake
+ut-wayne,UT,,Wayne
+ut-weber,UT,Ogden,Weber
+ut-zion,UT,Saint George,Washington
+va-albemarle,VA,Hollymead,Albemarle
+va-chesterfield,VA,Richmond,Richmond City
+va-fairfax,VA,Centreville,Fairfax
+va-hampton,VA,Virginia Beach,Virginia Beach City
+va-loudoun,VA,Leesburg,Loudoun
+va-montgomery,VA,Blacksburg,Montgomery
+vt-chittenden,VT,Burlington,Chittenden
+vt-windsor,VT,Hartford,Windsor
+wa-clark,WA,Vancouver,Clark
+wa-coast,WA,Hoquiam,Grays Harbor
+wa-columbia-basin,WA,Ellensburg,Kittitas
+wa-ellensburg,WA,Ellensburg,Kittitas
+wa-okanogan,WA,,Okanogan
+wa-olympic-peninsula,WA,Port Angeles,Clallam
+wa-puget-sound,WA,Olympia,Thurston
+wa-san-juan,WA,,San Juan
+wa-seattle,WA,Seattle,King
+wa-skagit,WA,Stanwood,Snohomish
+wa-spokane,WA,Spokane,Spokane
+wa-tacoma,WA,Tacoma,Pierce
+wa-walla-walla,WA,Finley,Benton
+wi-door,WI,Sturgeon Bay,Door
+wi-dunn,WI,Menomonie,Dunn
+wi-florence,WI,,Florence
+wi-fond-du-lac,WI,Fond du Lac,Fond du Lac
+wi-madison,WI,Madison,Dane
+wi-milwaukee,WI,Milwaukee,Milwaukee
+wi-portage,WI,Stevens Point,Portage
+wy-buffalo,WY,,Johnson
+wy-jackson,WY,Jackson,Teton
+wy-lander,WY,Riverton,Fremont
+wy-yellowstone,WY,Cody,Park

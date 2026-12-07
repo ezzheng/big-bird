@@ -1,0 +1,55 @@
+Big Bird · This week · Mon Nov 10 · Week 45 of 52, Nov 5–11
+Stanford birder (car) · 1 outing a week · Up to 8 h door to door · No money limit
+Year list 170 species
+This week ends Tue Nov 11. The days after it are in next week’s plan.
+
+This week’s outing · Mon Nov 10
+  Presidio—Battery Godfrey → Las Gallinas Valley Sanitary District → Hayward Regional Shoreline
+  7 h 47 min door to door · 3 h 17 min by car · 3 stops of 1 h 30 min
+  About 13 new birds expected · Over 99% chance of at least 1
+  Targets   Mute Swan 85% · Glaucous-winged Gull 75% · Short-billed Gull 65% · Black Turnstone 60%
+            Greater Scaup 60% · Sora 60% · Peregrine Falcon 55%
+  Data      Good data: 130 checklists · Good data: 477 checklists · Good data: 160 checklists
+  Alerts    Bar-tailed Godwit and Least Bittern
+44 new birds expected by Dec 31 with this plan
+
+Alternative outings this week (not valued over the year, the plan above is)
+Most new birds this week
+  Presidio—Battery Godfrey → Las Gallinas Valley Sanitary District → MLK Jr. Regional Shoreline
+  7 h 37 min door to door · 3 h 7 min by car · 3 stops of 1 h 30 min
+  About 13 new birds expected · Over 99% chance of at least 1
+  Targets   Mute Swan 85% · Glaucous-winged Gull 80% · Ridgway's Rail 70% · Greater Scaup 70%
+            Sora 70% · Short-billed Gull 65% · Blue-winged Teal 60%
+  Data      Good data: 130 checklists · Good data: 477 checklists · Good data: 106 checklists
+  Alerts    Least Bittern
+  Can wait  Planned for Nov 12–18 at Presidio—Battery Godfrey
+Short morning
+  Presidio—Battery Godfrey
+  3 h 28 min door to door · 1 h 58 min by car · 1 stop of 1 h 30 min
+  About 6 new birds expected · Over 99% chance of at least 1
+  Targets   Glaucous-winged Gull 60% · Short-billed Gull 55% · Townsend's Warbler 50% · Pine Siskin 50%
+            Peregrine Falcon 40% · Greater Scaup 40% · Sharp-shinned Hawk 35%
+  Data      Good data: 130 checklists
+  Can wait  Planned for Nov 12–18 at Presidio—Battery Godfrey
+
+Rare-bird alerts
+  Bar-tailed Godwit · Hayward Regional Shoreline · Reported Mon Nov 10 · This week, Mon
+  Least Bittern · Las Gallinas Valley Sanitary District · Reported Mon Nov 10 · This week, Mon
+  Black Scoter · Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] · Reported Mon Nov 10 · Planned Nov 12–18
+  Harlequin Duck · Coyote Point County Park · Reported Mon Nov 10 · Not planned
+  Lawrence's Goldfinch · Tilden Regional Park—Vollmer Peak · Last reported Sun Nov 9 · Still there 45% on Mon Nov 10 · Not planned
+  Rusty Blackbird · Fort Mason · Reported Mon Nov 10 · Planned Nov 19–25
+  Yellow-headed Blackbird · Waterbird Regional Preserve/McNabney Marsh · Reported Mon Nov 10 · Not planned
+  Chase card: python -m bigbird.recommend chase --alert NAME
+
+Rest of the year (redone every week, alerts still to come are not in it)
+  Nov 12–18     Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] → Presidio—Battery Godfrey → Hayward Regional Shoreline
+  Nov 19–25     Presidio—Battery Godfrey → Fort Mason → MLK Jr. Regional Shoreline
+  Nov 26–Dec 2  Lake Solano County Park (SOL Co.) → Hayward Regional Shoreline
+  Dec 3–9       Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] → MLK Jr. Regional Shoreline → Hayward Regional Shoreline
+  Dec 10–16     Pacific Commons Linear Park → MLK Jr. Regional Shoreline → Hayward Regional Shoreline
+  Dec 17–23     Clifton Court Forebay → Bethel Island
+  Dec 24–31     Lake Cunningham → Coyote Valley OSP → Hayward Regional Shoreline
+
+Expect fewer: on real 2025 checklists, picked outings found 13–34% fewer new birds than shown.
+Travel times: openrouteservice.org by HeiGIT. Map data © OpenStreetMap contributors

@@ -1,0 +1,2 @@
+planner,mean_species,std_species,standard_error,min_species,max_species,mean_rare_species,mean_trips,mean_hours,mean_money_spent,seconds_per_decision
+MCTS,156.2969,5.1167,0.6396,146.0000,172.0000,1.6875,10.0625,52.1759,297.6616,2.8018

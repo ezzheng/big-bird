@@ -1,0 +1,33 @@
+hub_id,area,location,note
+ak-anchorage,ALASKA,ANCHORAGE,
+ak-kenai,ALASKA,SEWARD,the hub's base is Seward
+ak-homer,ALASKA,HOMER,
+ak-fairbanks,ALASKA,FAIRBANKS,
+ak-denali,ALASKA,DENALI NATIONAL PARK,
+ak-nome,ALASKA,NOME,
+ak-gambell,ALASKA,GAMBELL,
+ak-st-paul,ALASKA,[OTHER],St. Paul is not listed (St. George has the same rate)
+ak-utqiagvik,ALASKA,BARROW,
+ak-adak,ALASKA,ADAK,
+ak-unalaska,ALASKA,DUTCH HARBOR-UNALASKA,
+ak-juneau,ALASKA,JUNEAU,
+hi-oahu,HAWAII,HONOLULU,
+hi-kauai,HAWAII,ISLE OF KAUAI,
+hi-maui,HAWAII,ISLE OF MAUI,the base is upcountry; Kahului by the airport is less
+hi-hawaii,HAWAII,ISLE OF HAWAII: HILO,
+hi-kona,HAWAII,KONA,
+yt-whitehorse,CANADA,"WHITEHORSE, YUKON",
+bc-vancouver,CANADA,VANCOUVER,
+bc-okanagan,CANADA,KELOWNA,
+ab-calgary,CANADA,CALGARY,
+sk-regina,CANADA,"REGINA, SASKATCHEWAN",
+mb-winnipeg,CANADA,WINNIPEG,
+mb-churchill,CANADA,[OTHER],not listed
+on-point-pelee,CANADA,[OTHER],not listed
+on-toronto,CANADA,TORONTO,
+on-algonquin,CANADA,[OTHER],not listed
+qc-montreal,CANADA,MONTREAL,
+qc-tadoussac,CANADA,[OTHER],not listed
+ns-halifax,CANADA,HALIFAX,
+nl-st-johns,CANADA,"ST. JOHN'S, NEWFOUNDLAND",
+pm-saint-pierre,CANADA,[OTHER],"not in the DTMO files; the remote-Canada rate (its gas uses Newfoundland)"

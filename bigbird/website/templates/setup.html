@@ -1,0 +1,83 @@
+{#- My Setup: what lasts all year (where you bird, home, outings from home, money, the year list), saved in
+    data/my_setup.json (bigbird/website/my_setup.py). The calendar is the one place busy and free days are set. Two
+    columns from 1024 px (the section and its purpose on the left, the fields on the right), one on a phone. Each one-line
+    error sits next to its field. The demo birder fills the form without saving. #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% import "changes.html" as changes with context %}
+{% block title %}My Setup{% endblock %}
+{% set uses_map = true %}
+{% block main %}
+{% macro error(field) %}{% if errors[field] %}<p class="error" id="{{ field }}-error">{{ errors[field] }}</p>{% endif %}{% endmacro %}
+<section class="hero"><h1>My Setup</h1>
+{% set intro = w.setup_intro(first_run) %}{% if intro %}<p>{{ intro }}</p>{% endif %}
+{% if demo %}<p class="notice">{{ w.demo_loaded() }}</p>{% endif %}
+{% if errors %}<p class="error" role="alert">{{ w.not_saved(errors|length) }}</p>{% endif %}
+{% if errors.profile %}<p class="error">{{ errors.profile }}</p>{% endif %}
+</section>
+<form method="post" action="{{ url_for('setup') }}" class="saving keep-place{% if dirty %} dirty{% endif %}" enctype="multipart/form-data">{{ stamp() }}
+<section class="form-section"><div class="about"><h2>Where you bird</h2><p>{{ w.section_purpose("where") }}</p></div><div>
+<fieldset class="field where-choice"><legend>Plan your year for{{ parts.info("where_you_bird") }}</legend>
+<div class="choice-row"><label class="choice"><input type="radio" name="where_you_bird" value="home"{% if values.where_you_bird != "trips" %} checked{% endif %}> Home area only</label>
+<label class="choice"><input type="radio" name="where_you_bird" value="trips"{% if values.where_you_bird == "trips" %} checked{% endif %}{% if trips.reason %} disabled{% endif %}> Home area and trips</label></div>
+{% if trips.reason %}<p class="hint">{{ w.trips_later(trips.reason) }}</p>{% elif trips.no_home %}<p class="hint">{{ w.trips_from_any_area() }}</p>{% else %}<p class="hint">{{ w.where_hint(plan_seconds()) }}</p>{% endif %}</fieldset>
+{% if not trips.reason %}<div class="trip-options"{% if values.where_you_bird != "trips" %} hidden{% endif %}>
+<fieldset class="field"><legend>Where trips can go</legend>
+<div class="choice-row"><label class="choice"><input type="radio" name="trip_regions_mode" value="all"{% if values.trip_regions is none %} checked{% endif %}> All of the ABA Area</label><label class="choice"><input type="radio" name="trip_regions_mode" value="pick"{% if values.trip_regions is not none %} checked{% endif %}> The states and provinces I pick</label></div>
+<div class="region-pick"{% if values.trip_regions is none %} hidden{% endif %}>{% for code in trips.regions %}<label class="choice"><input type="checkbox" name="trip_regions" value="{{ code }}"{% if values.trip_regions and code in values.trip_regions %} checked{% endif %}> {{ w.region_name(code) }}</label>{% endfor %}</div>
+{{ error("trip_regions") }}</fieldset>
+<fieldset class="field"><legend>Getting there{{ parts.info("getting_there") }}</legend><div>{% for mode, name in [("car", "Drive"), ("plane", "Fly")] %}<label class="choice"><input type="checkbox" name="trip_modes" value="{{ mode }}"{% if mode in values.trip_modes %} checked{% endif %}> {{ name }}</label>{% endfor %}</div>{{ error("trip_modes") }}</fieldset>
+<div class="field-row"><div class="field"><label for="min_trip_days">Shortest trip{{ parts.info("shortest_trip") }}</label>{{ parts.select("min_trip_days", w.trip_length_options(shortest_trip_choices), values.min_trip_days if values.min_trip_days is not none else "") }}{{ error("min_trip_days") }}</div>
+<div class="field"><label for="max_trip_days">Longest trip{{ parts.info("longest_trip") }}</label>{{ parts.select("max_trip_days", w.trip_length_options(trip_length_choices), values.max_trip_days if values.max_trip_days is not none else "") }}{{ error("max_trip_days") }}</div></div>
+<div class="field-row"><div class="field"><label for="max_trips">Trips in the year, at most{{ parts.info("max_trips") }}</label>{{ parts.select("max_trips", w.trips_options(trips_choices), values.max_trips if values.max_trips is not none else "") }}{% if planned_trips is not none %}<p class="hint">{{ w.trips_planned(planned_trips) }}</p>{% endif %}{{ error("max_trips") }}</div></div>
+<p class="trip-day">{{ w.trip_day_line(trip_day[0], trip_day[1]) }}</p><p class="hint">{{ w.trip_day_hint() }}</p>
+</div>{% endif %}
+</div></section>
+<section class="form-section"><div class="about"><h2>Home</h2><p>{{ w.section_purpose("home") }}{{ parts.info("home_areas") }}</p></div><div>
+<div id="home-map" class="map home-map js-only" role="img" aria-label="Map: click to set your home"></div>
+<div class="inline home-actions js-only"><button type="button" class="btn ghost" id="use-location" data-finding="{{ w.finding_location() }}" data-set="{{ w.location_set() }}" data-denied="{{ w.location_denied() }}" data-unavailable="{{ w.location_unavailable() }}" data-timeout="{{ w.location_timeout() }}" data-insecure="{{ w.location_insecure() }}">Use my location</button><span class="hint" id="location-state" aria-live="polite">{{ w.home_hint() }}</span></div>
+<details class="more" id="coordinates"><summary>Latitude and longitude</summary><div class="inline">
+<label class="coord">Latitude <input class="input short" name="home_latitude" id="home_latitude" inputmode="decimal" value="{{ values.home_latitude if values.home_latitude is not none else '' }}"{% if errors.home %} aria-invalid="true" aria-describedby="home-error"{% endif %}></label>
+<label class="coord">Longitude <input class="input short" name="home_longitude" id="home_longitude" inputmode="decimal" value="{{ values.home_longitude if values.home_longitude is not none else '' }}"></label></div>
+<p class="hint">{{ w.home_coordinates_hint() }}</p></details>
+{{ error("home") }}
+{% if home_line %}<p class="home-area-line">{{ home_line }}</p>{% endif %}
+</div></section>
+<section class="form-section"><div class="about"><h2>Outings from home</h2><p>{{ w.section_purpose("outings") }}</p></div><div>
+<div class="field-row"><fieldset class="field"><legend>Default outings a week{{ parts.info("default_outings") }}</legend><div>{% for n in range(1, most_outings + 1) %}<label class="choice"><input type="radio" name="outings_per_week" value="{{ n }}"{% if values.outings_per_week|string == n|string %} checked{% endif %}> {{ n }}</label>{% endfor %}</div><p class="hint">{{ w.outings_hint() }}</p></fieldset>
+<div class="field"><label for="outing_hours_limit">Default hours per outing{{ parts.info("default_hours") }}</label>{{ parts.select("outing_hours_limit", w.hours_options(hours_choices), values.outing_hours_limit) }}<p class="hint">{{ w.hours_hint() }}</p>{{ error("outing_hours_limit") }}</div></div>
+<fieldset class="field"><legend>{{ w.near_home_travel_label() }}</legend><div>{% for mode, name in [("car", "Car"), ("bike", "Bike")] %}<label class="choice"><input type="radio" name="travel_mode" value="{{ mode }}"{% if values.travel_mode == mode %} checked{% endif %}> {{ name }}</label>{% endfor %}</div></fieldset>
+<div class="field-row"><div class="field"><label for="hours_birding_per_visit">Hours at each stop</label>{{ parts.select("hours_birding_per_visit", w.hours_options(stop_hours_choices), values.hours_birding_per_visit) }}</div>
+<div class="field"><label for="max_stops_per_outing">Stops per outing, at most</label>{{ parts.select("max_stops_per_outing", [(1, "1"), (2, "2"), (3, "3")], values.max_stops_per_outing) }}</div></div>
+</div></section>
+<section class="form-section" id="calendar"><div class="about"><h2>{{ w.calendar_label() }}</h2><p>{{ w.calendar_purpose() }}</p></div><div>
+{{ changes.calendar(cal, parts.info("availability")) }}
+</div></section>
+{#- the money's label and purpose follow Where you bird as it is ticked, not only as saved (forms.js:
+    data-home, data-trips) #}
+<section class="form-section"><div class="about"><h2>Money</h2><p data-home="{{ w.section_purpose('money') }}" data-trips="{{ w.section_purpose('money_trips') }}">{{ w.section_purpose("money_trips" if values.where_you_bird == "trips" else "money") }}</p></div><div>
+<fieldset class="field"><legend><span data-home="{{ w.money_label('home') }}" data-trips="{{ w.money_label('trips') }}">{{ w.money_label(values.where_you_bird) }}</span>{{ parts.info("money_costs", w.cost_info(costs)) }}</legend>
+<div class="inline money-row"><label class="choice"><input type="radio" name="money" value="none"{% if values.money_left is none %} checked{% endif %}> No limit</label>
+<span class="money-up"><label class="choice money-limit"><input type="radio" name="money" value="limit"{% if values.money_left is not none %} checked{% endif %}> Up to $</label><input class="input short" name="money_left" id="money_left" inputmode="decimal" aria-label="Dollars left" value="{{ w.plain_number(values.money_left) }}"{% if errors.money_left %} aria-invalid="true" aria-describedby="money_left-error"{% endif %}></span></div>
+{#- no plan-spends line here (Year and the trip page say it); money under the booked trips is said at the
+    field #}
+{% if not first_run and values.where_you_bird == "trips" and values.money_left is not none %}{% set booked = booked_money_now() %}{% if booked and values.money_left < booked %}<p class="warn" id="money-booked">{{ w.money_under_booked(booked)|links }}</p>{% endif %}{% endif %}{{ error("money_left") }}</fieldset>
+</div></section>
+<section class="form-section"><div class="about"><h2>Year list</h2><p>{{ w.section_purpose("year_list") }}</p></div><div>
+{% if message %}<p class="notice">{{ w.import_message(message) }}</p>{% endif %}
+{#- a saved name no species of the checklist matches: offered ticked, so it can be unticked #}
+{% if unknown %}<p class="warn">{{ w.unknown_names(unknown) }}</p>
+<div class="choice-row unknown-names">{% for name in unknown %}<label class="choice"><input type="checkbox" name="species_seen" value="{{ name }}" checked> {{ name }}</label>{% endfor %}</div>{% endif %}
+{{ parts.picker("species_seen", "checkbox", species, values.year_list, "year_list", "Your year list", "species", wide=True) }}
+<details class="more" id="import"><summary>Import from eBird</summary><div class="field import">
+<label for="ebird_file">Your eBird data (CSV)</label><input class="input" type="file" id="ebird_file" name="ebird_file" accept=".csv,text/csv">
+<p class="hint">{{ w.import_hint() }}</p>
+<div><button class="btn ghost" type="submit" name="action" value="import">{{ w.import_file_button() }}</button></div></div></details>
+</div></section>
+<div class="form-end">{{ parts.save_row(w.save_setup(), saved, dirty) }}</div>
+</form>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='calendar.js') }}"></script>
+<script>addEventListener("DOMContentLoaded", function () { pickHome("home-map", "home_latitude", "home_longitude", {{ [values.home_latitude, values.home_longitude]|tojson }}, {{ default_home|list|tojson }}, "use-location", "location-state"); });</script>   {#- after the deferred map scripts #}
+{% endblock %}

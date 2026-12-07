@@ -1,0 +1,46 @@
+Big Bird · This week · Mon Nov 10 · Week 45 of 52, Nov 5–11
+Stanford birder (bike) · 1 outing a week · Up to 8 h door to door · No money limit
+Year list 170 species
+This week ends Tue Nov 11. The days after it are in next week’s plan.
+
+This week’s outing · Mon Nov 10
+  Palo Alto Baylands → Ardenwood Farm → Coyote Hills Regional Park
+  7 h 32 min door to door · 3 h 2 min by bike · 3 stops of 1 h 30 min
+  About 4 new birds expected · Over 99% chance of at least 1
+  Targets   Townsend's Warbler 45% · Bonaparte's Gull 35% · Sora 35% · Peregrine Falcon 30%
+            Virginia Rail 25% · Red-breasted Sapsucker 20% · Ridgway's Rail 20%
+  Data      Good data: 266 checklists · Fair data: 45 checklists · Good data: 327 checklists
+24 new birds expected by Dec 31 with this plan
+
+Alternative outings this week (not valued over the year, the plan above is)
+Most new birds this week
+  Pearson-Arastradero Preserve → Nob Hill Pond → Foster City Shell Bar
+  7 h 54 min door to door · 3 h 24 min by bike · 3 stops of 1 h 30 min
+  About 4 new birds expected · Over 99% chance of at least 1
+  Targets   Black Turnstone 55% · Short-billed Dowitcher 40% · Eurasian Wigeon 35% · Glaucous-winged Gull 35%
+            Ruddy Turnstone 30% · Surfbird 30% · Ring-necked Duck 25%
+  Data      Good data: 64 checklists · Good data: 87 checklists · Good data: 85 checklists
+  Can wait  Planned for Dec 10–16 at Pearson-Arastradero Preserve
+Short morning
+  Palo Alto Baylands → Stanford University—campus
+  3 h 57 min door to door · 57 min by bike · 2 stops of 1 h 30 min
+  About 2 new birds expected · 90% chance of at least 1
+  Targets   Bonaparte's Gull 25% · Peregrine Falcon 20% · Ridgway's Rail 20% · White-throated Swift 15%
+  Data      Good data: 266 checklists · Good data: 55 checklists
+  Can wait  Planned for Nov 12–18 at Palo Alto Baylands
+
+Rare-bird alerts
+  Out of reach: Bar-tailed Godwit, Black Scoter, Harlequin Duck, Lawrence's Goldfinch, Least Bittern, Rusty Blackbird and Yellow-headed Blackbird
+  Chase card: python -m bigbird.recommend chase --alert NAME
+
+Rest of the year (redone every week, alerts still to come are not in it)
+  Nov 12–18     Palo Alto Baylands → Ardenwood Farm → Coyote Hills Regional Park
+  Nov 19–25     Palo Alto Baylands → Ardenwood Farm → Coyote Hills Regional Park
+  Nov 26–Dec 2  Palo Alto Baylands → Ardenwood Farm → Coyote Hills Regional Park
+  Dec 3–9       Palo Alto Baylands → Ardenwood Farm → Coyote Hills Regional Park
+  Dec 10–16     Palo Alto Baylands → Pearson-Arastradero Preserve → Windy Hill OSP
+  Dec 17–23     Nob Hill Pond → Foster City Shell Bar → Filoli Estate
+  Dec 24–31     Pearson-Arastradero Preserve → Nob Hill Pond → Foster City Shell Bar
+
+Expect fewer: on real 2025 checklists, picked outings found 13–34% fewer new birds than shown.
+Travel times: openrouteservice.org by HeiGIT. Map data © OpenStreetMap contributors

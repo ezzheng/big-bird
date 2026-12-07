@@ -1,0 +1,3 @@
+planner,reference,mean_difference,standard_error,fraction_of_years_better,fraction_of_years_worse
+Greedy,Receding horizon,-4.1094,0.9044,0.2344,0.6875
+Paced greedy,Receding horizon,-4.1094,0.9044,0.2344,0.6875

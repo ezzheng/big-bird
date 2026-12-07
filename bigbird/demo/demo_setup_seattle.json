@@ -1,0 +1,33 @@
+{
+  "profile": {
+    "home_latitude": 47.6112,
+    "home_longitude": -122.3371,
+    "travel_mode": "car",
+    "outing_hours_limit": 8,
+    "hours_birding_per_visit": 1.5,
+    "max_stops_per_outing": 3,
+    "max_distance_from_home_km": null,
+    "outings_per_week": 1
+  },
+  "money_left": 8000.0,
+  "situation": {
+    "species_seen": [],
+    "alerts": []
+  },
+  "week_start": null,
+  "today": null,
+  "dismissed_alerts": [],
+  "where_you_bird": "trips",
+  "trips": {
+    "regions": null,
+    "modes": [
+      "car",
+      "plane"
+    ],
+    "max_days": 7,
+    "max_trips": 5
+  },
+  "trip_log": [],
+  "expenses": [],
+  "year_plan": null
+}

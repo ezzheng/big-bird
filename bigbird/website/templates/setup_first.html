@@ -1,0 +1,10 @@
+{#- Before anything is set up: every page but My Setup shows this one calm state, never a demo or a
+    broken page. #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% block title %}Set up Big Bird first{% endblock %}
+{% block main %}
+<section class="hero empty"><h1>{{ w.setup_first()[0] }}</h1>
+<p>{{ w.setup_first()[1] }}</p>
+{{ parts.setup_buttons() }}</section>
+{% endblock %}

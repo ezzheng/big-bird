@@ -1,0 +1,107 @@
+hub,region,dollars_per_gallon,series,match
+ak-anchorage,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-kenai,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-homer,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-fairbanks,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-denali,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-nome,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-gambell,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-st-paul,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-utqiagvik,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-adak,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-unalaska,US-AK,3.928,West Coast (PADD 5) Except California,rough
+ak-juneau,US-AK,3.928,West Coast (PADD 5) Except California,rough
+yt-whitehorse,CA-YT,4.886,"Whitehorse, Yukon",Canadian city
+hi-oahu,US-HI,3.928,West Coast (PADD 5) Except California,rough
+hi-kauai,US-HI,3.928,West Coast (PADD 5) Except California,rough
+hi-maui,US-HI,3.928,West Coast (PADD 5) Except California,rough
+hi-hawaii,US-HI,3.928,West Coast (PADD 5) Except California,rough
+hi-kona,US-HI,3.928,West Coast (PADD 5) Except California,rough
+bc-vancouver,CA-BC,4.953,"Vancouver, British Columbia + Victoria, British Columbia",Canadian city
+bc-okanagan,CA-BC,4.953,"Vancouver, British Columbia + Victoria, British Columbia",Canadian city
+ab-calgary,CA-AB,3.796,"Calgary, Alberta + Edmonton, Alberta",Canadian city
+sk-regina,CA-SK,4.057,"Regina, Saskatchewan + Saskatoon, Saskatchewan",Canadian city
+mb-winnipeg,CA-MB,3.921,"Winnipeg, Manitoba",Canadian city
+mb-churchill,CA-MB,3.921,"Winnipeg, Manitoba",Canadian city
+on-point-pelee,CA-ON,4.148,"Toronto, Ontario",Canadian city
+on-toronto,CA-ON,4.148,"Toronto, Ontario",Canadian city
+on-algonquin,CA-ON,4.148,"Toronto, Ontario",Canadian city
+qc-montreal,CA-QC,4.513,"Montréal, Quebec + Québec, Quebec",Canadian city
+qc-tadoussac,CA-QC,4.513,"Montréal, Quebec + Québec, Quebec",Canadian city
+ns-halifax,CA-NS,4.353,"Halifax, Nova Scotia",Canadian city
+nl-st-johns,CA-NL,4.6,"St. John's, Newfoundland and Labrador",Canadian city
+pm-saint-pierre,PM,4.6,"St. John's, Newfoundland and Labrador",rough
+wa-seattle,US-WA,4.217,Washington,state series
+wa-coast,US-WA,4.217,Washington,state series
+wa-okanogan,US-WA,4.217,Washington,state series
+or-portland,US-OR,3.928,West Coast (PADD 5) Except California,regional series
+or-coast,US-OR,3.928,West Coast (PADD 5) Except California,regional series
+or-malheur,US-OR,3.928,West Coast (PADD 5) Except California,regional series
+or-klamath,US-OR,3.928,West Coast (PADD 5) Except California,regional series
+ca-humboldt,US-CA,4.569,California,state series
+ca-sacramento,US-CA,4.569,California,state series
+ca-bay-area,US-CA,4.569,California,state series
+ca-monterey,US-CA,4.569,California,state series
+ca-eastern-sierra,US-CA,4.569,California,state series
+ca-kern,US-CA,4.569,California,state series
+ca-ventura,US-CA,4.569,California,state series
+ca-los-angeles,US-CA,4.569,California,state series
+ca-san-diego,US-CA,4.569,California,state series
+ca-salton-sea,US-CA,4.569,California,state series
+nv-las-vegas,US-NV,3.928,West Coast (PADD 5) Except California,regional series
+az-phoenix,US-AZ,3.928,West Coast (PADD 5) Except California,regional series
+az-tucson,US-AZ,3.928,West Coast (PADD 5) Except California,regional series
+az-southeast,US-AZ,3.928,West Coast (PADD 5) Except California,regional series
+az-flagstaff,US-AZ,3.928,West Coast (PADD 5) Except California,regional series
+ut-salt-lake,US-UT,3.264,Rocky Mountain,regional series
+ut-southwest,US-UT,3.264,Rocky Mountain,regional series
+nm-albuquerque,US-NM,2.885,Gulf Coast,regional series
+nm-southwest,US-NM,2.885,Gulf Coast,regional series
+tx-el-paso,US-TX,2.86,Texas,state series
+tx-big-bend,US-TX,2.86,Texas,state series
+tx-hill-country,US-TX,2.86,Texas,state series
+tx-rio-grande,US-TX,2.86,Texas,state series
+tx-brownsville,US-TX,2.86,Texas,state series
+tx-coastal-bend,US-TX,2.86,Texas,state series
+tx-upper-coast,US-TX,2.86,Texas,state series
+tx-panhandle,US-TX,2.86,Texas,state series
+ok-oklahoma-city,US-OK,3.157,Midwest,regional series
+ks-wichita,US-KS,3.157,Midwest,regional series
+ne-platte,US-NE,3.157,Midwest,regional series
+co-denver,US-CO,3.148,Colorado,state series
+co-gunnison,US-CO,3.148,Colorado,state series
+co-northeast,US-CO,3.148,Colorado,state series
+wy-jackson,US-WY,3.264,Rocky Mountain,regional series
+mt-bozeman,US-MT,3.264,Rocky Mountain,regional series
+mt-glacier,US-MT,3.264,Rocky Mountain,regional series
+id-boise,US-ID,3.264,Rocky Mountain,regional series
+sd-black-hills,US-SD,3.157,Midwest,regional series
+nd-prairie-potholes,US-ND,3.157,Midwest,regional series
+mn-minneapolis,US-MN,3.157,Minnesota,state series
+mn-duluth,US-MN,3.157,Minnesota,state series
+il-chicago,US-IL,3.157,Midwest,regional series
+mo-st-louis,US-MO,3.157,Midwest,regional series
+mi-grayling,US-MI,3.157,Midwest,regional series
+mi-whitefish-point,US-MI,3.157,Midwest,regional series
+oh-magee-marsh,US-OH,3.161,Ohio,state series
+ny-adirondacks,US-NY,3.302,New York,state series
+ny-new-york-city,US-NY,3.302,New York,state series
+nj-cape-may,US-NJ,3.345,Central Atlantic (PADD 1B),regional series
+md-delmarva,US-MD,3.345,Central Atlantic (PADD 1B),regional series
+ma-boston,US-MA,3.217,Massachusetts,state series
+ma-cape-cod,US-MA,3.217,Massachusetts,state series
+nh-white-mountains,US-NH,3.234,New England (PADD 1A),regional series
+me-acadia,US-ME,3.234,New England (PADD 1A),regional series
+nc-outer-banks,US-NC,3.104,Lower Atlantic (PADD 1C),regional series
+nc-asheville,US-NC,3.104,Lower Atlantic (PADD 1C),regional series
+ga-savannah,US-GA,3.104,Lower Atlantic (PADD 1C),regional series
+fl-tallahassee,US-FL,3.177,Florida,state series
+fl-orlando,US-FL,3.177,Florida,state series
+fl-tampa,US-FL,3.177,Florida,state series
+fl-miami,US-FL,3.177,Florida,state series
+fl-everglades,US-FL,3.177,Florida,state series
+fl-key-west,US-FL,3.177,Florida,state series
+fl-dry-tortugas,US-FL,3.177,Florida,state series
+al-dauphin-island,US-AL,2.885,Gulf Coast,regional series
+la-new-orleans,US-LA,2.885,Gulf Coast,regional series
+la-cameron,US-LA,2.885,Gulf Coast,regional series

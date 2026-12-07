@@ -1,0 +1,3683 @@
+{
+ "_about": "The ABA Area hubs (made by pipeline/hubs/make_catalog.py). A hotspot belongs to the nearest hub base within radius_km. Bases were placed by greedy maximum coverage at 100 km; the pinned hubs (pipeline/hubs/hub_layout.py PINNED) are kept as they were. fly_only: no road access (islands, bush Alaska). access_cost_dollars: an extra cost per visit, ASSUMED placeholders used only without price tables (prices/access_costs.csv replaces them). boat_from / boat_hours: the hub is reached by boat from that hub.",
+ "radius_km": 150,
+ "hubs": [
+  {
+   "id": "ab-calgary",
+   "name": "Calgary and the Alberta Foothills",
+   "latitude": 50.98,
+   "longitude": -114.05,
+   "airport": "YYC",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ab-canmore",
+   "name": "Canmore, AB",
+   "latitude": 51.08,
+   "longitude": -115.78,
+   "airport": "YYC",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ab-edmonton",
+   "name": "Edmonton, AB",
+   "latitude": 53.52,
+   "longitude": -113.48,
+   "airport": "YEG",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ab-lethbridge",
+   "name": "Lethbridge, AB",
+   "latitude": 49.68,
+   "longitude": -112.86,
+   "airport": "YQL",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ab-medicine-hat",
+   "name": "Medicine Hat, AB",
+   "latitude": 50.03,
+   "longitude": -110.72,
+   "airport": "YXH",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ab-red-deer",
+   "name": "Red Deer, AB",
+   "latitude": 52.16,
+   "longitude": -113.53,
+   "airport": "YYC",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-abbotsford",
+   "name": "Abbotsford, BC",
+   "latitude": 49.13,
+   "longitude": -121.94,
+   "airport": "YXX",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-courtenay",
+   "name": "Courtenay, BC",
+   "latitude": 49.51,
+   "longitude": -124.75,
+   "airport": "YQQ",
+   "region": "CA-BC",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "boat_from": "bc-vancouver",
+   "boat_hours": 3.0
+  },
+  {
+   "id": "bc-creston",
+   "name": "Creston Valley, BC",
+   "latitude": 49.27,
+   "longitude": -116.66,
+   "airport": "YCG",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-kamloops",
+   "name": "Kamloops, BC",
+   "latitude": 50.65,
+   "longitude": -120.36,
+   "airport": "YKA",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-okanagan",
+   "name": "Okanagan Valley",
+   "latitude": 49.87,
+   "longitude": -119.48,
+   "airport": "YLW",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-prince-george",
+   "name": "Prince George, BC",
+   "latitude": 53.92,
+   "longitude": -122.72,
+   "airport": "YXS",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-revelstoke",
+   "name": "Revelstoke, BC",
+   "latitude": 50.52,
+   "longitude": -117.9,
+   "airport": "YLW",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-vancouver",
+   "name": "Vancouver and the Fraser Delta",
+   "latitude": 49.26,
+   "longitude": -123.15,
+   "airport": "YVR",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-victoria",
+   "name": "Victoria, BC",
+   "latitude": 48.45,
+   "longitude": -123.37,
+   "airport": "YYJ",
+   "region": "CA-BC",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "boat_from": "bc-vancouver",
+   "boat_hours": 3.0
+  },
+  {
+   "id": "bc-williams-lake",
+   "name": "Williams Lake, BC",
+   "latitude": 51.74,
+   "longitude": -121.37,
+   "airport": "YWL",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mb-churchill",
+   "name": "Churchill, Manitoba",
+   "latitude": 58.77,
+   "longitude": -94.17,
+   "airport": "YYQ",
+   "region": "CA-MB",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "mb-winnipeg",
+   "name": "Winnipeg and Southern Manitoba",
+   "latitude": 49.91,
+   "longitude": -97.13,
+   "airport": "YWG",
+   "region": "CA-MB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nb-eastern-charlotte",
+   "name": "Eastern Charlotte, NB",
+   "latitude": 44.9,
+   "longitude": -66.78,
+   "airport": "YSJ",
+   "region": "CA-NB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nb-moncton",
+   "name": "Moncton, NB",
+   "latitude": 46.08,
+   "longitude": -64.79,
+   "airport": "YQM",
+   "region": "CA-NB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nl-st-johns",
+   "name": "St. John's, Newfoundland",
+   "latitude": 47.56,
+   "longitude": -52.71,
+   "airport": "YYT",
+   "region": "CA-NL",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nl-stephenville",
+   "name": "Stephenville, NL",
+   "latitude": 48.68,
+   "longitude": -58.17,
+   "airport": "YDF",
+   "region": "CA-NL",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nl-strait-of-belle-isle",
+   "name": "Strait of Belle Isle (Flower's Cove and Forteau), NL",
+   "latitude": 51.31,
+   "longitude": -56.72,
+   "airport": "YBX",
+   "region": "CA-NL",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ns-halifax",
+   "name": "Halifax, Nova Scotia",
+   "latitude": 44.7,
+   "longitude": -63.87,
+   "airport": "YHZ",
+   "region": "CA-NS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ns-new-glasgow",
+   "name": "New Glasgow, NS",
+   "latitude": 45.74,
+   "longitude": -62.69,
+   "airport": "YHZ",
+   "region": "CA-NS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ns-sydney",
+   "name": "Sydney, NS",
+   "latitude": 46.21,
+   "longitude": -60.25,
+   "airport": "YQY",
+   "region": "CA-NS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ns-yarmouth",
+   "name": "Yarmouth and Cape Sable Island, NS",
+   "latitude": 43.74,
+   "longitude": -65.86,
+   "airport": "YHZ",
+   "region": "CA-NS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-algonquin",
+   "name": "Algonquin Park",
+   "latitude": 45.58,
+   "longitude": -78.38,
+   "airport": "YYB",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-hamilton",
+   "name": "Hamilton and Toronto, ON",
+   "latitude": 43.28,
+   "longitude": -79.84,
+   "airport": "YHM",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-kingston",
+   "name": "Kingston, ON",
+   "latitude": 44.22,
+   "longitude": -76.6,
+   "airport": "YOW",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-kitchener",
+   "name": "Kitchener, ON",
+   "latitude": 43.42,
+   "longitude": -80.4,
+   "airport": "YKF",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-london",
+   "name": "London, ON",
+   "latitude": 42.99,
+   "longitude": -81.28,
+   "airport": "YXU",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-long-point",
+   "name": "Long Point (Norfolk County), ON",
+   "latitude": 42.62,
+   "longitude": -80.45,
+   "airport": "YHM",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-markham",
+   "name": "Markham, ON",
+   "latitude": 43.86,
+   "longitude": -78.98,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-orillia",
+   "name": "Orillia, ON",
+   "latitude": 44.72,
+   "longitude": -79.65,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-ottawa",
+   "name": "Ottawa, ON",
+   "latitude": 45.37,
+   "longitude": -75.78,
+   "airport": "YOW",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-owen-sound",
+   "name": "Owen Sound and the Bruce, ON",
+   "latitude": 44.71,
+   "longitude": -81.27,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-peterborough",
+   "name": "Peterborough, ON",
+   "latitude": 44.28,
+   "longitude": -78.28,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-point-pelee",
+   "name": "Point Pelee and Lake Erie North Shore",
+   "latitude": 42.05,
+   "longitude": -82.49,
+   "airport": "YQG",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-sudbury",
+   "name": "Sudbury, ON",
+   "latitude": 46.48,
+   "longitude": -80.89,
+   "airport": "YSB",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-thunder-bay",
+   "name": "Thunder Bay, ON",
+   "latitude": 48.18,
+   "longitude": -89.59,
+   "airport": "YQT",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-toronto",
+   "name": "Toronto",
+   "latitude": 43.63,
+   "longitude": -79.48,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-chandler",
+   "name": "Chandler, QC",
+   "latitude": 48.34,
+   "longitude": -64.7,
+   "airport": "YGP",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-coaticook",
+   "name": "Coaticook, QC",
+   "latitude": 45.08,
+   "longitude": -71.65,
+   "airport": "YUL",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-mont-tremblant",
+   "name": "Mont-Tremblant, QC",
+   "latitude": 46.25,
+   "longitude": -74.66,
+   "airport": "YUL",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-montreal",
+   "name": "Montreal",
+   "latitude": 45.53,
+   "longitude": -73.76,
+   "airport": "YUL",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-quebec",
+   "name": "Québec, QC",
+   "latitude": 46.83,
+   "longitude": -71.21,
+   "airport": "YQB",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-rimouski",
+   "name": "Rimouski, QC",
+   "latitude": 48.53,
+   "longitude": -68.44,
+   "airport": "YYY",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-rouyn-noranda",
+   "name": "Rouyn-Noranda, QC",
+   "latitude": 48.24,
+   "longitude": -79.01,
+   "airport": "YUY",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-saguenay",
+   "name": "Saguenay, QC",
+   "latitude": 48.43,
+   "longitude": -71.19,
+   "airport": "YBG",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-saint-jean-sur-richelieu",
+   "name": "Saint-Jean-sur-Richelieu, QC",
+   "latitude": 45.29,
+   "longitude": -72.97,
+   "airport": "YUL",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-tadoussac",
+   "name": "Tadoussac and the North Shore",
+   "latitude": 48.14,
+   "longitude": -69.72,
+   "airport": "YQB",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-trois-rivieres",
+   "name": "Trois-Rivières, QC",
+   "latitude": 46.17,
+   "longitude": -72.68,
+   "airport": "YUL",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sk-regina",
+   "name": "Southern Saskatchewan Grasslands",
+   "latitude": 50.45,
+   "longitude": -104.63,
+   "airport": "YQR",
+   "region": "CA-SK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sk-saskatoon",
+   "name": "Saskatoon, SK",
+   "latitude": 52.12,
+   "longitude": -106.64,
+   "airport": "YXE",
+   "region": "CA-SK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "yt-whitehorse",
+   "name": "Whitehorse, Yukon",
+   "latitude": 60.65,
+   "longitude": -134.98,
+   "airport": "YXY",
+   "region": "CA-YT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pm-saint-pierre",
+   "name": "Saint-Pierre and Miquelon",
+   "latitude": 46.78,
+   "longitude": -56.18,
+   "airport": "FSP",
+   "region": "PM",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-adak",
+   "name": "Adak, Aleutians",
+   "latitude": 51.88,
+   "longitude": -176.66,
+   "airport": "ADK",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-anchorage",
+   "name": "Anchorage",
+   "latitude": 61.22,
+   "longitude": -149.9,
+   "airport": "ANC",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-denali",
+   "name": "Denali and the Denali Highway",
+   "latitude": 63.73,
+   "longitude": -148.91,
+   "airport": "FAI",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-fairbanks",
+   "name": "Fairbanks",
+   "latitude": 64.84,
+   "longitude": -147.72,
+   "airport": "FAI",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-gambell",
+   "name": "Gambell, St. Lawrence Island",
+   "latitude": 63.78,
+   "longitude": -171.74,
+   "airport": "GAM",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 1000,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-homer",
+   "name": "Homer and Kachemak Bay",
+   "latitude": 59.64,
+   "longitude": -151.55,
+   "airport": "HOM",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-juneau",
+   "name": "Juneau and Southeast Alaska",
+   "latitude": 58.3,
+   "longitude": -134.42,
+   "airport": "JNU",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-kenai",
+   "name": "Seward and Kenai Fjords",
+   "latitude": 60.1,
+   "longitude": -149.44,
+   "airport": "ANC",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-kodiak",
+   "name": "Kodiak Island, AK",
+   "latitude": 57.75,
+   "longitude": -152.49,
+   "airport": "ADQ",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-nome",
+   "name": "Nome and the Seward Peninsula",
+   "latitude": 64.5,
+   "longitude": -165.41,
+   "airport": "OME",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-st-paul",
+   "name": "St. Paul Island, Pribilofs",
+   "latitude": 57.12,
+   "longitude": -170.28,
+   "airport": "SNP",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 2000,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-unalaska",
+   "name": "Unalaska and Dutch Harbor",
+   "latitude": 53.89,
+   "longitude": -166.54,
+   "airport": "DUT",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-utqiagvik",
+   "name": "Utqiagvik (Barrow)",
+   "latitude": 71.29,
+   "longitude": -156.79,
+   "airport": "BRW",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "al-dauphin-island",
+   "name": "Dauphin Island and Mobile Bay",
+   "latitude": 30.38,
+   "longitude": -88.25,
+   "airport": "MOB",
+   "region": "US-AL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "al-jefferson",
+   "name": "Hoover, AL",
+   "latitude": 33.38,
+   "longitude": -86.78,
+   "airport": "BHM",
+   "region": "US-AL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "al-lee",
+   "name": "Lee County, AL",
+   "latitude": 32.45,
+   "longitude": -85.39,
+   "airport": "CSG",
+   "region": "US-AL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "al-limestone",
+   "name": "Decatur, AL",
+   "latitude": 34.65,
+   "longitude": -86.98,
+   "airport": "HSV",
+   "region": "US-AL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "al-pickens",
+   "name": "Pickens County, AL",
+   "latitude": 33.22,
+   "longitude": -88.29,
+   "airport": "GTR",
+   "region": "US-AL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ar-pulaski",
+   "name": "Little Rock, AR",
+   "latitude": 34.78,
+   "longitude": -92.36,
+   "airport": "LIT",
+   "region": "US-AR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ar-sebastian",
+   "name": "Sebastian County, AR",
+   "latitude": 35.21,
+   "longitude": -94.25,
+   "airport": "FSM",
+   "region": "US-AR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ar-washington",
+   "name": "Fayetteville, AR",
+   "latitude": 36.14,
+   "longitude": -94.15,
+   "airport": "XNA",
+   "region": "US-AR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-apache",
+   "name": "Apache County, AZ",
+   "latitude": 34.15,
+   "longitude": -109.77,
+   "airport": "SOW",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-chiricahuas",
+   "name": "Portal and the Chiricahuas, AZ",
+   "latitude": 31.94,
+   "longitude": -109.29,
+   "airport": "TUS",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-flagstaff",
+   "name": "Flagstaff and the Mogollon Rim",
+   "latitude": 34.84,
+   "longitude": -111.84,
+   "airport": "FLG",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-grand-canyon",
+   "name": "Grand Canyon and Marble Canyon, AZ",
+   "latitude": 36.3,
+   "longitude": -111.87,
+   "airport": "GCN",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-maricopa",
+   "name": "North Phoenix and Lake Pleasant, AZ",
+   "latitude": 33.65,
+   "longitude": -112.4,
+   "airport": "PHX",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-mohave",
+   "name": "Mohave County, AZ",
+   "latitude": 34.75,
+   "longitude": -114.5,
+   "airport": "HII",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-organ-pipe",
+   "name": "Ajo and Organ Pipe, AZ",
+   "latitude": 32.4,
+   "longitude": -113.05,
+   "airport": "PHX",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-phoenix",
+   "name": "Phoenix",
+   "latitude": 33.36,
+   "longitude": -111.73,
+   "airport": "PHX",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-santa-cruz",
+   "name": "Santa Cruz County, AZ",
+   "latitude": 31.73,
+   "longitude": -110.88,
+   "airport": "TUS",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-southeast",
+   "name": "Southeast Arizona (Huachucas, Chiricahuas)",
+   "latitude": 31.47,
+   "longitude": -110.28,
+   "airport": "TUS",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-tucson",
+   "name": "Tucson",
+   "latitude": 32.24,
+   "longitude": -110.91,
+   "airport": "TUS",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-bay-area",
+   "name": "San Francisco Bay Area",
+   "latitude": 37.85,
+   "longitude": -122.37,
+   "airport": "SFO",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-butte",
+   "name": "Butte County, CA",
+   "latitude": 40.06,
+   "longitude": -121.56,
+   "airport": "RDD",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-coachella-valley",
+   "name": "Coachella Valley (Palm Springs), CA",
+   "latitude": 33.82,
+   "longitude": -116.56,
+   "airport": "PSP",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-eastern-sierra",
+   "name": "Eastern Sierra and Mono Lake",
+   "latitude": 37.65,
+   "longitude": -118.99,
+   "airport": "MMH",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-fresno",
+   "name": "Fresno, CA",
+   "latitude": 36.59,
+   "longitude": -119.46,
+   "airport": "FAT",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-humboldt",
+   "name": "Humboldt Bay and the North Coast",
+   "latitude": 41.01,
+   "longitude": -124.13,
+   "airport": "ACV",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-kern-river",
+   "name": "Kern River Valley, CA",
+   "latitude": 35.74,
+   "longitude": -118.13,
+   "airport": "BFL",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-los-angeles",
+   "name": "Los Angeles",
+   "latitude": 34.13,
+   "longitude": -118.28,
+   "airport": "BUR",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-marin",
+   "name": "Marin County, CA",
+   "latitude": 38.19,
+   "longitude": -122.92,
+   "airport": "STS",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-mendocino",
+   "name": "Mendocino County, CA",
+   "latitude": 39.2,
+   "longitude": -123.3,
+   "airport": "STS",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-monterey",
+   "name": "Monterey Bay",
+   "latitude": 36.62,
+   "longitude": -121.77,
+   "airport": "MRY",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-orange",
+   "name": "Orange County, CA",
+   "latitude": 33.67,
+   "longitude": -117.89,
+   "airport": "SNA",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-sacramento",
+   "name": "Sacramento Valley",
+   "latitude": 38.62,
+   "longitude": -121.52,
+   "airport": "SMF",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-salton-sea",
+   "name": "Salton Sea and Imperial Valley",
+   "latitude": 33.2,
+   "longitude": -115.54,
+   "airport": "PSP",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-san-diego",
+   "name": "San Diego",
+   "latitude": 32.82,
+   "longitude": -117.05,
+   "airport": "SAN",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-san-joaquin",
+   "name": "Stockton, CA",
+   "latitude": 38.04,
+   "longitude": -121.36,
+   "airport": "SCK",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-san-luis-obispo",
+   "name": "San Luis Obispo, CA",
+   "latitude": 35.34,
+   "longitude": -120.84,
+   "airport": "SBP",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-santa-clara",
+   "name": "South Bay (Palo Alto), CA",
+   "latitude": 37.44,
+   "longitude": -122.11,
+   "airport": "SJC",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-santa-cruz",
+   "name": "Santa Cruz, CA",
+   "latitude": 36.96,
+   "longitude": -122.01,
+   "airport": "SJC",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-stanislaus",
+   "name": "Stanislaus County, CA",
+   "latitude": 37.65,
+   "longitude": -120.51,
+   "airport": "MCE",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-ventura",
+   "name": "Ventura and the Channel Islands",
+   "latitude": 34.41,
+   "longitude": -119.55,
+   "airport": "SBA",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-alamosa",
+   "name": "Alamosa County, CO",
+   "latitude": 37.68,
+   "longitude": -105.72,
+   "airport": "ALS",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-baca",
+   "name": "Baca County, CO",
+   "latitude": 37.63,
+   "longitude": -102.54,
+   "airport": "LBL",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-boulder",
+   "name": "Boulder, CO",
+   "latitude": 40.07,
+   "longitude": -105.2,
+   "airport": "DEN",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-denver",
+   "name": "Denver and the Front Range",
+   "latitude": 39.64,
+   "longitude": -105.06,
+   "airport": "DEN",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-durango",
+   "name": "Durango, CO",
+   "latitude": 37.36,
+   "longitude": -107.86,
+   "airport": "DRO",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-el-paso",
+   "name": "Colorado Springs, CO",
+   "latitude": 38.7,
+   "longitude": -104.7,
+   "airport": "COS",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-jackson",
+   "name": "Jackson County, CO",
+   "latitude": 40.85,
+   "longitude": -106.32,
+   "airport": "LAR",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-lake",
+   "name": "Lake County, CO",
+   "latitude": 39.2,
+   "longitude": -106.34,
+   "airport": "ASE",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-larimer",
+   "name": "Fort Collins, CO",
+   "latitude": 40.56,
+   "longitude": -105.04,
+   "airport": "DEN",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-mesa",
+   "name": "Grand Junction, CO",
+   "latitude": 39.05,
+   "longitude": -108.53,
+   "airport": "GJT",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-northeast",
+   "name": "Northeast Colorado Plains",
+   "latitude": 40.13,
+   "longitude": -102.7,
+   "airport": "DEN",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ct-hartford",
+   "name": "Hartford, CT",
+   "latitude": 41.81,
+   "longitude": -72.8,
+   "airport": "BDL",
+   "region": "US-CT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ct-new-haven",
+   "name": "New Haven County, CT",
+   "latitude": 41.29,
+   "longitude": -72.8,
+   "airport": "HVN",
+   "region": "US-CT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "dc-district-of-columbia",
+   "name": "Washington, DC",
+   "latitude": 39.01,
+   "longitude": -77.04,
+   "airport": "DCA",
+   "region": "US-DC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "de-bombay-hook",
+   "name": "Bombay Hook and Dover, DE",
+   "latitude": 39.2,
+   "longitude": -75.55,
+   "airport": "PHL",
+   "region": "US-DE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "de-lewes",
+   "name": "Lewes and Cape Henlopen, DE",
+   "latitude": 38.78,
+   "longitude": -75.15,
+   "airport": "SBY",
+   "region": "US-DE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-alachua",
+   "name": "Gainesville, FL",
+   "latitude": 29.62,
+   "longitude": -82.33,
+   "airport": "GNV",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-brevard",
+   "name": "Brevard County, FL",
+   "latitude": 28.65,
+   "longitude": -80.75,
+   "airport": "MCO",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-dry-tortugas",
+   "name": "Dry Tortugas",
+   "latitude": 24.63,
+   "longitude": -82.87,
+   "airport": "EYW",
+   "region": "US-FL",
+   "fly_only": true,
+   "access_cost_dollars": 200,
+   "min_checklists": 30,
+   "boat_from": "fl-key-west",
+   "boat_hours": 2.25
+  },
+  {
+   "id": "fl-everglades",
+   "name": "Everglades (Homestead)",
+   "latitude": 25.28,
+   "longitude": -80.8,
+   "airport": "MIA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-indian-river",
+   "name": "Indian River County, FL",
+   "latitude": 27.65,
+   "longitude": -80.77,
+   "airport": "VRB",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-jacksonville",
+   "name": "Jacksonville and St. Augustine, FL",
+   "latitude": 30.12,
+   "longitude": -81.53,
+   "airport": "JAX",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-key-west",
+   "name": "Florida Keys",
+   "latitude": 24.56,
+   "longitude": -81.78,
+   "airport": "EYW",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-lee",
+   "name": "Fort Myers and Naples, FL",
+   "latitude": 26.39,
+   "longitude": -81.86,
+   "airport": "RSW",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-miami",
+   "name": "Miami and Southeast Florida",
+   "latitude": 25.73,
+   "longitude": -80.31,
+   "airport": "MIA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-orlando",
+   "name": "Central Florida",
+   "latitude": 28.66,
+   "longitude": -81.56,
+   "airport": "MCO",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-palm-beach",
+   "name": "Wellington, FL",
+   "latitude": 26.63,
+   "longitude": -80.24,
+   "airport": "PBI",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-pasco",
+   "name": "Pasco County, FL",
+   "latitude": 28.32,
+   "longitude": -82.36,
+   "airport": "TPA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-sarasota",
+   "name": "Sarasota County, FL",
+   "latitude": 27.19,
+   "longitude": -82.41,
+   "airport": "SRQ",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-tallahassee",
+   "name": "Tallahassee and the Big Bend",
+   "latitude": 30.24,
+   "longitude": -84.3,
+   "airport": "TLH",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-tampa",
+   "name": "Tampa Bay",
+   "latitude": 27.81,
+   "longitude": -82.66,
+   "airport": "TPA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-walton",
+   "name": "Walton County, FL",
+   "latitude": 30.33,
+   "longitude": -86.14,
+   "airport": "ECP",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ga-dekalb",
+   "name": "Atlanta (Brookhaven), GA",
+   "latitude": 33.82,
+   "longitude": -84.24,
+   "airport": "ATL",
+   "region": "US-GA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ga-glynn",
+   "name": "Glynn County, GA",
+   "latitude": 31.15,
+   "longitude": -81.41,
+   "airport": "BQK",
+   "region": "US-GA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ga-peach",
+   "name": "Warner Robins, GA",
+   "latitude": 32.54,
+   "longitude": -83.74,
+   "airport": "MCN",
+   "region": "US-GA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ga-richmond",
+   "name": "Richmond County, GA",
+   "latitude": 33.37,
+   "longitude": -81.92,
+   "airport": "AGS",
+   "region": "US-GA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-hawaii",
+   "name": "Hawaii Island: Hilo and Volcano",
+   "latitude": 19.72,
+   "longitude": -155.08,
+   "airport": "ITO",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-kauai",
+   "name": "Kauai",
+   "latitude": 22.05,
+   "longitude": -159.5,
+   "airport": "LIH",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-kona",
+   "name": "Kona and Kohala Coast",
+   "latitude": 19.64,
+   "longitude": -155.99,
+   "airport": "KOA",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-maui",
+   "name": "Maui",
+   "latitude": 20.8,
+   "longitude": -156.33,
+   "airport": "OGG",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-oahu",
+   "name": "Oahu",
+   "latitude": 21.31,
+   "longitude": -157.86,
+   "airport": "HNL",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ia-clinton",
+   "name": "Clinton County, IA",
+   "latitude": 41.97,
+   "longitude": -90.4,
+   "airport": "DBQ",
+   "region": "US-IA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ia-johnson",
+   "name": "Johnson County, IA",
+   "latitude": 41.78,
+   "longitude": -91.68,
+   "airport": "CID",
+   "region": "US-IA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ia-polk",
+   "name": "Ankeny, IA",
+   "latitude": 41.73,
+   "longitude": -93.7,
+   "airport": "DSM",
+   "region": "US-IA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "id-bingham",
+   "name": "Bingham County, ID",
+   "latitude": 43.3,
+   "longitude": -112.27,
+   "airport": "IDA",
+   "region": "US-ID",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "id-boise",
+   "name": "Boise and Southwest Idaho",
+   "latitude": 43.63,
+   "longitude": -116.23,
+   "airport": "BOI",
+   "region": "US-ID",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "id-jerome",
+   "name": "Jerome County, ID",
+   "latitude": 42.68,
+   "longitude": -114.25,
+   "airport": "TWF",
+   "region": "US-ID",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "id-latah",
+   "name": "Latah County, ID",
+   "latitude": 46.72,
+   "longitude": -117.0,
+   "airport": "PUW",
+   "region": "US-ID",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-champaign",
+   "name": "Champaign, IL",
+   "latitude": 40.1,
+   "longitude": -88.24,
+   "airport": "CMI",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-chicago",
+   "name": "Chicago",
+   "latitude": 41.95,
+   "longitude": -87.65,
+   "airport": "MDW",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-cook",
+   "name": "Chicago, IL",
+   "latitude": 41.61,
+   "longitude": -87.86,
+   "airport": "MDW",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-jackson",
+   "name": "Jackson County, IL",
+   "latitude": 37.67,
+   "longitude": -89.27,
+   "airport": "MWA",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-kane",
+   "name": "Aurora, IL",
+   "latitude": 41.85,
+   "longitude": -88.35,
+   "airport": "ORD",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-lake",
+   "name": "Waukegan, IL",
+   "latitude": 42.34,
+   "longitude": -88.01,
+   "airport": "ORD",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-peoria",
+   "name": "Peoria, IL",
+   "latitude": 40.61,
+   "longitude": -89.63,
+   "airport": "PIA",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "in-marion",
+   "name": "Indianapolis, IN",
+   "latitude": 39.93,
+   "longitude": -86.28,
+   "airport": "IND",
+   "region": "US-IN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "in-monroe",
+   "name": "Bloomington, IN",
+   "latitude": 39.17,
+   "longitude": -86.67,
+   "airport": "IND",
+   "region": "US-IN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "in-vanderburgh",
+   "name": "Evansville, IN",
+   "latitude": 38.04,
+   "longitude": -87.53,
+   "airport": "EVV",
+   "region": "US-IN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "in-whitley",
+   "name": "Whitley County, IN",
+   "latitude": 41.27,
+   "longitude": -85.48,
+   "airport": "FWA",
+   "region": "US-IN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ks-barton",
+   "name": "Barton County, KS",
+   "latitude": 38.4,
+   "longitude": -98.73,
+   "airport": "HYS",
+   "region": "US-KS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ks-johnson",
+   "name": "Kansas City (Overland Park), KS",
+   "latitude": 38.98,
+   "longitude": -94.8,
+   "airport": "MCI",
+   "region": "US-KS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ks-shawnee",
+   "name": "Topeka, KS",
+   "latitude": 39.07,
+   "longitude": -95.78,
+   "airport": "MCI",
+   "region": "US-KS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ks-wichita",
+   "name": "South-central Kansas",
+   "latitude": 37.85,
+   "longitude": -97.39,
+   "airport": "ICT",
+   "region": "US-KS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ky-adair",
+   "name": "Adair County, KY",
+   "latitude": 37.06,
+   "longitude": -85.37,
+   "airport": "SDF",
+   "region": "US-KY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ky-shelby",
+   "name": "Shelby County, KY",
+   "latitude": 38.21,
+   "longitude": -85.22,
+   "airport": "SDF",
+   "region": "US-KY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "la-cameron",
+   "name": "Southwest Louisiana (Cameron Parish)",
+   "latitude": 30.23,
+   "longitude": -93.22,
+   "airport": "LCH",
+   "region": "US-LA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "la-east-baton-rouge",
+   "name": "Baton Rouge, LA",
+   "latitude": 30.42,
+   "longitude": -91.18,
+   "airport": "BTR",
+   "region": "US-LA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "la-new-orleans",
+   "name": "New Orleans",
+   "latitude": 29.99,
+   "longitude": -90.07,
+   "airport": "MSY",
+   "region": "US-LA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "la-ouachita",
+   "name": "Ouachita Parish, LA",
+   "latitude": 32.49,
+   "longitude": -92.14,
+   "airport": "MLU",
+   "region": "US-LA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-barnstable",
+   "name": "Barnstable County, MA",
+   "latitude": 41.61,
+   "longitude": -70.61,
+   "airport": "HYA",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-berkshire",
+   "name": "Berkshire County, MA",
+   "latitude": 42.4,
+   "longitude": -73.28,
+   "airport": "ALB",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-boston",
+   "name": "Boston and the North Shore",
+   "latitude": 42.37,
+   "longitude": -71.13,
+   "airport": "BOS",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-bristol",
+   "name": "Taunton, MA",
+   "latitude": 41.97,
+   "longitude": -71.15,
+   "airport": "PVD",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-cape-cod",
+   "name": "Cape Cod",
+   "latitude": 41.77,
+   "longitude": -70.06,
+   "airport": "HYA",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-essex",
+   "name": "Essex County, MA",
+   "latitude": 42.75,
+   "longitude": -70.82,
+   "airport": "BOS",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-pioneer-valley",
+   "name": "Pioneer Valley (Springfield and Northampton), MA",
+   "latitude": 42.39,
+   "longitude": -72.54,
+   "airport": "BDL",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-worcester",
+   "name": "Worcester County, MA",
+   "latitude": 42.44,
+   "longitude": -71.66,
+   "airport": "BOS",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "md-baltimore",
+   "name": "Baltimore, MD",
+   "latitude": 39.23,
+   "longitude": -76.44,
+   "airport": "BWI",
+   "region": "US-MD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "md-delmarva",
+   "name": "Delmarva Peninsula",
+   "latitude": 38.15,
+   "longitude": -75.48,
+   "airport": "SBY",
+   "region": "US-MD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "md-garrett",
+   "name": "Garrett County, MD",
+   "latitude": 39.51,
+   "longitude": -79.42,
+   "airport": "MGW",
+   "region": "US-MD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "me-acadia",
+   "name": "Acadia and Downeast Maine",
+   "latitude": 44.52,
+   "longitude": -68.42,
+   "airport": "BHB",
+   "region": "US-ME",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "me-cumberland",
+   "name": "Portland, ME",
+   "latitude": 43.59,
+   "longitude": -70.31,
+   "airport": "PWM",
+   "region": "US-ME",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "me-lincoln",
+   "name": "Lincoln County, ME",
+   "latitude": 44.05,
+   "longitude": -69.53,
+   "airport": "RKD",
+   "region": "US-ME",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-alger",
+   "name": "Alger County, MI",
+   "latitude": 46.38,
+   "longitude": -87.08,
+   "airport": "MQT",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-bay",
+   "name": "Bay County, MI",
+   "latitude": 43.91,
+   "longitude": -83.92,
+   "airport": "MBS",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-berrien",
+   "name": "Berrien County, MI",
+   "latitude": 41.78,
+   "longitude": -86.67,
+   "airport": "SBN",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-calhoun",
+   "name": "Calhoun County, MI",
+   "latitude": 42.38,
+   "longitude": -84.9,
+   "airport": "GRR",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-grand-rapids",
+   "name": "Grand Rapids, MI",
+   "latitude": 42.93,
+   "longitude": -85.8,
+   "airport": "GRR",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-grayling",
+   "name": "Northern Lower Michigan (Grayling)",
+   "latitude": 44.66,
+   "longitude": -84.71,
+   "airport": "TVC",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-houghton",
+   "name": "Houghton County, MI",
+   "latitude": 47.09,
+   "longitude": -88.54,
+   "airport": "CMX",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-macomb",
+   "name": "Macomb County and Lake St. Clair, MI",
+   "latitude": 42.74,
+   "longitude": -82.88,
+   "airport": "DTW",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-traverse-city",
+   "name": "Traverse City, MI",
+   "latitude": 44.68,
+   "longitude": -85.78,
+   "airport": "TVC",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-washtenaw",
+   "name": "Ann Arbor, MI",
+   "latitude": 42.29,
+   "longitude": -83.73,
+   "airport": "DTW",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-wayne",
+   "name": "Detroit, MI",
+   "latitude": 42.33,
+   "longitude": -83.24,
+   "airport": "DTW",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-whitefish-point",
+   "name": "Whitefish Point and the Eastern Upper Peninsula",
+   "latitude": 46.63,
+   "longitude": -85.03,
+   "airport": "CIU",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-cass",
+   "name": "Cass County, MN",
+   "latitude": 47.12,
+   "longitude": -94.58,
+   "airport": "BRD",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-duluth",
+   "name": "Duluth and Sax-Zim Bog",
+   "latitude": 46.84,
+   "longitude": -92.08,
+   "airport": "DLH",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-fargo-moorhead",
+   "name": "Fargo-Moorhead, MN",
+   "latitude": 46.65,
+   "longitude": -96.41,
+   "airport": "FAR",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-fillmore",
+   "name": "Fillmore County, MN",
+   "latitude": 43.75,
+   "longitude": -92.0,
+   "airport": "RST",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-lyon",
+   "name": "Lyon County, MN",
+   "latitude": 44.26,
+   "longitude": -95.75,
+   "airport": "FSD",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-marshall",
+   "name": "Marshall County, MN",
+   "latitude": 48.2,
+   "longitude": -96.8,
+   "airport": "GFK",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-minneapolis",
+   "name": "Minneapolis and St. Paul",
+   "latitude": 44.88,
+   "longitude": -93.25,
+   "airport": "MSP",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-sherburne",
+   "name": "Sherburne NWR, MN",
+   "latitude": 45.61,
+   "longitude": -93.82,
+   "airport": "STC",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mo-boone",
+   "name": "Columbia, MO",
+   "latitude": 38.92,
+   "longitude": -92.34,
+   "airport": "COU",
+   "region": "US-MO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mo-dunklin",
+   "name": "Dunklin County, MO",
+   "latitude": 36.26,
+   "longitude": -90.13,
+   "airport": "JBR",
+   "region": "US-MO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mo-greene",
+   "name": "Greene County, MO",
+   "latitude": 37.13,
+   "longitude": -93.1,
+   "airport": "SGF",
+   "region": "US-MO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mo-st-louis",
+   "name": "St. Louis",
+   "latitude": 38.62,
+   "longitude": -90.28,
+   "airport": "STL",
+   "region": "US-MO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mo-vernon",
+   "name": "Vernon County, MO",
+   "latitude": 37.66,
+   "longitude": -94.4,
+   "airport": "JLN",
+   "region": "US-MO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ms-rankin",
+   "name": "Rankin County, MS",
+   "latitude": 32.09,
+   "longitude": -89.79,
+   "airport": "JAN",
+   "region": "US-MS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-bozeman",
+   "name": "Bozeman and Southwest Montana",
+   "latitude": 45.9,
+   "longitude": -111.52,
+   "airport": "BZN",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-cascade",
+   "name": "Cascade County, MT",
+   "latitude": 47.5,
+   "longitude": -111.55,
+   "airport": "GTF",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-glacier",
+   "name": "Glacier and Flathead Valley",
+   "latitude": 48.5,
+   "longitude": -113.99,
+   "airport": "FCA",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-missoula",
+   "name": "Missoula, MT",
+   "latitude": 46.86,
+   "longitude": -114.01,
+   "airport": "MSO",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-yellowstone",
+   "name": "Yellowstone County, MT",
+   "latitude": 46.09,
+   "longitude": -108.87,
+   "airport": "BIL",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-asheville",
+   "name": "Asheville and the Southern Appalachians",
+   "latitude": 35.53,
+   "longitude": -82.57,
+   "airport": "AVL",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-brunswick",
+   "name": "Wilmington, NC",
+   "latitude": 34.14,
+   "longitude": -78.05,
+   "airport": "ILM",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-craven",
+   "name": "Craven County, NC",
+   "latitude": 35.11,
+   "longitude": -77.05,
+   "airport": "EWN",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-forsyth",
+   "name": "Winston-Salem, NC",
+   "latitude": 36.11,
+   "longitude": -80.15,
+   "airport": "GSO",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-mecklenburg",
+   "name": "Charlotte, NC",
+   "latitude": 35.22,
+   "longitude": -80.82,
+   "airport": "CLT",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-outer-banks",
+   "name": "Outer Banks, NC",
+   "latitude": 35.75,
+   "longitude": -75.78,
+   "airport": "ORF",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-wake",
+   "name": "Raleigh, NC",
+   "latitude": 35.83,
+   "longitude": -78.8,
+   "airport": "RDU",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nd-dunn",
+   "name": "Dunn County, ND",
+   "latitude": 47.55,
+   "longitude": -102.73,
+   "airport": "DIK",
+   "region": "US-ND",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nd-prairie-potholes",
+   "name": "North Dakota Prairie Potholes",
+   "latitude": 46.91,
+   "longitude": -98.71,
+   "airport": "FAR",
+   "region": "US-ND",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ne-keith",
+   "name": "Keith County, NE",
+   "latitude": 41.12,
+   "longitude": -101.36,
+   "airport": "LBF",
+   "region": "US-NE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ne-platte",
+   "name": "Platte River (Kearney)",
+   "latitude": 40.67,
+   "longitude": -98.91,
+   "airport": "EAR",
+   "region": "US-NE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ne-sarpy",
+   "name": "Sarpy County, NE",
+   "latitude": 41.03,
+   "longitude": -96.32,
+   "airport": "OMA",
+   "region": "US-NE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ne-scotts-bluff",
+   "name": "Scotts Bluff County, NE",
+   "latitude": 41.96,
+   "longitude": -103.52,
+   "airport": "BFF",
+   "region": "US-NE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nh-strafford",
+   "name": "Strafford County, NH",
+   "latitude": 43.2,
+   "longitude": -70.95,
+   "airport": "PSM",
+   "region": "US-NH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nj-cape-may",
+   "name": "Cape May",
+   "latitude": 38.95,
+   "longitude": -74.95,
+   "airport": "ACY",
+   "region": "US-NJ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nj-ocean",
+   "name": "Toms River, NJ",
+   "latitude": 39.85,
+   "longitude": -74.22,
+   "airport": "PHL",
+   "region": "US-NJ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nj-somerset",
+   "name": "Somerset County, NJ",
+   "latitude": 40.54,
+   "longitude": -74.62,
+   "airport": "EWR",
+   "region": "US-NJ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nj-sussex",
+   "name": "Sussex County, NJ",
+   "latitude": 41.32,
+   "longitude": -74.68,
+   "airport": "EWR",
+   "region": "US-NJ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-albuquerque",
+   "name": "Albuquerque and the Middle Rio Grande",
+   "latitude": 35.11,
+   "longitude": -106.66,
+   "airport": "ABQ",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-bosque-del-apache",
+   "name": "Bosque del Apache (Socorro), NM",
+   "latitude": 33.63,
+   "longitude": -107.0,
+   "airport": "ABQ",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-carlsbad",
+   "name": "Carlsbad, NM",
+   "latitude": 32.57,
+   "longitude": -104.39,
+   "airport": "CNM",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-colfax",
+   "name": "Colfax County, NM",
+   "latitude": 36.53,
+   "longitude": -105.24,
+   "airport": "TSM",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-las-cruces",
+   "name": "Las Cruces, NM",
+   "latitude": 32.09,
+   "longitude": -106.66,
+   "airport": "ELP",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-los-alamos",
+   "name": "Los Alamos County, NM",
+   "latitude": 35.82,
+   "longitude": -106.19,
+   "airport": "SAF",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-roosevelt",
+   "name": "Roosevelt County, NM",
+   "latitude": 34.45,
+   "longitude": -103.93,
+   "airport": "CVN",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nv-las-vegas",
+   "name": "Las Vegas and Southern Nevada",
+   "latitude": 36.14,
+   "longitude": -115.43,
+   "airport": "LAS",
+   "region": "US-NV",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nv-ruby-mountains",
+   "name": "Ruby Mountains (Elko), NV",
+   "latitude": 40.56,
+   "longitude": -115.38,
+   "airport": "EKO",
+   "region": "US-NV",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nv-washoe",
+   "name": "Washoe County, NV",
+   "latitude": 39.33,
+   "longitude": -119.85,
+   "airport": "RNO",
+   "region": "US-NV",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-adirondacks",
+   "name": "Adirondacks",
+   "latitude": 44.33,
+   "longitude": -74.13,
+   "airport": "SLK",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-albany",
+   "name": "Albany, NY",
+   "latitude": 42.8,
+   "longitude": -73.84,
+   "airport": "ALB",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-catskills",
+   "name": "Kingston and the Catskills, NY",
+   "latitude": 41.84,
+   "longitude": -73.95,
+   "airport": "SWF",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-erie",
+   "name": "Buffalo, NY",
+   "latitude": 42.93,
+   "longitude": -78.9,
+   "airport": "BUF",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-livingston",
+   "name": "Livingston County, NY",
+   "latitude": 42.72,
+   "longitude": -77.67,
+   "airport": "ROC",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-long-island",
+   "name": "Eastern Long Island, NY",
+   "latitude": 40.92,
+   "longitude": -72.66,
+   "airport": "ISP",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-nassau",
+   "name": "Western Long Island (Jones Beach), NY",
+   "latitude": 40.69,
+   "longitude": -73.38,
+   "airport": "JFK",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-new-york-city",
+   "name": "New York City and Long Island",
+   "latitude": 40.73,
+   "longitude": -73.98,
+   "airport": "LGA",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-rochester",
+   "name": "Rochester, NY",
+   "latitude": 43.3,
+   "longitude": -77.69,
+   "airport": "ROC",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-syracuse",
+   "name": "Syracuse, NY",
+   "latitude": 43.16,
+   "longitude": -76.34,
+   "airport": "SYR",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-tompkins",
+   "name": "Tompkins County, NY",
+   "latitude": 42.43,
+   "longitude": -76.42,
+   "airport": "ITH",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-westchester",
+   "name": "Westchester County, NY",
+   "latitude": 41.11,
+   "longitude": -73.79,
+   "airport": "LGA",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-athens",
+   "name": "Athens County, OH",
+   "latitude": 39.3,
+   "longitude": -82.19,
+   "airport": "CMH",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-butler",
+   "name": "Cincinnati (Butler County), OH",
+   "latitude": 39.33,
+   "longitude": -84.38,
+   "airport": "CVG",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-cuyahoga",
+   "name": "Cleveland, OH",
+   "latitude": 41.52,
+   "longitude": -81.65,
+   "airport": "CLE",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-franklin",
+   "name": "Columbus, OH",
+   "latitude": 40.04,
+   "longitude": -83.06,
+   "airport": "CMH",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-magee-marsh",
+   "name": "Magee Marsh and Western Lake Erie",
+   "latitude": 41.68,
+   "longitude": -83.4,
+   "airport": "TOL",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-portage",
+   "name": "Portage County, OH",
+   "latitude": 41.14,
+   "longitude": -81.16,
+   "airport": "CLE",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-sandusky-bay",
+   "name": "Sandusky Bay and the Lake Erie Shore, OH",
+   "latitude": 41.42,
+   "longitude": -82.55,
+   "airport": "CLE",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-wayne",
+   "name": "Wayne County, OH",
+   "latitude": 40.73,
+   "longitude": -82.04,
+   "airport": "CLE",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ok-oklahoma-city",
+   "name": "Central Oklahoma and the Wichita Mountains",
+   "latitude": 35.83,
+   "longitude": -97.44,
+   "airport": "OKC",
+   "region": "US-OK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ok-tillman",
+   "name": "Tillman County, OK",
+   "latitude": 34.39,
+   "longitude": -98.68,
+   "airport": "LAW",
+   "region": "US-OK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ok-tulsa",
+   "name": "Tulsa, OK",
+   "latitude": 36.2,
+   "longitude": -95.93,
+   "airport": "TUL",
+   "region": "US-OK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-bend",
+   "name": "Bend and Sunriver, OR",
+   "latitude": 44.07,
+   "longitude": -121.33,
+   "airport": "RDM",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-benton",
+   "name": "Benton County, OR",
+   "latitude": 44.67,
+   "longitude": -123.45,
+   "airport": "SLE",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-eugene",
+   "name": "Eugene and the Central Coast, OR",
+   "latitude": 44.0,
+   "longitude": -123.66,
+   "airport": "EUG",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-malheur",
+   "name": "Malheur and Harney Basin",
+   "latitude": 43.59,
+   "longitude": -119.05,
+   "airport": "BOI",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-portland",
+   "name": "Portland and the Willamette Valley",
+   "latitude": 45.5,
+   "longitude": -122.7,
+   "airport": "PDX",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-rogue-valley",
+   "name": "Medford and Ashland, OR",
+   "latitude": 42.24,
+   "longitude": -122.43,
+   "airport": "MFR",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-tillamook",
+   "name": "Tillamook County, OR",
+   "latitude": 45.7,
+   "longitude": -123.92,
+   "airport": "PDX",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-union",
+   "name": "Union County, OR",
+   "latitude": 45.28,
+   "longitude": -117.69,
+   "airport": "PDT",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-wasco",
+   "name": "Wasco County, OR",
+   "latitude": 45.65,
+   "longitude": -121.23,
+   "airport": "PDX",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-allegheny",
+   "name": "Pittsburgh, PA",
+   "latitude": 40.54,
+   "longitude": -79.93,
+   "airport": "PIT",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-carbon",
+   "name": "Carbon County, PA",
+   "latitude": 40.88,
+   "longitude": -75.6,
+   "airport": "ABE",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-centre",
+   "name": "Centre County, PA",
+   "latitude": 40.8,
+   "longitude": -77.9,
+   "airport": "SCE",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-delaware",
+   "name": "Philadelphia (Delaware County), PA",
+   "latitude": 39.91,
+   "longitude": -75.5,
+   "airport": "PHL",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-erie",
+   "name": "Erie County, PA",
+   "latitude": 41.99,
+   "longitude": -79.98,
+   "airport": "ERI",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-franklin",
+   "name": "Franklin County, PA",
+   "latitude": 39.78,
+   "longitude": -77.72,
+   "airport": "HGR",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-lancaster",
+   "name": "Lancaster County, PA",
+   "latitude": 40.28,
+   "longitude": -76.26,
+   "airport": "LNS",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-lycoming",
+   "name": "Lycoming County, PA",
+   "latitude": 41.38,
+   "longitude": -76.99,
+   "airport": "IPT",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-montgomery",
+   "name": "Philadelphia (Abington), PA",
+   "latitude": 40.11,
+   "longitude": -75.22,
+   "airport": "PHL",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pa-york",
+   "name": "York County, PA",
+   "latitude": 40.08,
+   "longitude": -76.9,
+   "airport": "MDT",
+   "region": "US-PA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ri-washington",
+   "name": "Washington County, RI",
+   "latitude": 41.39,
+   "longitude": -71.6,
+   "airport": "PVD",
+   "region": "US-RI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sc-clemson",
+   "name": "Clemson and Greenville, SC",
+   "latitude": 34.74,
+   "longitude": -82.86,
+   "airport": "GSP",
+   "region": "US-SC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sc-colleton",
+   "name": "Colleton County, SC",
+   "latitude": 32.52,
+   "longitude": -80.29,
+   "airport": "CHS",
+   "region": "US-SC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sc-georgetown",
+   "name": "Georgetown County, SC",
+   "latitude": 33.51,
+   "longitude": -79.07,
+   "airport": "MYR",
+   "region": "US-SC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sc-richland",
+   "name": "Columbia, SC",
+   "latitude": 33.95,
+   "longitude": -81.0,
+   "airport": "CAE",
+   "region": "US-SC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sd-black-hills",
+   "name": "Black Hills",
+   "latitude": 43.99,
+   "longitude": -103.49,
+   "airport": "RAP",
+   "region": "US-SD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sd-clay",
+   "name": "Clay County, SD",
+   "latitude": 42.78,
+   "longitude": -96.95,
+   "airport": "SUX",
+   "region": "US-SD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tn-blount",
+   "name": "Knoxville, TN",
+   "latitude": 35.86,
+   "longitude": -83.98,
+   "airport": "TYS",
+   "region": "US-TN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tn-davidson",
+   "name": "Nashville, TN",
+   "latitude": 36.16,
+   "longitude": -86.69,
+   "airport": "BNA",
+   "region": "US-TN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tn-hamilton",
+   "name": "Chattanooga, TN",
+   "latitude": 35.08,
+   "longitude": -85.21,
+   "airport": "CHA",
+   "region": "US-TN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tn-henry",
+   "name": "Henry County, TN",
+   "latitude": 36.41,
+   "longitude": -88.05,
+   "airport": "BNA",
+   "region": "US-TN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tn-johnson",
+   "name": "Johnson County, TN",
+   "latitude": 36.38,
+   "longitude": -81.93,
+   "airport": "TRI",
+   "region": "US-TN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tn-shelby",
+   "name": "Memphis, TN",
+   "latitude": 35.13,
+   "longitude": -89.84,
+   "airport": "MEM",
+   "region": "US-TN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-angelina",
+   "name": "Angelina County, TX",
+   "latitude": 31.22,
+   "longitude": -94.77,
+   "airport": "IAH",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-bexar",
+   "name": "San Antonio, TX",
+   "latitude": 29.46,
+   "longitude": -98.47,
+   "airport": "SAT",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-big-bend",
+   "name": "Big Bend",
+   "latitude": 30.58,
+   "longitude": -103.9,
+   "airport": "MAF",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-big-bend-np",
+   "name": "Big Bend National Park, TX",
+   "latitude": 29.27,
+   "longitude": -103.31,
+   "airport": "MAF",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-brazos",
+   "name": "College Station, TX",
+   "latitude": 30.61,
+   "longitude": -96.34,
+   "airport": "CLL",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-brownsville",
+   "name": "Brownsville and South Padre Island",
+   "latitude": 26.09,
+   "longitude": -97.31,
+   "airport": "BRO",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-coastal-bend",
+   "name": "Corpus Christi and the Coastal Bend",
+   "latitude": 27.88,
+   "longitude": -97.19,
+   "airport": "CRP",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-coryell",
+   "name": "Coryell County, TX",
+   "latitude": 31.38,
+   "longitude": -97.73,
+   "airport": "GRK",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-dallas",
+   "name": "Dallas, TX",
+   "latitude": 32.94,
+   "longitude": -96.97,
+   "airport": "DFW",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-galveston",
+   "name": "Galveston County, TX",
+   "latitude": 29.34,
+   "longitude": -94.96,
+   "airport": "HOU",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-harris",
+   "name": "Houston, TX",
+   "latitude": 29.78,
+   "longitude": -95.61,
+   "airport": "IAH",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-hidalgo",
+   "name": "Hidalgo County, TX",
+   "latitude": 26.13,
+   "longitude": -97.96,
+   "airport": "MFE",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-lost-maples",
+   "name": "Lost Maples and Utopia, TX",
+   "latitude": 29.82,
+   "longitude": -99.59,
+   "airport": "SAT",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-marion",
+   "name": "Marion County, TX",
+   "latitude": 32.76,
+   "longitude": -94.34,
+   "airport": "GGG",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-midland",
+   "name": "Midland, TX",
+   "latitude": 31.96,
+   "longitude": -102.12,
+   "airport": "MAF",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-palo-duro",
+   "name": "Palo Duro Canyon and Amarillo, TX",
+   "latitude": 35.17,
+   "longitude": -101.8,
+   "airport": "AMA",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-panhandle",
+   "name": "Texas Panhandle and South Plains",
+   "latitude": 33.56,
+   "longitude": -101.87,
+   "airport": "LBB",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-rio-grande",
+   "name": "Lower Rio Grande Valley",
+   "latitude": 26.17,
+   "longitude": -98.33,
+   "airport": "MFE",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-taylor",
+   "name": "Abilene, TX",
+   "latitude": 32.48,
+   "longitude": -99.71,
+   "airport": "ABI",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-tom-green",
+   "name": "San Angelo, TX",
+   "latitude": 31.38,
+   "longitude": -100.51,
+   "airport": "SJT",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-travis",
+   "name": "Austin, TX",
+   "latitude": 30.32,
+   "longitude": -97.81,
+   "airport": "AUS",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-upper-coast",
+   "name": "Upper Texas Coast (High Island)",
+   "latitude": 29.57,
+   "longitude": -94.39,
+   "airport": "HOU",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-zapata",
+   "name": "Zapata and Falcon Lake, TX",
+   "latitude": 26.89,
+   "longitude": -99.27,
+   "airport": "LRD",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ut-salt-lake",
+   "name": "Salt Lake City and the Great Salt Lake",
+   "latitude": 40.53,
+   "longitude": -111.87,
+   "airport": "SLC",
+   "region": "US-UT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ut-wayne",
+   "name": "Wayne County, UT",
+   "latitude": 38.45,
+   "longitude": -110.21,
+   "airport": "CNY",
+   "region": "US-UT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ut-weber",
+   "name": "Ogden, UT",
+   "latitude": 41.27,
+   "longitude": -111.94,
+   "airport": "OGD",
+   "region": "US-UT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ut-zion",
+   "name": "Zion and St. George, UT",
+   "latitude": 37.44,
+   "longitude": -113.2,
+   "airport": "CDC",
+   "region": "US-UT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "va-albemarle",
+   "name": "Albemarle County, VA",
+   "latitude": 38.08,
+   "longitude": -78.73,
+   "airport": "SHD",
+   "region": "US-VA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "va-chesterfield",
+   "name": "Chesterfield County, VA",
+   "latitude": 37.46,
+   "longitude": -77.64,
+   "airport": "RIC",
+   "region": "US-VA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "va-fairfax",
+   "name": "Washington (Arlington), VA",
+   "latitude": 38.77,
+   "longitude": -77.08,
+   "airport": "DCA",
+   "region": "US-VA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "va-hampton",
+   "name": "Virginia Beach (Newport News), VA",
+   "latitude": 37.02,
+   "longitude": -76.29,
+   "airport": "ORF",
+   "region": "US-VA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "va-loudoun",
+   "name": "Leesburg, VA",
+   "latitude": 39.03,
+   "longitude": -77.51,
+   "airport": "IAD",
+   "region": "US-VA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "va-montgomery",
+   "name": "Montgomery County, VA",
+   "latitude": 37.34,
+   "longitude": -80.34,
+   "airport": "ROA",
+   "region": "US-VA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "vt-chittenden",
+   "name": "Chittenden County, VT",
+   "latitude": 44.47,
+   "longitude": -73.21,
+   "airport": "BTV",
+   "region": "US-VT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "vt-windsor",
+   "name": "Windsor County, VT",
+   "latitude": 43.63,
+   "longitude": -72.51,
+   "airport": "LEB",
+   "region": "US-VT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-clark",
+   "name": "Portland (Clark County), WA",
+   "latitude": 45.79,
+   "longitude": -122.77,
+   "airport": "PDX",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-coast",
+   "name": "Washington Coast",
+   "latitude": 46.71,
+   "longitude": -123.98,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-columbia-basin",
+   "name": "Columbia Basin and Yakima, WA",
+   "latitude": 46.91,
+   "longitude": -119.98,
+   "airport": "EAT",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-ellensburg",
+   "name": "Ellensburg and Cle Elum, WA",
+   "latitude": 47.33,
+   "longitude": -120.66,
+   "airport": "EAT",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-okanogan",
+   "name": "Okanogan Highlands",
+   "latitude": 48.73,
+   "longitude": -119.67,
+   "airport": "EAT",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-olympic-peninsula",
+   "name": "Olympic Peninsula (Port Angeles and Sequim), WA",
+   "latitude": 48.11,
+   "longitude": -123.43,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-puget-sound",
+   "name": "Puget Sound (Olympia), WA",
+   "latitude": 47.05,
+   "longitude": -122.91,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-san-juan",
+   "name": "San Juan County, WA",
+   "latitude": 48.53,
+   "longitude": -123.0,
+   "airport": "FRD",
+   "region": "US-WA",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "boat_from": "wa-skagit",
+   "boat_hours": 3.0
+  },
+  {
+   "id": "wa-seattle",
+   "name": "Seattle and Puget Sound",
+   "latitude": 47.68,
+   "longitude": -122.31,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-skagit",
+   "name": "Skagit County, WA",
+   "latitude": 48.42,
+   "longitude": -122.45,
+   "airport": "BLI",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-spokane",
+   "name": "Spokane, WA",
+   "latitude": 47.66,
+   "longitude": -117.41,
+   "airport": "GEG",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-tacoma",
+   "name": "Tacoma and the South Sound, WA",
+   "latitude": 47.23,
+   "longitude": -122.35,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-walla-walla",
+   "name": "Walla Walla County, WA",
+   "latitude": 46.13,
+   "longitude": -118.93,
+   "airport": "PSC",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-door",
+   "name": "Door County, WI",
+   "latitude": 44.83,
+   "longitude": -87.38,
+   "airport": "GRB",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-dunn",
+   "name": "Dunn County, WI",
+   "latitude": 44.89,
+   "longitude": -91.9,
+   "airport": "EAU",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-florence",
+   "name": "Florence County, WI",
+   "latitude": 45.86,
+   "longitude": -88.65,
+   "airport": "IMT",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-fond-du-lac",
+   "name": "Fond du Lac County, WI",
+   "latitude": 43.88,
+   "longitude": -88.33,
+   "airport": "ATW",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-madison",
+   "name": "Madison, WI",
+   "latitude": 43.07,
+   "longitude": -89.42,
+   "airport": "MSN",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-milwaukee",
+   "name": "Milwaukee, WI",
+   "latitude": 43.04,
+   "longitude": -87.95,
+   "airport": "MKE",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wi-portage",
+   "name": "Portage County, WI",
+   "latitude": 44.53,
+   "longitude": -89.56,
+   "airport": "CWA",
+   "region": "US-WI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wy-buffalo",
+   "name": "Buffalo and the Bighorns, WY",
+   "latitude": 44.47,
+   "longitude": -106.73,
+   "airport": "SHR",
+   "region": "US-WY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wy-jackson",
+   "name": "Jackson Hole and Yellowstone",
+   "latitude": 43.66,
+   "longitude": -110.71,
+   "airport": "JAC",
+   "region": "US-WY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wy-lander",
+   "name": "Lander, WY",
+   "latitude": 42.74,
+   "longitude": -108.84,
+   "airport": "RIW",
+   "region": "US-WY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wy-yellowstone",
+   "name": "Yellowstone, WY",
+   "latitude": 44.69,
+   "longitude": -110.48,
+   "airport": "WYS",
+   "region": "US-WY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  }
+ ]
+}

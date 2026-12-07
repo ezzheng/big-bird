@@ -1,0 +1,3329 @@
+planner,year,week,action,species_so_far,budget_remaining
+MCTS,0,0,Stay home,0,400.00
+MCTS,0,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),56,378.68
+MCTS,0,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,74,356.95
+MCTS,0,3,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,92,329.27
+MCTS,0,4,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,113,280.44
+MCTS,0,5,Stay home,113,280.44
+MCTS,0,6,Stay home,113,280.44
+MCTS,0,7,Stay home,113,280.44
+MCTS,0,8,Stay home,113,280.44
+MCTS,0,9,Stay home,113,280.44
+MCTS,0,10,Stay home,113,280.44
+MCTS,0,11,Stay home,113,280.44
+MCTS,0,12,Stay home,113,280.44
+MCTS,0,13,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,122,263.28
+MCTS,0,14,Stay home,122,263.28
+MCTS,0,15,Windy Hill OSP -> Pearson-Arastradero Preserve,125,240.49
+MCTS,0,16,Stay home,125,240.49
+MCTS,0,17,Stay home,125,240.49
+MCTS,0,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),134,225.91
+MCTS,0,19,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,145,181.83
+MCTS,0,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,148,154.15
+MCTS,0,21,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,156,106.98
+MCTS,0,22,Stay home,156,106.98
+MCTS,0,23,Stay home,156,106.98
+MCTS,0,24,Stay home,156,106.98
+MCTS,0,25,Stay home,156,106.98
+MCTS,0,26,Stay home,156,106.98
+MCTS,0,27,Stay home,156,106.98
+MCTS,0,28,Stay home,156,106.98
+MCTS,0,29,Stay home,156,106.98
+MCTS,0,30,Stay home,156,106.98
+MCTS,0,31,Stay home,156,106.98
+MCTS,0,32,Stay home,156,106.98
+MCTS,0,33,Stay home,156,106.98
+MCTS,0,34,Stay home,156,106.98
+MCTS,0,35,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,164,76.54
+MCTS,0,36,Stay home,164,76.54
+MCTS,0,37,Stay home,164,76.54
+MCTS,0,38,Stay home,164,76.54
+MCTS,0,39,Stay home,164,76.54
+MCTS,0,40,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,174,5.32
+MCTS,0,41,Stay home,174,5.32
+MCTS,0,42,Stay home,174,5.32
+MCTS,0,43,Stay home,174,5.32
+MCTS,0,44,Stay home,174,5.32
+MCTS,0,45,Stay home,174,5.32
+MCTS,0,46,Stay home,174,5.32
+MCTS,0,47,Stay home,174,5.32
+MCTS,0,48,Stay home,174,5.32
+MCTS,0,49,Stay home,174,5.32
+MCTS,0,50,Stay home,174,5.32
+MCTS,0,51,Stay home,174,5.32
+MCTS,1,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,46,378.26
+MCTS,1,1,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,70,356.53
+MCTS,1,2,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,98,285.44
+MCTS,1,3,Stanford Dish Trail -> Lake Lagunita (SCL Co.),101,270.86
+MCTS,1,4,Stay home,101,270.86
+MCTS,1,5,Stay home,101,270.86
+MCTS,1,6,Stay home,101,270.86
+MCTS,1,7,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,118,194.08
+MCTS,1,8,Stay home,118,194.08
+MCTS,1,9,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,128,166.40
+MCTS,1,10,Stay home,128,166.40
+MCTS,1,11,Stay home,128,166.40
+MCTS,1,12,Stay home,128,166.40
+MCTS,1,13,Stay home,128,166.40
+MCTS,1,14,Stay home,128,166.40
+MCTS,1,15,Stay home,128,166.40
+MCTS,1,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),137,151.82
+MCTS,1,17,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),153,88.84
+MCTS,1,18,Stay home,153,88.84
+MCTS,1,19,Stanford Dish Trail -> Stanford University--campus,154,74.65
+MCTS,1,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),157,60.07
+MCTS,1,21,Stanford Dish Trail -> Stanford University--campus,158,45.88
+MCTS,1,22,Stay home,158,45.88
+MCTS,1,23,Stay home,158,45.88
+MCTS,1,24,Stay home,158,45.88
+MCTS,1,25,Stay home,158,45.88
+MCTS,1,26,Stay home,158,45.88
+MCTS,1,27,Stay home,158,45.88
+MCTS,1,28,Stay home,158,45.88
+MCTS,1,29,Stay home,158,45.88
+MCTS,1,30,Stay home,158,45.88
+MCTS,1,31,Stay home,158,45.88
+MCTS,1,32,Stay home,158,45.88
+MCTS,1,33,Stay home,158,45.88
+MCTS,1,34,Stay home,158,45.88
+MCTS,1,35,Stay home,158,45.88
+MCTS,1,36,Foster City Shell Bar -> Ardenwood Farm -> Coyote Hills Regional Park,164,1.00
+MCTS,1,37,Stay home,164,1.00
+MCTS,1,38,Stay home,164,1.00
+MCTS,1,39,Stay home,164,1.00
+MCTS,1,40,Stay home,164,1.00
+MCTS,1,41,Stay home,164,1.00
+MCTS,1,42,Stay home,164,1.00
+MCTS,1,43,Stay home,164,1.00
+MCTS,1,44,Stay home,164,1.00
+MCTS,1,45,Stay home,164,1.00
+MCTS,1,46,Stay home,164,1.00
+MCTS,1,47,Stay home,164,1.00
+MCTS,1,48,Stay home,164,1.00
+MCTS,1,49,Stay home,164,1.00
+MCTS,1,50,Stay home,164,1.00
+MCTS,1,51,Stay home,164,1.00
+MCTS,2,0,Stay home,0,400.00
+MCTS,2,1,Stay home,0,400.00
+MCTS,2,2,Stay home,0,400.00
+MCTS,2,3,Stay home,0,400.00
+MCTS,2,4,Stay home,0,400.00
+MCTS,2,5,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,78,328.91
+MCTS,2,6,Stay home,78,328.91
+MCTS,2,7,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,89,311.37
+MCTS,2,8,Stay home,89,311.37
+MCTS,2,9,Stay home,89,311.37
+MCTS,2,10,Stay home,89,311.37
+MCTS,2,11,Stay home,89,311.37
+MCTS,2,12,Stay home,89,311.37
+MCTS,2,13,Stay home,89,311.37
+MCTS,2,14,Stay home,89,311.37
+MCTS,2,15,Stay home,89,311.37
+MCTS,2,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,106,293.62
+MCTS,2,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,118,265.94
+MCTS,2,18,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),136,202.96
+MCTS,2,19,Stay home,136,202.96
+MCTS,2,20,Stanford Dish Trail -> Stanford University--campus,140,188.77
+MCTS,2,21,Stanford Dish Trail -> Stanford University--campus,141,174.58
+MCTS,2,22,Stay home,141,174.58
+MCTS,2,23,Stay home,141,174.58
+MCTS,2,24,Stay home,141,174.58
+MCTS,2,25,Stay home,141,174.58
+MCTS,2,26,Stay home,141,174.58
+MCTS,2,27,Stay home,141,174.58
+MCTS,2,28,Stay home,141,174.58
+MCTS,2,29,Stay home,141,174.58
+MCTS,2,30,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,146,145.16
+MCTS,2,31,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,149,117.48
+MCTS,2,32,Stay home,149,117.48
+MCTS,2,33,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,155,86.68
+MCTS,2,34,Stay home,155,86.68
+MCTS,2,35,Stay home,155,86.68
+MCTS,2,36,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,161,56.23
+MCTS,2,37,Stay home,161,56.23
+MCTS,2,38,Stay home,161,56.23
+MCTS,2,39,Stay home,161,56.23
+MCTS,2,40,Stay home,161,56.23
+MCTS,2,41,Stay home,161,56.23
+MCTS,2,42,Stay home,161,56.23
+MCTS,2,43,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,167,4.02
+MCTS,2,44,Stay home,167,4.02
+MCTS,2,45,Stay home,167,4.02
+MCTS,2,46,Stay home,167,4.02
+MCTS,2,47,Stay home,167,4.02
+MCTS,2,48,Stay home,167,4.02
+MCTS,2,49,Stay home,167,4.02
+MCTS,2,50,Stay home,167,4.02
+MCTS,2,51,Stay home,167,4.02
+MCTS,3,0,Stay home,0,400.00
+MCTS,3,1,Stay home,0,400.00
+MCTS,3,2,Stay home,0,400.00
+MCTS,3,3,Stay home,0,400.00
+MCTS,3,4,Stay home,0,400.00
+MCTS,3,5,Stay home,0,400.00
+MCTS,3,6,Stay home,0,400.00
+MCTS,3,7,Stay home,0,400.00
+MCTS,3,8,Stay home,0,400.00
+MCTS,3,9,Stay home,0,400.00
+MCTS,3,10,Stay home,0,400.00
+MCTS,3,11,Stay home,0,400.00
+MCTS,3,12,Stay home,0,400.00
+MCTS,3,13,Stay home,0,400.00
+MCTS,3,14,Stay home,0,400.00
+MCTS,3,15,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,62,378.26
+MCTS,3,16,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,94,297.65
+MCTS,3,17,Stanford Dish Trail -> Stanford University--campus,102,283.46
+MCTS,3,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,111,255.78
+MCTS,3,19,Stanford Dish Trail -> Ardenwood Farm -> Coyote Hills Regional Park,121,224.38
+MCTS,3,20,Stanford Dish Trail -> Emily Renzel Wetlands,124,205.73
+MCTS,3,21,Stay home,124,205.73
+MCTS,3,22,Stay home,124,205.73
+MCTS,3,23,Stay home,124,205.73
+MCTS,3,24,Stay home,124,205.73
+MCTS,3,25,Stay home,124,205.73
+MCTS,3,26,Stay home,124,205.73
+MCTS,3,27,Stay home,124,205.73
+MCTS,3,28,Stay home,124,205.73
+MCTS,3,29,Stay home,124,205.73
+MCTS,3,30,Stay home,124,205.73
+MCTS,3,31,Sunnyvale WPCP--East Pond -> Sunnyvale Baylands Park -> Charleston Slough/Coast Casey Forebay,134,177.75
+MCTS,3,32,Stay home,134,177.75
+MCTS,3,33,Stay home,134,177.75
+MCTS,3,34,Stay home,134,177.75
+MCTS,3,35,Stay home,134,177.75
+MCTS,3,36,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,143,106.54
+MCTS,3,37,Stay home,143,106.54
+MCTS,3,38,Shoreline Park--Shoreline Lake area -> Ardenwood Farm -> Coyote Hills Regional Park,150,73.66
+MCTS,3,39,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,156,42.86
+MCTS,3,40,Stay home,156,42.86
+MCTS,3,41,Stay home,156,42.86
+MCTS,3,42,Stay home,156,42.86
+MCTS,3,43,Stay home,156,42.86
+MCTS,3,44,Stay home,156,42.86
+MCTS,3,45,Stay home,156,42.86
+MCTS,3,46,Stay home,156,42.86
+MCTS,3,47,Stay home,156,42.86
+MCTS,3,48,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,169,2.65
+MCTS,3,49,Stay home,169,2.65
+MCTS,3,50,Stay home,169,2.65
+MCTS,3,51,Stay home,169,2.65
+MCTS,4,0,Stay home,0,400.00
+MCTS,4,1,Stay home,0,400.00
+MCTS,4,2,Stay home,0,400.00
+MCTS,4,3,Stay home,0,400.00
+MCTS,4,4,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,67,327.06
+MCTS,4,5,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,81,309.52
+MCTS,4,6,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,94,278.72
+MCTS,4,7,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,98,261.18
+MCTS,4,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),104,246.60
+MCTS,4,9,Stay home,104,246.60
+MCTS,4,10,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,116,224.86
+MCTS,4,11,Stay home,116,224.86
+MCTS,4,12,Stay home,116,224.86
+MCTS,4,13,Stay home,116,224.86
+MCTS,4,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),126,203.55
+MCTS,4,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,135,175.87
+MCTS,4,16,Coyote Point County Park -> Hayward Regional Shoreline -> Ardenwood Farm,144,128.04
+MCTS,4,17,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),156,65.06
+MCTS,4,18,Stay home,156,65.06
+MCTS,4,19,Stanford Dish Trail -> Stanford University--campus,157,50.87
+MCTS,4,20,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,159,6.51
+MCTS,4,21,Stay home,159,6.51
+MCTS,4,22,Stay home,159,6.51
+MCTS,4,23,Stay home,159,6.51
+MCTS,4,24,Stay home,159,6.51
+MCTS,4,25,Stay home,159,6.51
+MCTS,4,26,Stay home,159,6.51
+MCTS,4,27,Stay home,159,6.51
+MCTS,4,28,Stay home,159,6.51
+MCTS,4,29,Stay home,159,6.51
+MCTS,4,30,Stay home,159,6.51
+MCTS,4,31,Stay home,159,6.51
+MCTS,4,32,Stay home,159,6.51
+MCTS,4,33,Stay home,159,6.51
+MCTS,4,34,Stay home,159,6.51
+MCTS,4,35,Stay home,159,6.51
+MCTS,4,36,Stay home,159,6.51
+MCTS,4,37,Stay home,159,6.51
+MCTS,4,38,Stay home,159,6.51
+MCTS,4,39,Stay home,159,6.51
+MCTS,4,40,Stay home,159,6.51
+MCTS,4,41,Stay home,159,6.51
+MCTS,4,42,Stay home,159,6.51
+MCTS,4,43,Stay home,159,6.51
+MCTS,4,44,Stay home,159,6.51
+MCTS,4,45,Stay home,159,6.51
+MCTS,4,46,Stay home,159,6.51
+MCTS,4,47,Stay home,159,6.51
+MCTS,4,48,Stay home,159,6.51
+MCTS,4,49,Stay home,159,6.51
+MCTS,4,50,Stay home,159,6.51
+MCTS,4,51,Stay home,159,6.51
+MCTS,5,0,Stay home,0,400.00
+MCTS,5,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),51,378.68
+MCTS,5,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,74,356.95
+MCTS,5,3,Stanford Dish Trail -> Lake Lagunita (SCL Co.),86,342.37
+MCTS,5,4,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,106,290.16
+MCTS,5,5,Stay home,106,290.16
+MCTS,5,6,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,112,262.48
+MCTS,5,7,Stay home,112,262.48
+MCTS,5,8,Stay home,112,262.48
+MCTS,5,9,Stay home,112,262.48
+MCTS,5,10,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,122,218.12
+MCTS,5,11,Stay home,122,218.12
+MCTS,5,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),123,203.54
+MCTS,5,13,Stay home,123,203.54
+MCTS,5,14,Stay home,123,203.54
+MCTS,5,15,Stay home,123,203.54
+MCTS,5,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,133,185.79
+MCTS,5,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),139,171.21
+MCTS,5,18,La Honda Creek OSP (lower) -> Pigeon Pt. -> Hayward Regional Shoreline,153,91.82
+MCTS,5,19,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,158,62.40
+MCTS,5,20,Stay home,158,62.40
+MCTS,5,21,Stay home,158,62.40
+MCTS,5,22,Stay home,158,62.40
+MCTS,5,23,Stay home,158,62.40
+MCTS,5,24,Stay home,158,62.40
+MCTS,5,25,Stay home,158,62.40
+MCTS,5,26,Stay home,158,62.40
+MCTS,5,27,Stay home,158,62.40
+MCTS,5,28,Stay home,158,62.40
+MCTS,5,29,Stay home,158,62.40
+MCTS,5,30,Stay home,158,62.40
+MCTS,5,31,Stay home,158,62.40
+MCTS,5,32,Stay home,158,62.40
+MCTS,5,33,Stay home,158,62.40
+MCTS,5,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,160,34.72
+MCTS,5,35,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,164,4.27
+MCTS,5,36,Stay home,164,4.27
+MCTS,5,37,Stay home,164,4.27
+MCTS,5,38,Stay home,164,4.27
+MCTS,5,39,Stay home,164,4.27
+MCTS,5,40,Stay home,164,4.27
+MCTS,5,41,Stay home,164,4.27
+MCTS,5,42,Stay home,164,4.27
+MCTS,5,43,Stay home,164,4.27
+MCTS,5,44,Stay home,164,4.27
+MCTS,5,45,Stay home,164,4.27
+MCTS,5,46,Stay home,164,4.27
+MCTS,5,47,Stay home,164,4.27
+MCTS,5,48,Stay home,164,4.27
+MCTS,5,49,Stay home,164,4.27
+MCTS,5,50,Stay home,164,4.27
+MCTS,5,51,Stay home,164,4.27
+MCTS,6,0,Stay home,0,400.00
+MCTS,6,1,Stay home,0,400.00
+MCTS,6,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,58,378.26
+MCTS,6,3,Stanford Dish Trail -> Lake Lagunita (SCL Co.),68,363.68
+MCTS,6,4,Stay home,68,363.68
+MCTS,6,5,Stay home,68,363.68
+MCTS,6,6,Stay home,68,363.68
+MCTS,6,7,Stay home,68,363.68
+MCTS,6,8,Stay home,68,363.68
+MCTS,6,9,Stay home,68,363.68
+MCTS,6,10,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,91,336.01
+MCTS,6,11,Stay home,91,336.01
+MCTS,6,12,Pearson-Arastradero Preserve -> Stanford Dish Trail,100,318.26
+MCTS,6,13,Quarry Lakes Regional Park -> Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline,113,274.24
+MCTS,6,14,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,124,246.56
+MCTS,6,15,Stay home,124,246.56
+MCTS,6,16,Stay home,124,246.56
+MCTS,6,17,Stay home,124,246.56
+MCTS,6,18,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,140,199.40
+MCTS,6,19,Stay home,140,199.40
+MCTS,6,20,Stanford Dish Trail -> Stanford University--campus,143,185.21
+MCTS,6,21,Stay home,143,185.21
+MCTS,6,22,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,147,157.53
+MCTS,6,23,Stay home,147,157.53
+MCTS,6,24,Stay home,147,157.53
+MCTS,6,25,Stay home,147,157.53
+MCTS,6,26,Stay home,147,157.53
+MCTS,6,27,Stay home,147,157.53
+MCTS,6,28,Stay home,147,157.53
+MCTS,6,29,Stay home,147,157.53
+MCTS,6,30,Stay home,147,157.53
+MCTS,6,31,Stay home,147,157.53
+MCTS,6,32,Stay home,147,157.53
+MCTS,6,33,Stay home,147,157.53
+MCTS,6,34,Stay home,147,157.53
+MCTS,6,35,Stay home,147,157.53
+MCTS,6,36,Stay home,147,157.53
+MCTS,6,37,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,157,86.32
+MCTS,6,38,Stay home,157,86.32
+MCTS,6,39,Stay home,157,86.32
+MCTS,6,40,Stay home,157,86.32
+MCTS,6,41,Stay home,157,86.32
+MCTS,6,42,Stay home,157,86.32
+MCTS,6,43,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,161,41.61
+MCTS,6,44,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,166,0.40
+MCTS,6,45,Stay home,166,0.40
+MCTS,6,46,Stay home,166,0.40
+MCTS,6,47,Stay home,166,0.40
+MCTS,6,48,Stay home,166,0.40
+MCTS,6,49,Stay home,166,0.40
+MCTS,6,50,Stay home,166,0.40
+MCTS,6,51,Stay home,166,0.40
+MCTS,7,0,Stay home,0,400.00
+MCTS,7,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),53,378.68
+MCTS,7,2,Stay home,53,378.68
+MCTS,7,3,Stay home,53,378.68
+MCTS,7,4,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),80,357.37
+MCTS,7,5,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,111,308.54
+MCTS,7,6,Stay home,111,308.54
+MCTS,7,7,Stay home,111,308.54
+MCTS,7,8,Stay home,111,308.54
+MCTS,7,9,Stay home,111,308.54
+MCTS,7,10,Stay home,111,308.54
+MCTS,7,11,Pearson-Arastradero Preserve -> Stanford Dish Trail,115,290.78
+MCTS,7,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),120,276.20
+MCTS,7,13,Stay home,120,276.20
+MCTS,7,14,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,129,248.53
+MCTS,7,15,Windy Hill OSP -> Pearson-Arastradero Preserve,132,225.74
+MCTS,7,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),135,211.16
+MCTS,7,17,Stay home,135,211.16
+MCTS,7,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),139,196.58
+MCTS,7,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),142,182.00
+MCTS,7,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),147,167.42
+MCTS,7,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),153,152.84
+MCTS,7,22,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,160,105.67
+MCTS,7,23,Stay home,160,105.67
+MCTS,7,24,Stay home,160,105.67
+MCTS,7,25,Stay home,160,105.67
+MCTS,7,26,Stay home,160,105.67
+MCTS,7,27,Stay home,160,105.67
+MCTS,7,28,Stay home,160,105.67
+MCTS,7,29,Stay home,160,105.67
+MCTS,7,30,Stay home,160,105.67
+MCTS,7,31,Stay home,160,105.67
+MCTS,7,32,Lake Merced--Concrete Bridge area -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Hayward Regional Shoreline,169,36.91
+MCTS,7,33,Stay home,169,36.91
+MCTS,7,34,Stay home,169,36.91
+MCTS,7,35,Stay home,169,36.91
+MCTS,7,36,Charleston Slough/Coast Casey Forebay -> Ardenwood Farm -> Coyote Hills Regional Park,172,4.28
+MCTS,7,37,Stay home,172,4.28
+MCTS,7,38,Stay home,172,4.28
+MCTS,7,39,Stay home,172,4.28
+MCTS,7,40,Stay home,172,4.28
+MCTS,7,41,Stay home,172,4.28
+MCTS,7,42,Stay home,172,4.28
+MCTS,7,43,Stay home,172,4.28
+MCTS,7,44,Stay home,172,4.28
+MCTS,7,45,Stay home,172,4.28
+MCTS,7,46,Stay home,172,4.28
+MCTS,7,47,Stay home,172,4.28
+MCTS,7,48,Stay home,172,4.28
+MCTS,7,49,Stay home,172,4.28
+MCTS,7,50,Stay home,172,4.28
+MCTS,7,51,Stay home,172,4.28
+MCTS,8,0,Stay home,0,400.00
+MCTS,8,1,Stay home,0,400.00
+MCTS,8,2,Stay home,0,400.00
+MCTS,8,3,Stay home,0,400.00
+MCTS,8,4,Stay home,0,400.00
+MCTS,8,5,Stay home,0,400.00
+MCTS,8,6,Stay home,0,400.00
+MCTS,8,7,Stay home,0,400.00
+MCTS,8,8,Stay home,0,400.00
+MCTS,8,9,Stay home,0,400.00
+MCTS,8,10,Stay home,0,400.00
+MCTS,8,11,Stay home,0,400.00
+MCTS,8,12,Stay home,0,400.00
+MCTS,8,13,Stay home,0,400.00
+MCTS,8,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),57,378.68
+MCTS,8,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,98,351.01
+MCTS,8,16,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),106,329.69
+MCTS,8,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,117,302.02
+MCTS,8,18,La Honda Creek OSP (lower) -> Pigeon Pt. -> Hayward Regional Shoreline,129,222.63
+MCTS,8,19,Pearson-Arastradero Preserve -> Stanford Dish Trail,131,204.88
+MCTS,8,20,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,138,157.71
+MCTS,8,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),141,143.13
+MCTS,8,22,Stay home,141,143.13
+MCTS,8,23,Stay home,141,143.13
+MCTS,8,24,Stay home,141,143.13
+MCTS,8,25,Stay home,141,143.13
+MCTS,8,26,Stay home,141,143.13
+MCTS,8,27,Stay home,141,143.13
+MCTS,8,28,Stay home,141,143.13
+MCTS,8,29,Stay home,141,143.13
+MCTS,8,30,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,145,90.78
+MCTS,8,31,Stay home,145,90.78
+MCTS,8,32,Stay home,145,90.78
+MCTS,8,33,Stay home,145,90.78
+MCTS,8,34,Charleston Slough/Coast Casey Forebay -> Ardenwood Farm -> Coyote Hills Regional Park,154,58.14
+MCTS,8,35,Stay home,154,58.14
+MCTS,8,36,Stay home,154,58.14
+MCTS,8,37,Stay home,154,58.14
+MCTS,8,38,Stay home,154,58.14
+MCTS,8,39,Stay home,154,58.14
+MCTS,8,40,Stay home,154,58.14
+MCTS,8,41,Stay home,154,58.14
+MCTS,8,42,Stay home,154,58.14
+MCTS,8,43,Stay home,154,58.14
+MCTS,8,44,MLK Jr. Regional Shoreline -> Ballena Bay -> Coyote Hills Regional Park,158,0.78
+MCTS,8,45,Stay home,158,0.78
+MCTS,8,46,Stay home,158,0.78
+MCTS,8,47,Stay home,158,0.78
+MCTS,8,48,Stay home,158,0.78
+MCTS,8,49,Stay home,158,0.78
+MCTS,8,50,Stay home,158,0.78
+MCTS,8,51,Stay home,158,0.78
+MCTS,9,0,Stay home,0,400.00
+MCTS,9,1,Stay home,0,400.00
+MCTS,9,2,Stay home,0,400.00
+MCTS,9,3,Stay home,0,400.00
+MCTS,9,4,Stay home,0,400.00
+MCTS,9,5,Stay home,0,400.00
+MCTS,9,6,Stay home,0,400.00
+MCTS,9,7,Stay home,0,400.00
+MCTS,9,8,Stay home,0,400.00
+MCTS,9,9,Stay home,0,400.00
+MCTS,9,10,Stay home,0,400.00
+MCTS,9,11,Stay home,0,400.00
+MCTS,9,12,Stay home,0,400.00
+MCTS,9,13,Stay home,0,400.00
+MCTS,9,14,Stay home,0,400.00
+MCTS,9,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),59,378.68
+MCTS,9,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),75,364.10
+MCTS,9,17,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,100,283.49
+MCTS,9,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,110,255.81
+MCTS,9,19,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,118,234.08
+MCTS,9,20,Stay home,118,234.08
+MCTS,9,21,Stanford Dish Trail -> Stanford University--campus,121,219.89
+MCTS,9,22,Stay home,121,219.89
+MCTS,9,23,Stay home,121,219.89
+MCTS,9,24,Stay home,121,219.89
+MCTS,9,25,Stay home,121,219.89
+MCTS,9,26,Stay home,121,219.89
+MCTS,9,27,Stay home,121,219.89
+MCTS,9,28,Stay home,121,219.89
+MCTS,9,29,Stay home,121,219.89
+MCTS,9,30,Stay home,121,219.89
+MCTS,9,31,Stay home,121,219.89
+MCTS,9,32,Stay home,121,219.89
+MCTS,9,33,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,131,192.21
+MCTS,9,34,Stay home,131,192.21
+MCTS,9,35,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,141,161.41
+MCTS,9,36,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Charleston Slough/Coast Casey Forebay,148,95.66
+MCTS,9,37,Stay home,148,95.66
+MCTS,9,38,Stay home,148,95.66
+MCTS,9,39,Stay home,148,95.66
+MCTS,9,40,Stay home,148,95.66
+MCTS,9,41,Stay home,148,95.66
+MCTS,9,42,Stay home,148,95.66
+MCTS,9,43,Stay home,148,95.66
+MCTS,9,44,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,157,43.30
+MCTS,9,45,Shoreline Park--Shoreline Lake area -> Ardenwood Farm -> Coyote Hills Regional Park,165,10.43
+MCTS,9,46,Stanford University--campus,167,0.12
+MCTS,9,47,Stay home,167,0.12
+MCTS,9,48,Stay home,167,0.12
+MCTS,9,49,Stay home,167,0.12
+MCTS,9,50,Stay home,167,0.12
+MCTS,9,51,Stay home,167,0.12
+MCTS,10,0,Stay home,0,400.00
+MCTS,10,1,Stay home,0,400.00
+MCTS,10,2,Stay home,0,400.00
+MCTS,10,3,Stay home,0,400.00
+MCTS,10,4,Stay home,0,400.00
+MCTS,10,5,Stay home,0,400.00
+MCTS,10,6,Stay home,0,400.00
+MCTS,10,7,Stay home,0,400.00
+MCTS,10,8,Stay home,0,400.00
+MCTS,10,9,Stay home,0,400.00
+MCTS,10,10,Stay home,0,400.00
+MCTS,10,11,Stay home,0,400.00
+MCTS,10,12,Rodeo Lagoon (including beach and offshore) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,81,322.20
+MCTS,10,13,Stay home,81,322.20
+MCTS,10,14,Stay home,81,322.20
+MCTS,10,15,Stay home,81,322.20
+MCTS,10,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),95,307.62
+MCTS,10,17,Stay home,95,307.62
+MCTS,10,18,Stay home,95,307.62
+MCTS,10,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),99,293.04
+MCTS,10,20,La Honda Creek OSP (lower) -> Burleigh Murray SP -> Hayward Regional Shoreline,120,225.58
+MCTS,10,21,Stanford Dish Trail -> Emily Renzel Wetlands,126,206.92
+MCTS,10,22,Emily Renzel Wetlands -> Palo Alto Baylands,130,190.23
+MCTS,10,23,Stay home,130,190.23
+MCTS,10,24,Stay home,130,190.23
+MCTS,10,25,Stay home,130,190.23
+MCTS,10,26,Stay home,130,190.23
+MCTS,10,27,Stay home,130,190.23
+MCTS,10,28,Stay home,130,190.23
+MCTS,10,29,Stay home,130,190.23
+MCTS,10,30,Stay home,130,190.23
+MCTS,10,31,Stay home,130,190.23
+MCTS,10,32,Stay home,130,190.23
+MCTS,10,33,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,140,119.36
+MCTS,10,34,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,147,88.91
+MCTS,10,35,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,150,58.46
+MCTS,10,36,Stay home,150,58.46
+MCTS,10,37,Stay home,150,58.46
+MCTS,10,38,Stay home,150,58.46
+MCTS,10,39,Stay home,150,58.46
+MCTS,10,40,Stay home,150,58.46
+MCTS,10,41,Stay home,150,58.46
+MCTS,10,42,Stay home,150,58.46
+MCTS,10,43,Stay home,150,58.46
+MCTS,10,44,Quarry Lakes Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,162,4.26
+MCTS,10,45,Stay home,162,4.26
+MCTS,10,46,Stay home,162,4.26
+MCTS,10,47,Stay home,162,4.26
+MCTS,10,48,Stay home,162,4.26
+MCTS,10,49,Stay home,162,4.26
+MCTS,10,50,Stay home,162,4.26
+MCTS,10,51,Stay home,162,4.26
+MCTS,11,0,Stay home,0,400.00
+MCTS,11,1,Stay home,0,400.00
+MCTS,11,2,Stay home,0,400.00
+MCTS,11,3,Stay home,0,400.00
+MCTS,11,4,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,75,328.91
+MCTS,11,5,Stay home,75,328.91
+MCTS,11,6,Stay home,75,328.91
+MCTS,11,7,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,90,311.37
+MCTS,11,8,Stay home,90,311.37
+MCTS,11,9,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,111,283.70
+MCTS,11,10,Stay home,111,283.70
+MCTS,11,11,Stay home,111,283.70
+MCTS,11,12,Stay home,111,283.70
+MCTS,11,13,Stay home,111,283.70
+MCTS,11,14,Stay home,111,283.70
+MCTS,11,15,Stay home,111,283.70
+MCTS,11,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,122,265.94
+MCTS,11,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,131,238.27
+MCTS,11,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,141,210.59
+MCTS,11,19,Pearson-Arastradero Preserve -> Stanford Dish Trail,144,192.84
+MCTS,11,20,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,151,145.67
+MCTS,11,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),153,131.09
+MCTS,11,22,Stanford Dish Trail -> Stanford University--campus,156,116.90
+MCTS,11,23,Stay home,156,116.90
+MCTS,11,24,Stay home,156,116.90
+MCTS,11,25,Stay home,156,116.90
+MCTS,11,26,Stay home,156,116.90
+MCTS,11,27,Stay home,156,116.90
+MCTS,11,28,Stay home,156,116.90
+MCTS,11,29,Stay home,156,116.90
+MCTS,11,30,Stay home,156,116.90
+MCTS,11,31,Stay home,156,116.90
+MCTS,11,32,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Hayward Regional Shoreline -> Coyote Hills Regional Park,166,46.81
+MCTS,11,33,Stay home,166,46.81
+MCTS,11,34,Stay home,166,46.81
+MCTS,11,35,Stay home,166,46.81
+MCTS,11,36,Stay home,166,46.81
+MCTS,11,37,Stay home,166,46.81
+MCTS,11,38,Stay home,166,46.81
+MCTS,11,39,Stay home,166,46.81
+MCTS,11,40,Stay home,166,46.81
+MCTS,11,41,Stay home,166,46.81
+MCTS,11,42,Foster City Shell Bar -> Hayward Regional Shoreline -> Ardenwood Farm,171,0.75
+MCTS,11,43,Stay home,171,0.75
+MCTS,11,44,Stay home,171,0.75
+MCTS,11,45,Stay home,171,0.75
+MCTS,11,46,Stay home,171,0.75
+MCTS,11,47,Stay home,171,0.75
+MCTS,11,48,Stay home,171,0.75
+MCTS,11,49,Stay home,171,0.75
+MCTS,11,50,Stay home,171,0.75
+MCTS,11,51,Stay home,171,0.75
+MCTS,12,0,Stay home,0,400.00
+MCTS,12,1,Stay home,0,400.00
+MCTS,12,2,Stay home,0,400.00
+MCTS,12,3,Stay home,0,400.00
+MCTS,12,4,Stay home,0,400.00
+MCTS,12,5,Stay home,0,400.00
+MCTS,12,6,Stay home,0,400.00
+MCTS,12,7,Stay home,0,400.00
+MCTS,12,8,Stay home,0,400.00
+MCTS,12,9,Stay home,0,400.00
+MCTS,12,10,Stay home,0,400.00
+MCTS,12,11,Stay home,0,400.00
+MCTS,12,12,Stay home,0,400.00
+MCTS,12,13,Stay home,0,400.00
+MCTS,12,14,Rodeo Lagoon (including beach and offshore) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,91,322.20
+MCTS,12,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,101,304.45
+MCTS,12,16,Stay home,101,304.45
+MCTS,12,17,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,112,282.71
+MCTS,12,18,Stay home,112,282.71
+MCTS,12,19,Stay home,112,282.71
+MCTS,12,20,La Honda Creek OSP (lower) -> Burleigh Murray SP -> Hayward Regional Shoreline,131,215.25
+MCTS,12,21,Stay home,131,215.25
+MCTS,12,22,Stay home,131,215.25
+MCTS,12,23,Stay home,131,215.25
+MCTS,12,24,Stay home,131,215.25
+MCTS,12,25,Sunnyvale WPCP--East Pond -> Sunnyvale Baylands Park -> Charleston Slough/Coast Casey Forebay,138,187.27
+MCTS,12,26,Don Edwards NWR (ALA Co.) -> Hayward Regional Shoreline -> Coyote Hills Regional Park,143,144.30
+MCTS,12,27,Stay home,143,144.30
+MCTS,12,28,Stay home,143,144.30
+MCTS,12,29,Stay home,143,144.30
+MCTS,12,30,Stay home,143,144.30
+MCTS,12,31,Stay home,143,144.30
+MCTS,12,32,Stay home,143,144.30
+MCTS,12,33,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,154,73.09
+MCTS,12,34,Stay home,154,73.09
+MCTS,12,35,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,159,45.42
+MCTS,12,36,Stay home,159,45.42
+MCTS,12,37,Stay home,159,45.42
+MCTS,12,38,Stay home,159,45.42
+MCTS,12,39,Stay home,159,45.42
+MCTS,12,40,Stay home,159,45.42
+MCTS,12,41,Stay home,159,45.42
+MCTS,12,42,Stay home,159,45.42
+MCTS,12,43,Stay home,159,45.42
+MCTS,12,44,Nob Hill Pond -> Hayward Regional Shoreline -> Coyote Hills Regional Park,164,0.21
+MCTS,12,45,Stay home,164,0.21
+MCTS,12,46,Stay home,164,0.21
+MCTS,12,47,Stay home,164,0.21
+MCTS,12,48,Stay home,164,0.21
+MCTS,12,49,Stay home,164,0.21
+MCTS,12,50,Stay home,164,0.21
+MCTS,12,51,Stay home,164,0.21
+MCTS,13,0,Stay home,0,400.00
+MCTS,13,1,Stay home,0,400.00
+MCTS,13,2,Stay home,0,400.00
+MCTS,13,3,Stay home,0,400.00
+MCTS,13,4,Stay home,0,400.00
+MCTS,13,5,Stay home,0,400.00
+MCTS,13,6,Stay home,0,400.00
+MCTS,13,7,Stay home,0,400.00
+MCTS,13,8,Stay home,0,400.00
+MCTS,13,9,Stay home,0,400.00
+MCTS,13,10,Stay home,0,400.00
+MCTS,13,11,Stay home,0,400.00
+MCTS,13,12,Stay home,0,400.00
+MCTS,13,13,Stay home,0,400.00
+MCTS,13,14,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,67,378.26
+MCTS,13,15,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,101,297.65
+MCTS,13,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),109,283.07
+MCTS,13,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,127,255.39
+MCTS,13,18,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,131,238.23
+MCTS,13,19,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,141,193.87
+MCTS,13,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),142,179.29
+MCTS,13,21,Stay home,142,179.29
+MCTS,13,22,Stay home,142,179.29
+MCTS,13,23,Stanford Dish Trail -> Lake Lagunita (SCL Co.),144,164.71
+MCTS,13,24,Stay home,144,164.71
+MCTS,13,25,Stay home,144,164.71
+MCTS,13,26,Seal Point Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,147,117.97
+MCTS,13,27,Stay home,147,117.97
+MCTS,13,28,Stay home,147,117.97
+MCTS,13,29,Stay home,147,117.97
+MCTS,13,30,Stay home,147,117.97
+MCTS,13,31,Stay home,147,117.97
+MCTS,13,32,Stay home,147,117.97
+MCTS,13,33,Stay home,147,117.97
+MCTS,13,34,Stay home,147,117.97
+MCTS,13,35,Stay home,147,117.97
+MCTS,13,36,Stay home,147,117.97
+MCTS,13,37,Stay home,147,117.97
+MCTS,13,38,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,152,73.26
+MCTS,13,39,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,160,42.81
+MCTS,13,40,Stay home,160,42.81
+MCTS,13,41,Stay home,160,42.81
+MCTS,13,42,Stay home,160,42.81
+MCTS,13,43,Stay home,160,42.81
+MCTS,13,44,Stay home,160,42.81
+MCTS,13,45,Stay home,160,42.81
+MCTS,13,46,Stay home,160,42.81
+MCTS,13,47,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,166,1.60
+MCTS,13,48,Stay home,166,1.60
+MCTS,13,49,Stay home,166,1.60
+MCTS,13,50,Stay home,166,1.60
+MCTS,13,51,Stay home,166,1.60
+MCTS,14,0,Stay home,0,400.00
+MCTS,14,1,Stay home,0,400.00
+MCTS,14,2,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,70,327.06
+MCTS,14,3,Stay home,70,327.06
+MCTS,14,4,Stay home,70,327.06
+MCTS,14,5,Stay home,70,327.06
+MCTS,14,6,Stanford Dish Trail -> Lake Lagunita (SCL Co.),81,312.48
+MCTS,14,7,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,87,294.94
+MCTS,14,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),95,280.36
+MCTS,14,9,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,113,203.58
+MCTS,14,10,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,127,175.90
+MCTS,14,11,Stay home,127,175.90
+MCTS,14,12,Stay home,127,175.90
+MCTS,14,13,Stanford Dish Trail -> Lake Lagunita (SCL Co.),130,161.32
+MCTS,14,14,Stay home,130,161.32
+MCTS,14,15,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),144,98.34
+MCTS,14,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,157,70.66
+MCTS,14,17,Stay home,157,70.66
+MCTS,14,18,Stay home,157,70.66
+MCTS,14,19,Pearson-Arastradero Preserve -> Stanford Dish Trail,158,52.91
+MCTS,14,20,Stay home,158,52.91
+MCTS,14,21,Stay home,158,52.91
+MCTS,14,22,Stay home,158,52.91
+MCTS,14,23,Stay home,158,52.91
+MCTS,14,24,Stay home,158,52.91
+MCTS,14,25,Stay home,158,52.91
+MCTS,14,26,Stay home,158,52.91
+MCTS,14,27,Stay home,158,52.91
+MCTS,14,28,Stay home,158,52.91
+MCTS,14,29,Stay home,158,52.91
+MCTS,14,30,Stay home,158,52.91
+MCTS,14,31,Stay home,158,52.91
+MCTS,14,32,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,161,23.48
+MCTS,14,33,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),164,2.17
+MCTS,14,34,Stay home,164,2.17
+MCTS,14,35,Stay home,164,2.17
+MCTS,14,36,Stay home,164,2.17
+MCTS,14,37,Stay home,164,2.17
+MCTS,14,38,Stay home,164,2.17
+MCTS,14,39,Stay home,164,2.17
+MCTS,14,40,Stay home,164,2.17
+MCTS,14,41,Stay home,164,2.17
+MCTS,14,42,Stay home,164,2.17
+MCTS,14,43,Stay home,164,2.17
+MCTS,14,44,Stay home,164,2.17
+MCTS,14,45,Stay home,164,2.17
+MCTS,14,46,Stay home,164,2.17
+MCTS,14,47,Stay home,164,2.17
+MCTS,14,48,Stay home,164,2.17
+MCTS,14,49,Stay home,164,2.17
+MCTS,14,50,Stay home,164,2.17
+MCTS,14,51,Stay home,164,2.17
+MCTS,15,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,42,378.26
+MCTS,15,1,Stay home,42,378.26
+MCTS,15,2,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),73,356.95
+MCTS,15,3,Stay home,73,356.95
+MCTS,15,4,Stanford Dish Trail -> Lake Lagunita (SCL Co.),85,342.37
+MCTS,15,5,Stay home,85,342.37
+MCTS,15,6,Stay home,85,342.37
+MCTS,15,7,Stay home,85,342.37
+MCTS,15,8,Stay home,85,342.37
+MCTS,15,9,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,99,314.69
+MCTS,15,10,Stay home,99,314.69
+MCTS,15,11,Stay home,99,314.69
+MCTS,15,12,Stay home,99,314.69
+MCTS,15,13,Stay home,99,314.69
+MCTS,15,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),108,293.38
+MCTS,15,15,Stay home,108,293.38
+MCTS,15,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),112,278.80
+MCTS,15,17,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),132,215.81
+MCTS,15,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),138,201.23
+MCTS,15,19,Stanford Dish Trail -> Stanford University--campus,143,187.04
+MCTS,15,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,147,159.37
+MCTS,15,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),149,144.79
+MCTS,15,22,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,153,100.70
+MCTS,15,23,Stay home,153,100.70
+MCTS,15,24,Stay home,153,100.70
+MCTS,15,25,Stay home,153,100.70
+MCTS,15,26,Stay home,153,100.70
+MCTS,15,27,Stay home,153,100.70
+MCTS,15,28,Stay home,153,100.70
+MCTS,15,29,Stay home,153,100.70
+MCTS,15,30,Stay home,153,100.70
+MCTS,15,31,San Leandro Marina -> Hayward Regional Shoreline -> Coyote Hills Regional Park,158,50.38
+MCTS,15,32,Stay home,158,50.38
+MCTS,15,33,Stay home,158,50.38
+MCTS,15,34,Stay home,158,50.38
+MCTS,15,35,Stay home,158,50.38
+MCTS,15,36,Stay home,158,50.38
+MCTS,15,37,Stay home,158,50.38
+MCTS,15,38,Stay home,158,50.38
+MCTS,15,39,Stay home,158,50.38
+MCTS,15,40,Stay home,158,50.38
+MCTS,15,41,Foster City Shell Bar -> Hayward Regional Shoreline -> Coyote Hills Regional Park,166,3.32
+MCTS,15,42,Stay home,166,3.32
+MCTS,15,43,Stay home,166,3.32
+MCTS,15,44,Stay home,166,3.32
+MCTS,15,45,Stay home,166,3.32
+MCTS,15,46,Stay home,166,3.32
+MCTS,15,47,Stay home,166,3.32
+MCTS,15,48,Stay home,166,3.32
+MCTS,15,49,Stay home,166,3.32
+MCTS,15,50,Stay home,166,3.32
+MCTS,15,51,Stay home,166,3.32
+MCTS,16,0,Stay home,0,400.00
+MCTS,16,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),53,378.68
+MCTS,16,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,75,356.95
+MCTS,16,3,Stay home,75,356.95
+MCTS,16,4,Stay home,75,356.95
+MCTS,16,5,Stay home,75,356.95
+MCTS,16,6,Stay home,75,356.95
+MCTS,16,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,92,329.27
+MCTS,16,8,Stay home,92,329.27
+MCTS,16,9,Stay home,92,329.27
+MCTS,16,10,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,103,301.60
+MCTS,16,11,Pearson-Arastradero Preserve -> Stanford Dish Trail,105,283.84
+MCTS,16,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),109,269.26
+MCTS,16,13,Stay home,109,269.26
+MCTS,16,14,Stay home,109,269.26
+MCTS,16,15,Stay home,109,269.26
+MCTS,16,16,Stay home,109,269.26
+MCTS,16,17,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),122,206.28
+MCTS,16,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),131,191.70
+MCTS,16,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),137,177.12
+MCTS,16,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),142,162.54
+MCTS,16,21,Stay home,142,162.54
+MCTS,16,22,Stay home,142,162.54
+MCTS,16,23,Stanford Dish Trail -> Lake Lagunita (SCL Co.),144,147.96
+MCTS,16,24,Stay home,144,147.96
+MCTS,16,25,Sunnyvale WPCP--East Pond -> Sunnyvale WPCP--Landfill,147,121.68
+MCTS,16,26,Stay home,147,121.68
+MCTS,16,27,Stay home,147,121.68
+MCTS,16,28,Stay home,147,121.68
+MCTS,16,29,Stay home,147,121.68
+MCTS,16,30,Stay home,147,121.68
+MCTS,16,31,Stay home,147,121.68
+MCTS,16,32,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,160,50.47
+MCTS,16,33,Stay home,160,50.47
+MCTS,16,34,Stay home,160,50.47
+MCTS,16,35,Stay home,160,50.47
+MCTS,16,36,Stay home,160,50.47
+MCTS,16,37,Stay home,160,50.47
+MCTS,16,38,Stay home,160,50.47
+MCTS,16,39,Stay home,160,50.47
+MCTS,16,40,Stay home,160,50.47
+MCTS,16,41,Stay home,160,50.47
+MCTS,16,42,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,167,1.64
+MCTS,16,43,Stay home,167,1.64
+MCTS,16,44,Stay home,167,1.64
+MCTS,16,45,Stay home,167,1.64
+MCTS,16,46,Stay home,167,1.64
+MCTS,16,47,Stay home,167,1.64
+MCTS,16,48,Stay home,167,1.64
+MCTS,16,49,Stay home,167,1.64
+MCTS,16,50,Stay home,167,1.64
+MCTS,16,51,Stay home,167,1.64
+MCTS,17,0,Stay home,0,400.00
+MCTS,17,1,Stay home,0,400.00
+MCTS,17,2,Stay home,0,400.00
+MCTS,17,3,Stay home,0,400.00
+MCTS,17,4,Stay home,0,400.00
+MCTS,17,5,Stay home,0,400.00
+MCTS,17,6,Stay home,0,400.00
+MCTS,17,7,Stay home,0,400.00
+MCTS,17,8,Stay home,0,400.00
+MCTS,17,9,Stay home,0,400.00
+MCTS,17,10,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,45,382.46
+MCTS,17,11,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,72,360.72
+MCTS,17,12,Pearson-Arastradero Preserve -> Stanford Dish Trail,88,342.97
+MCTS,17,13,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,103,315.30
+MCTS,17,14,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,117,287.62
+MCTS,17,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,126,259.94
+MCTS,17,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,132,242.19
+MCTS,17,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,137,201.98
+MCTS,17,18,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,143,157.62
+MCTS,17,19,Stay home,143,157.62
+MCTS,17,20,Stay home,143,157.62
+MCTS,17,21,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,149,113.54
+MCTS,17,22,Stay home,149,113.54
+MCTS,17,23,Stay home,149,113.54
+MCTS,17,24,Stay home,149,113.54
+MCTS,17,25,Burleigh Murray SP -> Blufftop Coastal Park and Poplar Beach -> Hayward Regional Shoreline,155,53.30
+MCTS,17,26,Stay home,155,53.30
+MCTS,17,27,Stay home,155,53.30
+MCTS,17,28,Stay home,155,53.30
+MCTS,17,29,Stay home,155,53.30
+MCTS,17,30,Stay home,155,53.30
+MCTS,17,31,Stay home,155,53.30
+MCTS,17,32,Stay home,155,53.30
+MCTS,17,33,Stay home,155,53.30
+MCTS,17,34,Stay home,155,53.30
+MCTS,17,35,Stay home,155,53.30
+MCTS,17,36,Stay home,155,53.30
+MCTS,17,37,Stay home,155,53.30
+MCTS,17,38,Stay home,155,53.30
+MCTS,17,39,Stay home,155,53.30
+MCTS,17,40,Stay home,155,53.30
+MCTS,17,41,Stay home,155,53.30
+MCTS,17,42,Stay home,155,53.30
+MCTS,17,43,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,162,0.95
+MCTS,17,44,Stay home,162,0.95
+MCTS,17,45,Stay home,162,0.95
+MCTS,17,46,Stay home,162,0.95
+MCTS,17,47,Stay home,162,0.95
+MCTS,17,48,Stay home,162,0.95
+MCTS,17,49,Stay home,162,0.95
+MCTS,17,50,Stay home,162,0.95
+MCTS,17,51,Stay home,162,0.95
+MCTS,18,0,Stay home,0,400.00
+MCTS,18,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),54,378.68
+MCTS,18,2,Stanford Dish Trail -> Lake Lagunita (SCL Co.),71,364.10
+MCTS,18,3,Stay home,71,364.10
+MCTS,18,4,Stay home,71,364.10
+MCTS,18,5,Stay home,71,364.10
+MCTS,18,6,Stay home,71,364.10
+MCTS,18,7,Stanford Dish Trail -> Lake Lagunita (SCL Co.),82,349.52
+MCTS,18,8,Rodeo Lagoon (including beach and offshore) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,111,271.72
+MCTS,18,9,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,119,227.01
+MCTS,18,10,Stay home,119,227.01
+MCTS,18,11,Stay home,119,227.01
+MCTS,18,12,Stay home,119,227.01
+MCTS,18,13,Stay home,119,227.01
+MCTS,18,14,Pearson-Arastradero Preserve -> Stanford Dish Trail,125,209.26
+MCTS,18,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,135,181.58
+MCTS,18,16,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),151,118.60
+MCTS,18,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,154,100.85
+MCTS,18,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,157,73.17
+MCTS,18,19,Stay home,157,73.17
+MCTS,18,20,Stay home,157,73.17
+MCTS,18,21,Stay home,157,73.17
+MCTS,18,22,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,159,45.50
+MCTS,18,23,Stay home,159,45.50
+MCTS,18,24,Stay home,159,45.50
+MCTS,18,25,Stay home,159,45.50
+MCTS,18,26,Stay home,159,45.50
+MCTS,18,27,Stay home,159,45.50
+MCTS,18,28,Stay home,159,45.50
+MCTS,18,29,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Ardenwood Farm,163,1.78
+MCTS,18,30,Stay home,163,1.78
+MCTS,18,31,Stay home,163,1.78
+MCTS,18,32,Stay home,163,1.78
+MCTS,18,33,Stay home,163,1.78
+MCTS,18,34,Stay home,163,1.78
+MCTS,18,35,Stay home,163,1.78
+MCTS,18,36,Stay home,163,1.78
+MCTS,18,37,Stay home,163,1.78
+MCTS,18,38,Stay home,163,1.78
+MCTS,18,39,Stay home,163,1.78
+MCTS,18,40,Stay home,163,1.78
+MCTS,18,41,Stay home,163,1.78
+MCTS,18,42,Stay home,163,1.78
+MCTS,18,43,Stay home,163,1.78
+MCTS,18,44,Stay home,163,1.78
+MCTS,18,45,Stay home,163,1.78
+MCTS,18,46,Stay home,163,1.78
+MCTS,18,47,Stay home,163,1.78
+MCTS,18,48,Stay home,163,1.78
+MCTS,18,49,Stay home,163,1.78
+MCTS,18,50,Stay home,163,1.78
+MCTS,18,51,Stay home,163,1.78
+MCTS,19,0,Stay home,0,400.00
+MCTS,19,1,Stay home,0,400.00
+MCTS,19,2,Stay home,0,400.00
+MCTS,19,3,Stay home,0,400.00
+MCTS,19,4,Stay home,0,400.00
+MCTS,19,5,Stay home,0,400.00
+MCTS,19,6,Stanford Dish Trail -> Lake Lagunita (SCL Co.),36,385.42
+MCTS,19,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,75,357.74
+MCTS,19,8,Stay home,75,357.74
+MCTS,19,9,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),90,336.43
+MCTS,19,10,Stay home,90,336.43
+MCTS,19,11,Stay home,90,336.43
+MCTS,19,12,Stay home,90,336.43
+MCTS,19,13,Stay home,90,336.43
+MCTS,19,14,Stay home,90,336.43
+MCTS,19,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,101,318.68
+MCTS,19,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,108,300.92
+MCTS,19,17,Stay home,108,300.92
+MCTS,19,18,Stay home,108,300.92
+MCTS,19,19,Half Moon Bay SB--Francis Beach -> Burleigh Murray SP -> Stanford Dish Trail,121,257.72
+MCTS,19,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),128,243.14
+MCTS,19,21,Stanford Dish Trail -> Emily Renzel Wetlands,133,224.49
+MCTS,19,22,Stay home,133,224.49
+MCTS,19,23,Stay home,133,224.49
+MCTS,19,24,Stay home,133,224.49
+MCTS,19,25,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,142,184.28
+MCTS,19,26,Stay home,142,184.28
+MCTS,19,27,Stay home,142,184.28
+MCTS,19,28,Stay home,142,184.28
+MCTS,19,29,Stay home,142,184.28
+MCTS,19,30,Stay home,142,184.28
+MCTS,19,31,Stay home,142,184.28
+MCTS,19,32,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,148,135.44
+MCTS,19,33,Stay home,148,135.44
+MCTS,19,34,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Golden Gate Park--North Lake -> Hayward Regional Shoreline,157,63.49
+MCTS,19,35,Stay home,157,63.49
+MCTS,19,36,Stay home,157,63.49
+MCTS,19,37,Stay home,157,63.49
+MCTS,19,38,Stay home,157,63.49
+MCTS,19,39,Stay home,157,63.49
+MCTS,19,40,Stay home,157,63.49
+MCTS,19,41,Stay home,157,63.49
+MCTS,19,42,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,162,18.78
+MCTS,19,43,Emily Renzel Wetlands -> Palo Alto Baylands,166,2.09
+MCTS,19,44,Stay home,166,2.09
+MCTS,19,45,Stay home,166,2.09
+MCTS,19,46,Stay home,166,2.09
+MCTS,19,47,Stay home,166,2.09
+MCTS,19,48,Stay home,166,2.09
+MCTS,19,49,Stay home,166,2.09
+MCTS,19,50,Stay home,166,2.09
+MCTS,19,51,Stay home,166,2.09
+MCTS,20,0,Stay home,0,400.00
+MCTS,20,1,Stay home,0,400.00
+MCTS,20,2,Stay home,0,400.00
+MCTS,20,3,Stay home,0,400.00
+MCTS,20,4,Stay home,0,400.00
+MCTS,20,5,Stay home,0,400.00
+MCTS,20,6,Stay home,0,400.00
+MCTS,20,7,Stay home,0,400.00
+MCTS,20,8,Stay home,0,400.00
+MCTS,20,9,Stay home,0,400.00
+MCTS,20,10,Stay home,0,400.00
+MCTS,20,11,Stay home,0,400.00
+MCTS,20,12,Stay home,0,400.00
+MCTS,20,13,Stay home,0,400.00
+MCTS,20,14,Stay home,0,400.00
+MCTS,20,15,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,53,378.26
+MCTS,20,16,Pillar Point Harbor -> Burleigh Murray SP -> Hayward Regional Shoreline,85,313.70
+MCTS,20,17,Presidio--Battery Godfrey -> Hayward Regional Shoreline -> Coyote Hills Regional Park,105,242.59
+MCTS,20,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),115,228.01
+MCTS,20,19,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,125,200.33
+MCTS,20,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,126,172.66
+MCTS,20,21,Stay home,126,172.66
+MCTS,20,22,Stay home,126,172.66
+MCTS,20,23,Stay home,126,172.66
+MCTS,20,24,Stay home,126,172.66
+MCTS,20,25,Stay home,126,172.66
+MCTS,20,26,Stay home,126,172.66
+MCTS,20,27,Stay home,126,172.66
+MCTS,20,28,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Hayward Regional Shoreline,133,111.18
+MCTS,20,29,Stay home,133,111.18
+MCTS,20,30,Stay home,133,111.18
+MCTS,20,31,Stay home,133,111.18
+MCTS,20,32,Stay home,133,111.18
+MCTS,20,33,Stay home,133,111.18
+MCTS,20,34,Stay home,133,111.18
+MCTS,20,35,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,141,83.50
+MCTS,20,36,Stay home,141,83.50
+MCTS,20,37,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,147,55.82
+MCTS,20,38,Stay home,147,55.82
+MCTS,20,39,Stay home,147,55.82
+MCTS,20,40,Stay home,147,55.82
+MCTS,20,41,Stay home,147,55.82
+MCTS,20,42,Stay home,147,55.82
+MCTS,20,43,Stay home,147,55.82
+MCTS,20,44,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,156,11.11
+MCTS,20,45,Stanford University--campus,157,0.80
+MCTS,20,46,Stay home,157,0.80
+MCTS,20,47,Stay home,157,0.80
+MCTS,20,48,Stay home,157,0.80
+MCTS,20,49,Stay home,157,0.80
+MCTS,20,50,Stay home,157,0.80
+MCTS,20,51,Stay home,157,0.80
+MCTS,21,0,Stay home,0,400.00
+MCTS,21,1,Stay home,0,400.00
+MCTS,21,2,Stay home,0,400.00
+MCTS,21,3,Stay home,0,400.00
+MCTS,21,4,Stay home,0,400.00
+MCTS,21,5,Stay home,0,400.00
+MCTS,21,6,Stay home,0,400.00
+MCTS,21,7,Stay home,0,400.00
+MCTS,21,8,Stay home,0,400.00
+MCTS,21,9,Stay home,0,400.00
+MCTS,21,10,Stay home,0,400.00
+MCTS,21,11,Stay home,0,400.00
+MCTS,21,12,Stay home,0,400.00
+MCTS,21,13,Stay home,0,400.00
+MCTS,21,14,Stay home,0,400.00
+MCTS,21,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),54,378.68
+MCTS,21,16,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),86,357.37
+MCTS,21,17,Stay home,86,357.37
+MCTS,21,18,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,107,280.62
+MCTS,21,19,Stanford Dish Trail -> Emily Renzel Wetlands,112,261.96
+MCTS,21,20,Stanford Dish Trail -> Emily Renzel Wetlands,116,243.31
+MCTS,21,21,Stanford Dish Trail -> Emily Renzel Wetlands,120,224.65
+MCTS,21,22,Stanford Dish Trail -> Don Edwards NWR--Ravenswood Salt Pond SF2 -> Coyote Hills Regional Park,127,194.28
+MCTS,21,23,Stay home,127,194.28
+MCTS,21,24,Stay home,127,194.28
+MCTS,21,25,Stay home,127,194.28
+MCTS,21,26,Stay home,127,194.28
+MCTS,21,27,Stay home,127,194.28
+MCTS,21,28,Stay home,127,194.28
+MCTS,21,29,Stay home,127,194.28
+MCTS,21,30,Stay home,127,194.28
+MCTS,21,31,Stay home,127,194.28
+MCTS,21,32,Charleston Slough/Coast Casey Forebay -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),134,175.97
+MCTS,21,33,Stay home,134,175.97
+MCTS,21,34,Stay home,134,175.97
+MCTS,21,35,Stay home,134,175.97
+MCTS,21,36,Stay home,134,175.97
+MCTS,21,37,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,149,104.76
+MCTS,21,38,Stay home,149,104.76
+MCTS,21,39,Stay home,149,104.76
+MCTS,21,40,Stay home,149,104.76
+MCTS,21,41,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,163,52.55
+MCTS,21,42,Stay home,163,52.55
+MCTS,21,43,Stay home,163,52.55
+MCTS,21,44,Stay home,163,52.55
+MCTS,21,45,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,171,0.20
+MCTS,21,46,Stay home,171,0.20
+MCTS,21,47,Stay home,171,0.20
+MCTS,21,48,Stay home,171,0.20
+MCTS,21,49,Stay home,171,0.20
+MCTS,21,50,Stay home,171,0.20
+MCTS,21,51,Stay home,171,0.20
+MCTS,22,0,Stay home,0,400.00
+MCTS,22,1,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,71,327.06
+MCTS,22,2,Stay home,71,327.06
+MCTS,22,3,Stay home,71,327.06
+MCTS,22,4,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,109,250.28
+MCTS,22,5,Stay home,109,250.28
+MCTS,22,6,Stay home,109,250.28
+MCTS,22,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,119,222.60
+MCTS,22,8,Stay home,119,222.60
+MCTS,22,9,Stanford Dish Trail -> Lake Lagunita (SCL Co.),124,208.02
+MCTS,22,10,Stay home,124,208.02
+MCTS,22,11,Stay home,124,208.02
+MCTS,22,12,Stay home,124,208.02
+MCTS,22,13,Stay home,124,208.02
+MCTS,22,14,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,128,190.86
+MCTS,22,15,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,140,110.25
+MCTS,22,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,145,92.50
+MCTS,22,17,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,161,21.28
+MCTS,22,18,Pearson-Arastradero Preserve -> Stanford Dish Trail,164,3.53
+MCTS,22,19,Stay home,164,3.53
+MCTS,22,20,Stay home,164,3.53
+MCTS,22,21,Stay home,164,3.53
+MCTS,22,22,Stay home,164,3.53
+MCTS,22,23,Stay home,164,3.53
+MCTS,22,24,Stay home,164,3.53
+MCTS,22,25,Stay home,164,3.53
+MCTS,22,26,Stay home,164,3.53
+MCTS,22,27,Stay home,164,3.53
+MCTS,22,28,Stay home,164,3.53
+MCTS,22,29,Stay home,164,3.53
+MCTS,22,30,Stay home,164,3.53
+MCTS,22,31,Stay home,164,3.53
+MCTS,22,32,Stay home,164,3.53
+MCTS,22,33,Stay home,164,3.53
+MCTS,22,34,Stay home,164,3.53
+MCTS,22,35,Stay home,164,3.53
+MCTS,22,36,Stay home,164,3.53
+MCTS,22,37,Stay home,164,3.53
+MCTS,22,38,Stay home,164,3.53
+MCTS,22,39,Stay home,164,3.53
+MCTS,22,40,Stay home,164,3.53
+MCTS,22,41,Stay home,164,3.53
+MCTS,22,42,Stay home,164,3.53
+MCTS,22,43,Stay home,164,3.53
+MCTS,22,44,Stay home,164,3.53
+MCTS,22,45,Stay home,164,3.53
+MCTS,22,46,Stay home,164,3.53
+MCTS,22,47,Stay home,164,3.53
+MCTS,22,48,Stay home,164,3.53
+MCTS,22,49,Stay home,164,3.53
+MCTS,22,50,Stay home,164,3.53
+MCTS,22,51,Stay home,164,3.53
+MCTS,23,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,52,378.26
+MCTS,23,1,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Windy Hill OSP,85,313.68
+MCTS,23,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,100,291.95
+MCTS,23,3,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),107,270.63
+MCTS,23,4,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,122,225.92
+MCTS,23,5,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,134,177.09
+MCTS,23,6,Stay home,134,177.09
+MCTS,23,7,Stanford Dish Trail -> Lake Lagunita (SCL Co.),136,162.51
+MCTS,23,8,Stay home,136,162.51
+MCTS,23,9,Stanford Dish Trail -> Lake Lagunita (SCL Co.),138,147.93
+MCTS,23,10,Stay home,138,147.93
+MCTS,23,11,Stay home,138,147.93
+MCTS,23,12,Stay home,138,147.93
+MCTS,23,13,Stay home,138,147.93
+MCTS,23,14,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,158,71.18
+MCTS,23,15,Stay home,158,71.18
+MCTS,23,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,164,53.43
+MCTS,23,17,Gomes Park -> Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline,171,4.05
+MCTS,23,18,Stay home,171,4.05
+MCTS,23,19,Stay home,171,4.05
+MCTS,23,20,Stay home,171,4.05
+MCTS,23,21,Stay home,171,4.05
+MCTS,23,22,Stay home,171,4.05
+MCTS,23,23,Stay home,171,4.05
+MCTS,23,24,Stay home,171,4.05
+MCTS,23,25,Stay home,171,4.05
+MCTS,23,26,Stay home,171,4.05
+MCTS,23,27,Stay home,171,4.05
+MCTS,23,28,Stay home,171,4.05
+MCTS,23,29,Stay home,171,4.05
+MCTS,23,30,Stay home,171,4.05
+MCTS,23,31,Stay home,171,4.05
+MCTS,23,32,Stay home,171,4.05
+MCTS,23,33,Stay home,171,4.05
+MCTS,23,34,Stay home,171,4.05
+MCTS,23,35,Stay home,171,4.05
+MCTS,23,36,Stay home,171,4.05
+MCTS,23,37,Stay home,171,4.05
+MCTS,23,38,Stay home,171,4.05
+MCTS,23,39,Stay home,171,4.05
+MCTS,23,40,Stay home,171,4.05
+MCTS,23,41,Stay home,171,4.05
+MCTS,23,42,Stay home,171,4.05
+MCTS,23,43,Stay home,171,4.05
+MCTS,23,44,Stay home,171,4.05
+MCTS,23,45,Stay home,171,4.05
+MCTS,23,46,Stay home,171,4.05
+MCTS,23,47,Stay home,171,4.05
+MCTS,23,48,Stay home,171,4.05
+MCTS,23,49,Stay home,171,4.05
+MCTS,23,50,Stay home,171,4.05
+MCTS,23,51,Stay home,171,4.05
+MCTS,24,0,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),53,378.68
+MCTS,24,1,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,78,356.95
+MCTS,24,2,Stay home,78,356.95
+MCTS,24,3,Stanford Dish Trail -> Lake Lagunita (SCL Co.),81,342.37
+MCTS,24,4,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,98,290.02
+MCTS,24,5,Stay home,98,290.02
+MCTS,24,6,Stanford Dish Trail -> Lake Lagunita (SCL Co.),107,275.44
+MCTS,24,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,111,247.76
+MCTS,24,8,Windy Hill OSP -> Stanford Dish Trail,117,225.84
+MCTS,24,9,Stay home,117,225.84
+MCTS,24,10,Stay home,117,225.84
+MCTS,24,11,Stay home,117,225.84
+MCTS,24,12,Stay home,117,225.84
+MCTS,24,13,Pearson-Arastradero Preserve -> Stanford Dish Trail,121,208.08
+MCTS,24,14,Stay home,121,208.08
+MCTS,24,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,128,190.33
+MCTS,24,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,139,162.66
+MCTS,24,17,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),153,99.67
+MCTS,24,18,Pearson-Arastradero Preserve -> Stanford Dish Trail,156,81.92
+MCTS,24,19,Stay home,156,81.92
+MCTS,24,20,Stay home,156,81.92
+MCTS,24,21,Stay home,156,81.92
+MCTS,24,22,Stay home,156,81.92
+MCTS,24,23,Stay home,156,81.92
+MCTS,24,24,Stay home,156,81.92
+MCTS,24,25,Stay home,156,81.92
+MCTS,24,26,Stay home,156,81.92
+MCTS,24,27,Stay home,156,81.92
+MCTS,24,28,Stay home,156,81.92
+MCTS,24,29,Stay home,156,81.92
+MCTS,24,30,Stay home,156,81.92
+MCTS,24,31,Stay home,156,81.92
+MCTS,24,32,Stay home,156,81.92
+MCTS,24,33,Stay home,156,81.92
+MCTS,24,34,Stay home,156,81.92
+MCTS,24,35,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,162,51.47
+MCTS,24,36,Foster City Shell Bar -> Hayward Regional Shoreline -> Coyote Hills Regional Park,167,4.41
+MCTS,24,37,Stay home,167,4.41
+MCTS,24,38,Stay home,167,4.41
+MCTS,24,39,Stay home,167,4.41
+MCTS,24,40,Stay home,167,4.41
+MCTS,24,41,Stay home,167,4.41
+MCTS,24,42,Stay home,167,4.41
+MCTS,24,43,Stay home,167,4.41
+MCTS,24,44,Stay home,167,4.41
+MCTS,24,45,Stay home,167,4.41
+MCTS,24,46,Stay home,167,4.41
+MCTS,24,47,Stay home,167,4.41
+MCTS,24,48,Stay home,167,4.41
+MCTS,24,49,Stay home,167,4.41
+MCTS,24,50,Stay home,167,4.41
+MCTS,24,51,Stay home,167,4.41
+MCTS,25,0,Stay home,0,400.00
+MCTS,25,1,Stay home,0,400.00
+MCTS,25,2,Stay home,0,400.00
+MCTS,25,3,Stay home,0,400.00
+MCTS,25,4,Stay home,0,400.00
+MCTS,25,5,Stay home,0,400.00
+MCTS,25,6,Stay home,0,400.00
+MCTS,25,7,Stay home,0,400.00
+MCTS,25,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),31,385.42
+MCTS,25,9,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,63,363.68
+MCTS,25,10,Stay home,63,363.68
+MCTS,25,11,Stay home,63,363.68
+MCTS,25,12,Stay home,63,363.68
+MCTS,25,13,Stay home,63,363.68
+MCTS,25,14,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,87,341.95
+MCTS,25,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,95,314.27
+MCTS,25,16,Stay home,95,314.27
+MCTS,25,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,102,296.52
+MCTS,25,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),107,281.94
+MCTS,25,19,Half Moon Bay SB--Francis Beach -> Burleigh Murray SP -> Stanford Dish Trail,123,238.74
+MCTS,25,20,Stanford Dish Trail -> Stanford University--campus,124,224.55
+MCTS,25,21,Stanford Dish Trail -> Stanford University--campus,127,210.36
+MCTS,25,22,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,134,170.15
+MCTS,25,23,Stay home,134,170.15
+MCTS,25,24,Stay home,134,170.15
+MCTS,25,25,Stay home,134,170.15
+MCTS,25,26,Stay home,134,170.15
+MCTS,25,27,Stay home,134,170.15
+MCTS,25,28,Stay home,134,170.15
+MCTS,25,29,Stay home,134,170.15
+MCTS,25,30,Stay home,134,170.15
+MCTS,25,31,Stay home,134,170.15
+MCTS,25,32,Stay home,134,170.15
+MCTS,25,33,Stay home,134,170.15
+MCTS,25,34,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,146,121.32
+MCTS,25,35,Lake Merced--Concrete Bridge area -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Hayward Regional Shoreline,157,52.56
+MCTS,25,36,Stay home,157,52.56
+MCTS,25,37,Stay home,157,52.56
+MCTS,25,38,Stay home,157,52.56
+MCTS,25,39,Stay home,157,52.56
+MCTS,25,40,Stay home,157,52.56
+MCTS,25,41,Stay home,157,52.56
+MCTS,25,42,Stay home,157,52.56
+MCTS,25,43,Stay home,157,52.56
+MCTS,25,44,San Leandro Marina -> Hayward Regional Shoreline -> Coyote Hills Regional Park,164,2.23
+MCTS,25,45,Stay home,164,2.23
+MCTS,25,46,Stay home,164,2.23
+MCTS,25,47,Stay home,164,2.23
+MCTS,25,48,Stay home,164,2.23
+MCTS,25,49,Stay home,164,2.23
+MCTS,25,50,Stay home,164,2.23
+MCTS,25,51,Stay home,164,2.23
+MCTS,26,0,Stay home,0,400.00
+MCTS,26,1,Stay home,0,400.00
+MCTS,26,2,Stay home,0,400.00
+MCTS,26,3,Stay home,0,400.00
+MCTS,26,4,Stay home,0,400.00
+MCTS,26,5,Stay home,0,400.00
+MCTS,26,6,Stay home,0,400.00
+MCTS,26,7,Stay home,0,400.00
+MCTS,26,8,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,36,382.46
+MCTS,26,9,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,54,365.30
+MCTS,26,10,Stay home,54,365.30
+MCTS,26,11,Stanford Dish Trail -> Stanford University--campus,65,351.11
+MCTS,26,12,Stay home,65,351.11
+MCTS,26,13,Stay home,65,351.11
+MCTS,26,14,Stay home,65,351.11
+MCTS,26,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,92,323.44
+MCTS,26,16,Stay home,92,323.44
+MCTS,26,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),103,308.86
+MCTS,26,18,Pearson-Arastradero Preserve -> Stanford Dish Trail,111,291.10
+MCTS,26,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),114,276.52
+MCTS,26,20,Stay home,114,276.52
+MCTS,26,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),119,261.94
+MCTS,26,22,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,127,214.78
+MCTS,26,23,Stay home,127,214.78
+MCTS,26,24,Stay home,127,214.78
+MCTS,26,25,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,131,173.56
+MCTS,26,26,Stay home,131,173.56
+MCTS,26,27,Stay home,131,173.56
+MCTS,26,28,Stay home,131,173.56
+MCTS,26,29,Stay home,131,173.56
+MCTS,26,30,Stay home,131,173.56
+MCTS,26,31,Stay home,131,173.56
+MCTS,26,32,Stay home,131,173.56
+MCTS,26,33,Stay home,131,173.56
+MCTS,26,34,Stay home,131,173.56
+MCTS,26,35,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,141,145.89
+MCTS,26,36,Stay home,141,145.89
+MCTS,26,37,Stay home,141,145.89
+MCTS,26,38,Stay home,141,145.89
+MCTS,26,39,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,156,75.02
+MCTS,26,40,Stay home,156,75.02
+MCTS,26,41,Stay home,156,75.02
+MCTS,26,42,Stay home,156,75.02
+MCTS,26,43,Presidio--Battery Godfrey -> San Leandro Marina -> Hayward Regional Shoreline,169,2.99
+MCTS,26,44,Stay home,169,2.99
+MCTS,26,45,Stay home,169,2.99
+MCTS,26,46,Stay home,169,2.99
+MCTS,26,47,Stay home,169,2.99
+MCTS,26,48,Stay home,169,2.99
+MCTS,26,49,Stay home,169,2.99
+MCTS,26,50,Stay home,169,2.99
+MCTS,26,51,Stay home,169,2.99
+MCTS,27,0,Stay home,0,400.00
+MCTS,27,1,Stay home,0,400.00
+MCTS,27,2,Stay home,0,400.00
+MCTS,27,3,Stay home,0,400.00
+MCTS,27,4,Stay home,0,400.00
+MCTS,27,5,Stay home,0,400.00
+MCTS,27,6,Stay home,0,400.00
+MCTS,27,7,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,46,382.46
+MCTS,27,8,Stay home,46,382.46
+MCTS,27,9,Stay home,46,382.46
+MCTS,27,10,Stay home,46,382.46
+MCTS,27,11,Stanford Dish Trail -> Lake Lagunita (SCL Co.),69,367.88
+MCTS,27,12,Stay home,69,367.88
+MCTS,27,13,Stay home,69,367.88
+MCTS,27,14,Stay home,69,367.88
+MCTS,27,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),87,346.56
+MCTS,27,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,109,318.89
+MCTS,27,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,118,301.14
+MCTS,27,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,123,273.46
+MCTS,27,19,Stay home,123,273.46
+MCTS,27,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),129,258.88
+MCTS,27,21,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,139,211.71
+MCTS,27,22,Stanford Dish Trail -> Lake Lagunita (SCL Co.),142,197.13
+MCTS,27,23,Stay home,142,197.13
+MCTS,27,24,Stay home,142,197.13
+MCTS,27,25,Stay home,142,197.13
+MCTS,27,26,Stay home,142,197.13
+MCTS,27,27,Stay home,142,197.13
+MCTS,27,28,Stay home,142,197.13
+MCTS,27,29,Stay home,142,197.13
+MCTS,27,30,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,147,155.92
+MCTS,27,31,Stay home,147,155.92
+MCTS,27,32,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,152,114.71
+MCTS,27,33,Lake Merced--Concrete Bridge area -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Hayward Regional Shoreline,162,45.95
+MCTS,27,34,Stay home,162,45.95
+MCTS,27,35,Stay home,162,45.95
+MCTS,27,36,Stay home,162,45.95
+MCTS,27,37,Stay home,162,45.95
+MCTS,27,38,Stay home,162,45.95
+MCTS,27,39,Stay home,162,45.95
+MCTS,27,40,Hayward Regional Shoreline -> Ardenwood Farm -> Coyote Hills Regional Park--Visitor Center area,166,0.21
+MCTS,27,41,Stay home,166,0.21
+MCTS,27,42,Stay home,166,0.21
+MCTS,27,43,Stay home,166,0.21
+MCTS,27,44,Stay home,166,0.21
+MCTS,27,45,Stay home,166,0.21
+MCTS,27,46,Stay home,166,0.21
+MCTS,27,47,Stay home,166,0.21
+MCTS,27,48,Stay home,166,0.21
+MCTS,27,49,Stay home,166,0.21
+MCTS,27,50,Stay home,166,0.21
+MCTS,27,51,Stay home,166,0.21
+MCTS,28,0,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),50,378.68
+MCTS,28,1,Stay home,50,378.68
+MCTS,28,2,Stay home,50,378.68
+MCTS,28,3,Stay home,50,378.68
+MCTS,28,4,Stay home,50,378.68
+MCTS,28,5,Stay home,50,378.68
+MCTS,28,6,Stay home,50,378.68
+MCTS,28,7,Stay home,50,378.68
+MCTS,28,8,Stay home,50,378.68
+MCTS,28,9,Stay home,50,378.68
+MCTS,28,10,Stay home,50,378.68
+MCTS,28,11,Stay home,50,378.68
+MCTS,28,12,Stay home,50,378.68
+MCTS,28,13,Stay home,50,378.68
+MCTS,28,14,Stay home,50,378.68
+MCTS,28,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,76,360.93
+MCTS,28,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,100,333.26
+MCTS,28,17,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,116,311.52
+MCTS,28,18,Burleigh Murray SP -> Pescadero State Beach -- (north) beach area and seawatch - West of Hwy 1 only -> La Honda Creek OSP (lower),126,257.33
+MCTS,28,19,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,136,208.50
+MCTS,28,20,Stanford Dish Trail -> Stanford University--campus,140,194.31
+MCTS,28,21,Stay home,140,194.31
+MCTS,28,22,Stay home,140,194.31
+MCTS,28,23,Stay home,140,194.31
+MCTS,28,24,Stay home,140,194.31
+MCTS,28,25,Stay home,140,194.31
+MCTS,28,26,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,146,154.10
+MCTS,28,27,Stay home,146,154.10
+MCTS,28,28,Pescadero State Beach -- (north) beach area and seawatch - West of Hwy 1 only -> La Honda Creek OSP (lower) -> Stanford Dish Trail,150,105.40
+MCTS,28,29,Emily Renzel Wetlands -> Palo Alto Baylands,151,88.71
+MCTS,28,30,Stay home,151,88.71
+MCTS,28,31,Stay home,151,88.71
+MCTS,28,32,Stay home,151,88.71
+MCTS,28,33,Stay home,151,88.71
+MCTS,28,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,159,61.03
+MCTS,28,35,Stay home,159,61.03
+MCTS,28,36,Stay home,159,61.03
+MCTS,28,37,Stay home,159,61.03
+MCTS,28,38,Stay home,159,61.03
+MCTS,28,39,Stay home,159,61.03
+MCTS,28,40,Stay home,159,61.03
+MCTS,28,41,Coyote Point County Park -> Lafayette Park (SF Co.) -> Presidio--Battery Godfrey,167,0.13
+MCTS,28,42,Stay home,167,0.13
+MCTS,28,43,Stay home,167,0.13
+MCTS,28,44,Stay home,167,0.13
+MCTS,28,45,Stay home,167,0.13
+MCTS,28,46,Stay home,167,0.13
+MCTS,28,47,Stay home,167,0.13
+MCTS,28,48,Stay home,167,0.13
+MCTS,28,49,Stay home,167,0.13
+MCTS,28,50,Stay home,167,0.13
+MCTS,28,51,Stay home,167,0.13
+MCTS,29,0,Stay home,0,400.00
+MCTS,29,1,Stay home,0,400.00
+MCTS,29,2,Stay home,0,400.00
+MCTS,29,3,Stay home,0,400.00
+MCTS,29,4,Stay home,0,400.00
+MCTS,29,5,Stay home,0,400.00
+MCTS,29,6,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,84,328.91
+MCTS,29,7,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,106,307.18
+MCTS,29,8,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,114,279.50
+MCTS,29,9,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,119,251.82
+MCTS,29,10,Stay home,119,251.82
+MCTS,29,11,Stay home,119,251.82
+MCTS,29,12,Stay home,119,251.82
+MCTS,29,13,Stay home,119,251.82
+MCTS,29,14,Stay home,119,251.82
+MCTS,29,15,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,143,171.21
+MCTS,29,16,Stay home,143,171.21
+MCTS,29,17,Burleigh Murray SP -> Hayward Regional Shoreline -> Garin/Dry Creek Pioneer Regional Park,152,108.26
+MCTS,29,18,Stanford Dish Trail -> Stanford University--campus,157,94.07
+MCTS,29,19,Stanford Dish Trail -> Stanford University--campus,161,79.88
+MCTS,29,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,166,52.21
+MCTS,29,21,Stay home,166,52.21
+MCTS,29,22,Stay home,166,52.21
+MCTS,29,23,Stay home,166,52.21
+MCTS,29,24,Stay home,166,52.21
+MCTS,29,25,Stay home,166,52.21
+MCTS,29,26,Stay home,166,52.21
+MCTS,29,27,Stay home,166,52.21
+MCTS,29,28,Stay home,166,52.21
+MCTS,29,29,Stay home,166,52.21
+MCTS,29,30,Stay home,166,52.21
+MCTS,29,31,Stay home,166,52.21
+MCTS,29,32,Stay home,166,52.21
+MCTS,29,33,Stay home,166,52.21
+MCTS,29,34,Lake Elizabeth -> Hayward Regional Shoreline -> Coyote Hills Regional Park,170,1.14
+MCTS,29,35,Stay home,170,1.14
+MCTS,29,36,Stay home,170,1.14
+MCTS,29,37,Stay home,170,1.14
+MCTS,29,38,Stay home,170,1.14
+MCTS,29,39,Stay home,170,1.14
+MCTS,29,40,Stay home,170,1.14
+MCTS,29,41,Stay home,170,1.14
+MCTS,29,42,Stay home,170,1.14
+MCTS,29,43,Stay home,170,1.14
+MCTS,29,44,Stay home,170,1.14
+MCTS,29,45,Stay home,170,1.14
+MCTS,29,46,Stay home,170,1.14
+MCTS,29,47,Stay home,170,1.14
+MCTS,29,48,Stay home,170,1.14
+MCTS,29,49,Stay home,170,1.14
+MCTS,29,50,Stay home,170,1.14
+MCTS,29,51,Stay home,170,1.14
+MCTS,30,0,Stay home,0,400.00
+MCTS,30,1,Stay home,0,400.00
+MCTS,30,2,Stay home,0,400.00
+MCTS,30,3,Stay home,0,400.00
+MCTS,30,4,Stay home,0,400.00
+MCTS,30,5,Stay home,0,400.00
+MCTS,30,6,Stay home,0,400.00
+MCTS,30,7,Stay home,0,400.00
+MCTS,30,8,Stay home,0,400.00
+MCTS,30,9,Stay home,0,400.00
+MCTS,30,10,Stay home,0,400.00
+MCTS,30,11,Stay home,0,400.00
+MCTS,30,12,Stay home,0,400.00
+MCTS,30,13,Stay home,0,400.00
+MCTS,30,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),60,378.68
+MCTS,30,15,Stay home,60,378.68
+MCTS,30,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,98,351.01
+MCTS,30,17,Stay home,98,351.01
+MCTS,30,18,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,120,270.39
+MCTS,30,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),124,255.81
+MCTS,30,20,Stanford Dish Trail -> Stanford University--campus,129,241.62
+MCTS,30,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),133,227.04
+MCTS,30,22,Stanford Dish Trail -> Ardenwood Farm -> Coyote Hills Regional Park,135,195.64
+MCTS,30,23,Stay home,135,195.64
+MCTS,30,24,Stay home,135,195.64
+MCTS,30,25,Stay home,135,195.64
+MCTS,30,26,Stay home,135,195.64
+MCTS,30,27,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,140,167.97
+MCTS,30,28,Stay home,140,167.97
+MCTS,30,29,Stay home,140,167.97
+MCTS,30,30,Stay home,140,167.97
+MCTS,30,31,Stay home,140,167.97
+MCTS,30,32,Stay home,140,167.97
+MCTS,30,33,Stay home,140,167.97
+MCTS,30,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,149,140.29
+MCTS,30,35,Stay home,149,140.29
+MCTS,30,36,Stay home,149,140.29
+MCTS,30,37,Stay home,149,140.29
+MCTS,30,38,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,163,69.08
+MCTS,30,39,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,167,38.28
+MCTS,30,40,Stay home,167,38.28
+MCTS,30,41,Stay home,167,38.28
+MCTS,30,42,Stay home,167,38.28
+MCTS,30,43,Stay home,167,38.28
+MCTS,30,44,Stay home,167,38.28
+MCTS,30,45,Pearson-Arastradero Preserve -> Don Edwards NWR--Pond A16 -> Shoreline Park--Shoreline Lake area,171,0.06
+MCTS,30,46,Stay home,171,0.06
+MCTS,30,47,Stay home,171,0.06
+MCTS,30,48,Stay home,171,0.06
+MCTS,30,49,Stay home,171,0.06
+MCTS,30,50,Stay home,171,0.06
+MCTS,30,51,Stay home,171,0.06
+MCTS,31,0,Stay home,0,400.00
+MCTS,31,1,Stay home,0,400.00
+MCTS,31,2,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),49,378.68
+MCTS,31,3,Stay home,49,378.68
+MCTS,31,4,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,77,356.95
+MCTS,31,5,Stay home,77,356.95
+MCTS,31,6,Stanford Dish Trail -> Lake Lagunita (SCL Co.),82,342.37
+MCTS,31,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,95,314.69
+MCTS,31,8,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,101,269.98
+MCTS,31,9,Stay home,101,269.98
+MCTS,31,10,Stanford Dish Trail -> Lake Lagunita (SCL Co.),107,255.40
+MCTS,31,11,Stay home,107,255.40
+MCTS,31,12,Stay home,107,255.40
+MCTS,31,13,Stanford Dish Trail -> Lake Lagunita (SCL Co.),112,240.82
+MCTS,31,14,Stay home,112,240.82
+MCTS,31,15,Stay home,112,240.82
+MCTS,31,16,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),123,219.50
+MCTS,31,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),127,204.92
+MCTS,31,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,136,177.25
+MCTS,31,19,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,150,100.50
+MCTS,31,20,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,155,56.42
+MCTS,31,21,Stay home,155,56.42
+MCTS,31,22,Stay home,155,56.42
+MCTS,31,23,Stay home,155,56.42
+MCTS,31,24,Stay home,155,56.42
+MCTS,31,25,Stay home,155,56.42
+MCTS,31,26,Stay home,155,56.42
+MCTS,31,27,Stay home,155,56.42
+MCTS,31,28,Stay home,155,56.42
+MCTS,31,29,Stay home,155,56.42
+MCTS,31,30,Stay home,155,56.42
+MCTS,31,31,Stay home,155,56.42
+MCTS,31,32,Stay home,155,56.42
+MCTS,31,33,Stay home,155,56.42
+MCTS,31,34,Stay home,155,56.42
+MCTS,31,35,Stay home,155,56.42
+MCTS,31,36,Stay home,155,56.42
+MCTS,31,37,Stay home,155,56.42
+MCTS,31,38,Stay home,155,56.42
+MCTS,31,39,Stay home,155,56.42
+MCTS,31,40,Stay home,155,56.42
+MCTS,31,41,Stay home,155,56.42
+MCTS,31,42,Stay home,155,56.42
+MCTS,31,43,Stay home,155,56.42
+MCTS,31,44,Stay home,155,56.42
+MCTS,31,45,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,161,4.20
+MCTS,31,46,Stay home,161,4.20
+MCTS,31,47,Stay home,161,4.20
+MCTS,31,48,Stay home,161,4.20
+MCTS,31,49,Stay home,161,4.20
+MCTS,31,50,Stay home,161,4.20
+MCTS,31,51,Stay home,161,4.20
+MCTS,32,0,Stay home,0,400.00
+MCTS,32,1,Stay home,0,400.00
+MCTS,32,2,Stay home,0,400.00
+MCTS,32,3,Stay home,0,400.00
+MCTS,32,4,Stay home,0,400.00
+MCTS,32,5,Stay home,0,400.00
+MCTS,32,6,Stay home,0,400.00
+MCTS,32,7,Stay home,0,400.00
+MCTS,32,8,Stay home,0,400.00
+MCTS,32,9,Stay home,0,400.00
+MCTS,32,10,Stay home,0,400.00
+MCTS,32,11,Stay home,0,400.00
+MCTS,32,12,Stay home,0,400.00
+MCTS,32,13,Stay home,0,400.00
+MCTS,32,14,Stay home,0,400.00
+MCTS,32,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),53,378.68
+MCTS,32,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,88,351.01
+MCTS,32,17,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,114,270.39
+MCTS,32,18,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,123,248.66
+MCTS,32,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),129,234.08
+MCTS,32,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),134,219.50
+MCTS,32,21,Stay home,134,219.50
+MCTS,32,22,Stay home,134,219.50
+MCTS,32,23,Stay home,134,219.50
+MCTS,32,24,Stay home,134,219.50
+MCTS,32,25,Stay home,134,219.50
+MCTS,32,26,Stay home,134,219.50
+MCTS,32,27,Stay home,134,219.50
+MCTS,32,28,Stay home,134,219.50
+MCTS,32,29,Stay home,134,219.50
+MCTS,32,30,Stay home,134,219.50
+MCTS,32,31,Stay home,134,219.50
+MCTS,32,32,Stay home,134,219.50
+MCTS,32,33,Stay home,134,219.50
+MCTS,32,34,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,138,188.69
+MCTS,32,35,Lake Merced--Concrete Bridge area -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Hayward Regional Shoreline,149,119.93
+MCTS,32,36,Stay home,149,119.93
+MCTS,32,37,Stay home,149,119.93
+MCTS,32,38,Stay home,149,119.93
+MCTS,32,39,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,155,92.26
+MCTS,32,40,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,160,64.58
+MCTS,32,41,Stay home,160,64.58
+MCTS,32,42,Stay home,160,64.58
+MCTS,32,43,Stay home,160,64.58
+MCTS,32,44,Stay home,160,64.58
+MCTS,32,45,Stay home,160,64.58
+MCTS,32,46,MLK Jr. Regional Shoreline -> Ballena Bay -> Hayward Regional Shoreline,176,5.23
+MCTS,32,47,Stay home,176,5.23
+MCTS,32,48,Stay home,176,5.23
+MCTS,32,49,Stay home,176,5.23
+MCTS,32,50,Stay home,176,5.23
+MCTS,32,51,Stay home,176,5.23
+MCTS,33,0,Stay home,0,400.00
+MCTS,33,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),53,378.68
+MCTS,33,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,74,356.95
+MCTS,33,3,Stanford Dish Trail -> Stanford University--campus,84,342.76
+MCTS,33,4,Stay home,84,342.76
+MCTS,33,5,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,99,313.33
+MCTS,33,6,Stanford Dish Trail -> Lake Lagunita (SCL Co.),109,298.75
+MCTS,33,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,118,271.08
+MCTS,33,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),121,256.50
+MCTS,33,9,Stay home,121,256.50
+MCTS,33,10,Stay home,121,256.50
+MCTS,33,11,Stay home,121,256.50
+MCTS,33,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),126,241.92
+MCTS,33,13,Stay home,126,241.92
+MCTS,33,14,Windy Hill OSP -> Pearson-Arastradero Preserve,135,219.13
+MCTS,33,15,Stay home,135,219.13
+MCTS,33,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,138,201.38
+MCTS,33,17,Stanford Dish Trail -> Ardenwood Farm -> Coyote Hills Regional Park,144,169.98
+MCTS,33,18,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),157,106.99
+MCTS,33,19,Stay home,157,106.99
+MCTS,33,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,158,79.32
+MCTS,33,21,Stay home,158,79.32
+MCTS,33,22,Stay home,158,79.32
+MCTS,33,23,Stay home,158,79.32
+MCTS,33,24,Stay home,158,79.32
+MCTS,33,25,Stay home,158,79.32
+MCTS,33,26,Stay home,158,79.32
+MCTS,33,27,Stay home,158,79.32
+MCTS,33,28,Stay home,158,79.32
+MCTS,33,29,Stay home,158,79.32
+MCTS,33,30,Stay home,158,79.32
+MCTS,33,31,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,162,51.64
+MCTS,33,32,Foster City Shell Bar -> Hayward Regional Shoreline -> Coyote Hills Regional Park,163,4.58
+MCTS,33,33,Stay home,163,4.58
+MCTS,33,34,Stay home,163,4.58
+MCTS,33,35,Stay home,163,4.58
+MCTS,33,36,Stay home,163,4.58
+MCTS,33,37,Stay home,163,4.58
+MCTS,33,38,Stay home,163,4.58
+MCTS,33,39,Stay home,163,4.58
+MCTS,33,40,Stay home,163,4.58
+MCTS,33,41,Stay home,163,4.58
+MCTS,33,42,Stay home,163,4.58
+MCTS,33,43,Stay home,163,4.58
+MCTS,33,44,Stay home,163,4.58
+MCTS,33,45,Stay home,163,4.58
+MCTS,33,46,Stay home,163,4.58
+MCTS,33,47,Stay home,163,4.58
+MCTS,33,48,Stay home,163,4.58
+MCTS,33,49,Stay home,163,4.58
+MCTS,33,50,Stay home,163,4.58
+MCTS,33,51,Stay home,163,4.58
+MCTS,34,0,Stay home,0,400.00
+MCTS,34,1,Stay home,0,400.00
+MCTS,34,2,Stay home,0,400.00
+MCTS,34,3,Stay home,0,400.00
+MCTS,34,4,Stay home,0,400.00
+MCTS,34,5,Stay home,0,400.00
+MCTS,34,6,Stay home,0,400.00
+MCTS,34,7,Stay home,0,400.00
+MCTS,34,8,Stay home,0,400.00
+MCTS,34,9,Stay home,0,400.00
+MCTS,34,10,Stay home,0,400.00
+MCTS,34,11,Stay home,0,400.00
+MCTS,34,12,Stay home,0,400.00
+MCTS,34,13,Stay home,0,400.00
+MCTS,34,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),57,378.68
+MCTS,34,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),73,357.37
+MCTS,34,16,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,82,335.63
+MCTS,34,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,100,307.96
+MCTS,34,18,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,119,227.34
+MCTS,34,19,Stanford Dish Trail -> Stanford University--campus,128,213.15
+MCTS,34,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),131,198.57
+MCTS,34,21,Stay home,131,198.57
+MCTS,34,22,Windy Hill OSP -> Stanford Dish Trail,134,176.65
+MCTS,34,23,Stay home,134,176.65
+MCTS,34,24,Stay home,134,176.65
+MCTS,34,25,Stay home,134,176.65
+MCTS,34,26,Stay home,134,176.65
+MCTS,34,27,Stay home,134,176.65
+MCTS,34,28,Stay home,134,176.65
+MCTS,34,29,Stay home,134,176.65
+MCTS,34,30,Stay home,134,176.65
+MCTS,34,31,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,143,148.97
+MCTS,34,32,Stay home,143,148.97
+MCTS,34,33,Stay home,143,148.97
+MCTS,34,34,Shoreline Park--Shoreline Lake area -> Ardenwood Farm -> Coyote Hills Regional Park,148,116.10
+MCTS,34,35,Stay home,148,116.10
+MCTS,34,36,Stay home,148,116.10
+MCTS,34,37,Stay home,148,116.10
+MCTS,34,38,Stay home,148,116.10
+MCTS,34,39,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,155,88.42
+MCTS,34,40,Stay home,155,88.42
+MCTS,34,41,Stay home,155,88.42
+MCTS,34,42,Stay home,155,88.42
+MCTS,34,43,Stay home,155,88.42
+MCTS,34,44,Stay home,155,88.42
+MCTS,34,45,Stay home,155,88.42
+MCTS,34,46,MLK Jr. Regional Shoreline -> San Leandro Marina -> Coyote Hills Regional Park,169,38.06
+MCTS,34,47,Ulistac Natural Area -> Don Edwards NWR--Pond A16 -> Sunnyvale WPCP--East Pond,174,4.13
+MCTS,34,48,Stay home,174,4.13
+MCTS,34,49,Stay home,174,4.13
+MCTS,34,50,Stay home,174,4.13
+MCTS,34,51,Stay home,174,4.13
+MCTS,35,0,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),48,378.68
+MCTS,35,1,Stay home,48,378.68
+MCTS,35,2,Stay home,48,378.68
+MCTS,35,3,Stay home,48,378.68
+MCTS,35,4,Stay home,48,378.68
+MCTS,35,5,Stay home,48,378.68
+MCTS,35,6,Stay home,48,378.68
+MCTS,35,7,Stay home,48,378.68
+MCTS,35,8,Stay home,48,378.68
+MCTS,35,9,Stanford Dish Trail -> Lake Lagunita (SCL Co.),68,364.10
+MCTS,35,10,Stay home,68,364.10
+MCTS,35,11,Stay home,68,364.10
+MCTS,35,12,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),84,342.79
+MCTS,35,13,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,101,315.11
+MCTS,35,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),114,293.80
+MCTS,35,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,121,276.04
+MCTS,35,16,Stay home,121,276.04
+MCTS,35,17,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,133,228.88
+MCTS,35,18,Stay home,133,228.88
+MCTS,35,19,Stay home,133,228.88
+MCTS,35,20,Stay home,133,228.88
+MCTS,35,21,Stay home,133,228.88
+MCTS,35,22,Stay home,133,228.88
+MCTS,35,23,Stay home,133,228.88
+MCTS,35,24,Stay home,133,228.88
+MCTS,35,25,Stay home,133,228.88
+MCTS,35,26,Stay home,133,228.88
+MCTS,35,27,Stay home,133,228.88
+MCTS,35,28,Stay home,133,228.88
+MCTS,35,29,Stay home,133,228.88
+MCTS,35,30,Stay home,133,228.88
+MCTS,35,31,Stay home,133,228.88
+MCTS,35,32,Lake Merced--Concrete Bridge area -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Charleston Slough/Coast Casey Forebay,142,170.13
+MCTS,35,33,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,145,129.92
+MCTS,35,34,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,149,99.47
+MCTS,35,35,Stay home,149,99.47
+MCTS,35,36,Stay home,149,99.47
+MCTS,35,37,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,156,28.26
+MCTS,35,38,Stay home,156,28.26
+MCTS,35,39,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,162,0.58
+MCTS,35,40,Stay home,162,0.58
+MCTS,35,41,Stay home,162,0.58
+MCTS,35,42,Stay home,162,0.58
+MCTS,35,43,Stay home,162,0.58
+MCTS,35,44,Stay home,162,0.58
+MCTS,35,45,Stay home,162,0.58
+MCTS,35,46,Stay home,162,0.58
+MCTS,35,47,Stay home,162,0.58
+MCTS,35,48,Stay home,162,0.58
+MCTS,35,49,Stay home,162,0.58
+MCTS,35,50,Stay home,162,0.58
+MCTS,35,51,Stay home,162,0.58
+MCTS,36,0,Stay home,0,400.00
+MCTS,36,1,Stay home,0,400.00
+MCTS,36,2,Stay home,0,400.00
+MCTS,36,3,Stay home,0,400.00
+MCTS,36,4,Stay home,0,400.00
+MCTS,36,5,Stay home,0,400.00
+MCTS,36,6,Stay home,0,400.00
+MCTS,36,7,Stay home,0,400.00
+MCTS,36,8,Stay home,0,400.00
+MCTS,36,9,Stay home,0,400.00
+MCTS,36,10,Stay home,0,400.00
+MCTS,36,11,Stay home,0,400.00
+MCTS,36,12,Stay home,0,400.00
+MCTS,36,13,Stay home,0,400.00
+MCTS,36,14,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,56,378.26
+MCTS,36,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,89,350.59
+MCTS,36,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,101,322.91
+MCTS,36,17,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,121,246.16
+MCTS,36,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),128,231.58
+MCTS,36,19,Stay home,128,231.58
+MCTS,36,20,Stay home,128,231.58
+MCTS,36,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),129,217.00
+MCTS,36,22,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,134,172.92
+MCTS,36,23,Stay home,134,172.92
+MCTS,36,24,Stay home,134,172.92
+MCTS,36,25,Stay home,134,172.92
+MCTS,36,26,Sunnyvale WPCP--East Pond -> Sunnyvale WPCP--Landfill,137,146.64
+MCTS,36,27,Stay home,137,146.64
+MCTS,36,28,Stay home,137,146.64
+MCTS,36,29,Stay home,137,146.64
+MCTS,36,30,Stay home,137,146.64
+MCTS,36,31,Fort Mason -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,144,78.31
+MCTS,36,32,Stay home,144,78.31
+MCTS,36,33,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,151,47.50
+MCTS,36,34,Stay home,151,47.50
+MCTS,36,35,Stay home,151,47.50
+MCTS,36,36,Stay home,151,47.50
+MCTS,36,37,Stay home,151,47.50
+MCTS,36,38,Stay home,151,47.50
+MCTS,36,39,Stay home,151,47.50
+MCTS,36,40,Stay home,151,47.50
+MCTS,36,41,Stay home,151,47.50
+MCTS,36,42,Stay home,151,47.50
+MCTS,36,43,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,165,2.79
+MCTS,36,44,Stay home,165,2.79
+MCTS,36,45,Stay home,165,2.79
+MCTS,36,46,Stay home,165,2.79
+MCTS,36,47,Stay home,165,2.79
+MCTS,36,48,Stay home,165,2.79
+MCTS,36,49,Stay home,165,2.79
+MCTS,36,50,Stay home,165,2.79
+MCTS,36,51,Stay home,165,2.79
+MCTS,37,0,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),52,378.68
+MCTS,37,1,Stay home,52,378.68
+MCTS,37,2,Stay home,52,378.68
+MCTS,37,3,Stay home,52,378.68
+MCTS,37,4,Stay home,52,378.68
+MCTS,37,5,Stay home,52,378.68
+MCTS,37,6,Stay home,52,378.68
+MCTS,37,7,Stay home,52,378.68
+MCTS,37,8,Stay home,52,378.68
+MCTS,37,9,Stay home,52,378.68
+MCTS,37,10,Stay home,52,378.68
+MCTS,37,11,Stay home,52,378.68
+MCTS,37,12,Stay home,52,378.68
+MCTS,37,13,Stay home,52,378.68
+MCTS,37,14,Stay home,52,378.68
+MCTS,37,15,Stanford Dish Trail -> Lake Lagunita (SCL Co.),75,364.10
+MCTS,37,16,Stay home,75,364.10
+MCTS,37,17,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),97,342.79
+MCTS,37,18,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,108,298.43
+MCTS,37,19,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,120,254.34
+MCTS,37,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),124,239.76
+MCTS,37,21,Stay home,124,239.76
+MCTS,37,22,Stay home,124,239.76
+MCTS,37,23,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,133,192.60
+MCTS,37,24,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,139,148.24
+MCTS,37,25,Stay home,139,148.24
+MCTS,37,26,Stay home,139,148.24
+MCTS,37,27,Stay home,139,148.24
+MCTS,37,28,Stay home,139,148.24
+MCTS,37,29,Stay home,139,148.24
+MCTS,37,30,Stay home,139,148.24
+MCTS,37,31,Stay home,139,148.24
+MCTS,37,32,Stay home,139,148.24
+MCTS,37,33,Stay home,139,148.24
+MCTS,37,34,Stay home,139,148.24
+MCTS,37,35,Stay home,139,148.24
+MCTS,37,36,Stay home,139,148.24
+MCTS,37,37,Stay home,139,148.24
+MCTS,37,38,Stay home,139,148.24
+MCTS,37,39,Stay home,139,148.24
+MCTS,37,40,Presidio--Battery Godfrey -> Albany Bulb -> Hayward Regional Shoreline,155,66.48
+MCTS,37,41,Stay home,155,66.48
+MCTS,37,42,Stay home,155,66.48
+MCTS,37,43,Coyote Hills Regional Park -> Coyote Point County Park -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY),166,0.68
+MCTS,37,44,Stay home,166,0.68
+MCTS,37,45,Stay home,166,0.68
+MCTS,37,46,Stay home,166,0.68
+MCTS,37,47,Stay home,166,0.68
+MCTS,37,48,Stay home,166,0.68
+MCTS,37,49,Stay home,166,0.68
+MCTS,37,50,Stay home,166,0.68
+MCTS,37,51,Stay home,166,0.68
+MCTS,38,0,Stay home,0,400.00
+MCTS,38,1,Stay home,0,400.00
+MCTS,38,2,Stay home,0,400.00
+MCTS,38,3,Stay home,0,400.00
+MCTS,38,4,Stay home,0,400.00
+MCTS,38,5,Stay home,0,400.00
+MCTS,38,6,Stay home,0,400.00
+MCTS,38,7,Stay home,0,400.00
+MCTS,38,8,Stay home,0,400.00
+MCTS,38,9,Stay home,0,400.00
+MCTS,38,10,Stay home,0,400.00
+MCTS,38,11,Stay home,0,400.00
+MCTS,38,12,Stay home,0,400.00
+MCTS,38,13,Stay home,0,400.00
+MCTS,38,14,Stay home,0,400.00
+MCTS,38,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),60,378.68
+MCTS,38,16,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,89,298.07
+MCTS,38,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,102,270.39
+MCTS,38,18,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,109,253.23
+MCTS,38,19,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,114,225.56
+MCTS,38,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),117,210.98
+MCTS,38,21,La Honda Creek OSP (lower) -> Burleigh Murray SP -> Hayward Regional Shoreline,128,143.51
+MCTS,38,22,Stay home,128,143.51
+MCTS,38,23,Stay home,128,143.51
+MCTS,38,24,Stay home,128,143.51
+MCTS,38,25,Stay home,128,143.51
+MCTS,38,26,Stay home,128,143.51
+MCTS,38,27,Stay home,128,143.51
+MCTS,38,28,Stay home,128,143.51
+MCTS,38,29,Stay home,128,143.51
+MCTS,38,30,Stay home,128,143.51
+MCTS,38,31,Stay home,128,143.51
+MCTS,38,32,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,137,115.84
+MCTS,38,33,Stay home,137,115.84
+MCTS,38,34,Stay home,137,115.84
+MCTS,38,35,Stay home,137,115.84
+MCTS,38,36,Stay home,137,115.84
+MCTS,38,37,Stay home,137,115.84
+MCTS,38,38,Stay home,137,115.84
+MCTS,38,39,Stay home,137,115.84
+MCTS,38,40,Presidio--Battery Godfrey -> Fort Mason -> Hayward Regional Shoreline,152,45.73
+MCTS,38,41,Stay home,152,45.73
+MCTS,38,42,Stay home,152,45.73
+MCTS,38,43,Stay home,152,45.73
+MCTS,38,44,Stay home,152,45.73
+MCTS,38,45,Stay home,152,45.73
+MCTS,38,46,Stay home,152,45.73
+MCTS,38,47,Stay home,152,45.73
+MCTS,38,48,Nob Hill Pond -> Hayward Regional Shoreline -> Coyote Hills Regional Park,168,0.52
+MCTS,38,49,Stay home,168,0.52
+MCTS,38,50,Stay home,168,0.52
+MCTS,38,51,Stay home,168,0.52
+MCTS,39,0,Stay home,0,400.00
+MCTS,39,1,Stay home,0,400.00
+MCTS,39,2,Stay home,0,400.00
+MCTS,39,3,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,34,382.46
+MCTS,39,4,Stay home,34,382.46
+MCTS,39,5,Stay home,34,382.46
+MCTS,39,6,Stay home,34,382.46
+MCTS,39,7,Stay home,34,382.46
+MCTS,39,8,Stay home,34,382.46
+MCTS,39,9,Stay home,34,382.46
+MCTS,39,10,Stay home,34,382.46
+MCTS,39,11,Stay home,34,382.46
+MCTS,39,12,Stay home,34,382.46
+MCTS,39,13,Stay home,34,382.46
+MCTS,39,14,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,75,360.72
+MCTS,39,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,94,342.97
+MCTS,39,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,112,315.30
+MCTS,39,17,Stanford Dish Trail -> Stanford University--campus,119,301.11
+MCTS,39,18,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,126,224.36
+MCTS,39,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),127,209.78
+MCTS,39,20,Stay home,127,209.78
+MCTS,39,21,Stay home,127,209.78
+MCTS,39,22,Stay home,127,209.78
+MCTS,39,23,Stanford Dish Trail -> Lake Lagunita (SCL Co.),131,195.20
+MCTS,39,24,Stay home,131,195.20
+MCTS,39,25,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,137,150.84
+MCTS,39,26,Stay home,137,150.84
+MCTS,39,27,Stay home,137,150.84
+MCTS,39,28,Stay home,137,150.84
+MCTS,39,29,Stay home,137,150.84
+MCTS,39,30,Stay home,137,150.84
+MCTS,39,31,Stay home,137,150.84
+MCTS,39,32,Stay home,137,150.84
+MCTS,39,33,Stay home,137,150.84
+MCTS,39,34,Stay home,137,150.84
+MCTS,39,35,Stay home,137,150.84
+MCTS,39,36,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,148,79.63
+MCTS,39,37,Stay home,148,79.63
+MCTS,39,38,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,153,51.95
+MCTS,39,39,Stay home,153,51.95
+MCTS,39,40,Stay home,153,51.95
+MCTS,39,41,Stay home,153,51.95
+MCTS,39,42,Stay home,153,51.95
+MCTS,39,43,Stay home,153,51.95
+MCTS,39,44,Stay home,153,51.95
+MCTS,39,45,Stay home,153,51.95
+MCTS,39,46,Stay home,153,51.95
+MCTS,39,47,MLK Jr. Regional Shoreline -> San Leandro Marina -> Coyote Hills Regional Park,164,1.59
+MCTS,39,48,Stay home,164,1.59
+MCTS,39,49,Stay home,164,1.59
+MCTS,39,50,Stay home,164,1.59
+MCTS,39,51,Stay home,164,1.59
+MCTS,40,0,Stay home,0,400.00
+MCTS,40,1,Stay home,0,400.00
+MCTS,40,2,Stay home,0,400.00
+MCTS,40,3,Stay home,0,400.00
+MCTS,40,4,Stay home,0,400.00
+MCTS,40,5,Stay home,0,400.00
+MCTS,40,6,Stay home,0,400.00
+MCTS,40,7,Stay home,0,400.00
+MCTS,40,8,Stay home,0,400.00
+MCTS,40,9,Stay home,0,400.00
+MCTS,40,10,Stay home,0,400.00
+MCTS,40,11,Stay home,0,400.00
+MCTS,40,12,Stay home,0,400.00
+MCTS,40,13,Stay home,0,400.00
+MCTS,40,14,Stay home,0,400.00
+MCTS,40,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),54,378.68
+MCTS,40,16,Stay home,54,378.68
+MCTS,40,17,Stay home,54,378.68
+MCTS,40,18,Stay home,54,378.68
+MCTS,40,19,Stanford Dish Trail -> Emily Renzel Wetlands,75,360.03
+MCTS,40,20,Stay home,75,360.03
+MCTS,40,21,Stanford Dish Trail -> Emily Renzel Wetlands,85,341.37
+MCTS,40,22,Stay home,85,341.37
+MCTS,40,23,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,95,313.70
+MCTS,40,24,Blufftop Coastal Park and Poplar Beach -> Burleigh Murray SP -> Stanford Dish Trail,103,270.86
+MCTS,40,25,Stay home,103,270.86
+MCTS,40,26,Stay home,103,270.86
+MCTS,40,27,Stay home,103,270.86
+MCTS,40,28,Stay home,103,270.86
+MCTS,40,29,Stay home,103,270.86
+MCTS,40,30,Stay home,103,270.86
+MCTS,40,31,Stay home,103,270.86
+MCTS,40,32,Stay home,103,270.86
+MCTS,40,33,Stay home,103,270.86
+MCTS,40,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,114,243.18
+MCTS,40,35,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,128,212.38
+MCTS,40,36,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Golden Gate Park--Blue Heron Lake & Strawberry Hill -> Hayward Regional Shoreline,142,142.41
+MCTS,40,37,Stay home,142,142.41
+MCTS,40,38,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,144,111.96
+MCTS,40,39,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,152,84.28
+MCTS,40,40,Stay home,152,84.28
+MCTS,40,41,Stay home,152,84.28
+MCTS,40,42,Stay home,152,84.28
+MCTS,40,43,Stay home,152,84.28
+MCTS,40,44,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,161,31.93
+MCTS,40,45,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,167,1.13
+MCTS,40,46,Stay home,167,1.13
+MCTS,40,47,Stay home,167,1.13
+MCTS,40,48,Stay home,167,1.13
+MCTS,40,49,Stay home,167,1.13
+MCTS,40,50,Stay home,167,1.13
+MCTS,40,51,Stay home,167,1.13
+MCTS,41,0,Stay home,0,400.00
+MCTS,41,1,Stay home,0,400.00
+MCTS,41,2,Stay home,0,400.00
+MCTS,41,3,Stay home,0,400.00
+MCTS,41,4,Stay home,0,400.00
+MCTS,41,5,Stay home,0,400.00
+MCTS,41,6,Stay home,0,400.00
+MCTS,41,7,Stay home,0,400.00
+MCTS,41,8,Stay home,0,400.00
+MCTS,41,9,Stay home,0,400.00
+MCTS,41,10,Stay home,0,400.00
+MCTS,41,11,Stay home,0,400.00
+MCTS,41,12,Stay home,0,400.00
+MCTS,41,13,Stay home,0,400.00
+MCTS,41,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),51,378.68
+MCTS,41,15,Stanford Dish Trail -> Lake Lagunita (SCL Co.),69,364.10
+MCTS,41,16,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,90,342.37
+MCTS,41,17,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,116,261.75
+MCTS,41,18,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,126,231.30
+MCTS,41,19,Stay home,126,231.30
+MCTS,41,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),129,216.72
+MCTS,41,21,Stay home,129,216.72
+MCTS,41,22,Stay home,129,216.72
+MCTS,41,23,Stay home,129,216.72
+MCTS,41,24,Stay home,129,216.72
+MCTS,41,25,Stay home,129,216.72
+MCTS,41,26,Stay home,129,216.72
+MCTS,41,27,Stay home,129,216.72
+MCTS,41,28,Stay home,129,216.72
+MCTS,41,29,Stay home,129,216.72
+MCTS,41,30,Stay home,129,216.72
+MCTS,41,31,Stay home,129,216.72
+MCTS,41,32,Hayward Regional Shoreline -> Ardenwood Farm -> Coyote Hills Regional Park,136,171.23
+MCTS,41,33,Stay home,136,171.23
+MCTS,41,34,Stay home,136,171.23
+MCTS,41,35,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,141,143.55
+MCTS,41,36,Stay home,141,143.55
+MCTS,41,37,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,149,112.75
+MCTS,41,38,Stay home,149,112.75
+MCTS,41,39,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,162,41.54
+MCTS,41,40,Stay home,162,41.54
+MCTS,41,41,Stay home,162,41.54
+MCTS,41,42,Stay home,162,41.54
+MCTS,41,43,Stay home,162,41.54
+MCTS,41,44,Stay home,162,41.54
+MCTS,41,45,Stay home,162,41.54
+MCTS,41,46,Stay home,162,41.54
+MCTS,41,47,Stay home,162,41.54
+MCTS,41,48,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,175,1.32
+MCTS,41,49,Stay home,175,1.32
+MCTS,41,50,Stay home,175,1.32
+MCTS,41,51,Stay home,175,1.32
+MCTS,42,0,Stay home,0,400.00
+MCTS,42,1,Stay home,0,400.00
+MCTS,42,2,Stay home,0,400.00
+MCTS,42,3,Stay home,0,400.00
+MCTS,42,4,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,63,327.06
+MCTS,42,5,Stay home,63,327.06
+MCTS,42,6,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,85,299.39
+MCTS,42,7,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,98,268.58
+MCTS,42,8,Stay home,98,268.58
+MCTS,42,9,Stay home,98,268.58
+MCTS,42,10,Stay home,98,268.58
+MCTS,42,11,Stay home,98,268.58
+MCTS,42,12,Stay home,98,268.58
+MCTS,42,13,Stay home,98,268.58
+MCTS,42,14,Pearson-Arastradero Preserve -> Stanford Dish Trail,105,250.83
+MCTS,42,15,Stay home,105,250.83
+MCTS,42,16,Pearson-Arastradero Preserve -> Stanford Dish Trail,112,233.08
+MCTS,42,17,Stay home,112,233.08
+MCTS,42,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,125,205.40
+MCTS,42,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),132,190.82
+MCTS,42,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),135,176.24
+MCTS,42,21,Stay home,135,176.24
+MCTS,42,22,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,142,129.08
+MCTS,42,23,Stanford Dish Trail -> Lake Lagunita (SCL Co.),144,114.50
+MCTS,42,24,Stay home,144,114.50
+MCTS,42,25,Stay home,144,114.50
+MCTS,42,26,Stay home,144,114.50
+MCTS,42,27,Stay home,144,114.50
+MCTS,42,28,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,146,74.28
+MCTS,42,29,Stay home,146,74.28
+MCTS,42,30,Stay home,146,74.28
+MCTS,42,31,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,150,46.61
+MCTS,42,32,Stay home,150,46.61
+MCTS,42,33,Stay home,150,46.61
+MCTS,42,34,Stay home,150,46.61
+MCTS,42,35,Hayward Regional Shoreline -> Ardenwood Farm -> Coyote Hills Regional Park,157,1.11
+MCTS,42,36,Stay home,157,1.11
+MCTS,42,37,Stay home,157,1.11
+MCTS,42,38,Stay home,157,1.11
+MCTS,42,39,Stay home,157,1.11
+MCTS,42,40,Stay home,157,1.11
+MCTS,42,41,Stay home,157,1.11
+MCTS,42,42,Stay home,157,1.11
+MCTS,42,43,Stay home,157,1.11
+MCTS,42,44,Stay home,157,1.11
+MCTS,42,45,Stay home,157,1.11
+MCTS,42,46,Stay home,157,1.11
+MCTS,42,47,Stay home,157,1.11
+MCTS,42,48,Stay home,157,1.11
+MCTS,42,49,Stay home,157,1.11
+MCTS,42,50,Stay home,157,1.11
+MCTS,42,51,Stay home,157,1.11
+MCTS,43,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,46,378.26
+MCTS,43,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),75,356.95
+MCTS,43,2,Stanford Dish Trail -> Lake Lagunita (SCL Co.),88,342.37
+MCTS,43,3,Coyote Point County Park -> Hayward Regional Shoreline -> Ardenwood Farm,114,294.54
+MCTS,43,4,Stay home,114,294.54
+MCTS,43,5,Stay home,114,294.54
+MCTS,43,6,Stay home,114,294.54
+MCTS,43,7,Stay home,114,294.54
+MCTS,43,8,Stay home,114,294.54
+MCTS,43,9,Stay home,114,294.54
+MCTS,43,10,Stay home,114,294.54
+MCTS,43,11,Stanford Dish Trail -> Lake Lagunita (SCL Co.),120,279.96
+MCTS,43,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),125,265.38
+MCTS,43,13,Stay home,125,265.38
+MCTS,43,14,Stay home,125,265.38
+MCTS,43,15,Stay home,125,265.38
+MCTS,43,16,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),141,202.39
+MCTS,43,17,Presidio--Battery Godfrey -> Sibley Volcanic Regional Preserve -> Hayward Regional Shoreline,154,124.74
+MCTS,43,18,Stay home,154,124.74
+MCTS,43,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),158,110.16
+MCTS,43,20,Stay home,158,110.16
+MCTS,43,21,Stay home,158,110.16
+MCTS,43,22,Stay home,158,110.16
+MCTS,43,23,Stay home,158,110.16
+MCTS,43,24,Stay home,158,110.16
+MCTS,43,25,Stay home,158,110.16
+MCTS,43,26,Stay home,158,110.16
+MCTS,43,27,Stay home,158,110.16
+MCTS,43,28,Stay home,158,110.16
+MCTS,43,29,Stay home,158,110.16
+MCTS,43,30,Stay home,158,110.16
+MCTS,43,31,Stay home,158,110.16
+MCTS,43,32,Stay home,158,110.16
+MCTS,43,33,Stay home,158,110.16
+MCTS,43,34,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,166,33.38
+MCTS,43,35,Stay home,166,33.38
+MCTS,43,36,Stay home,166,33.38
+MCTS,43,37,Ulistac Natural Area -> Sunnyvale WPCP--East Pond -> Charleston Slough/Coast Casey Forebay,168,1.48
+MCTS,43,38,Stay home,168,1.48
+MCTS,43,39,Stay home,168,1.48
+MCTS,43,40,Stay home,168,1.48
+MCTS,43,41,Stay home,168,1.48
+MCTS,43,42,Stay home,168,1.48
+MCTS,43,43,Stay home,168,1.48
+MCTS,43,44,Stay home,168,1.48
+MCTS,43,45,Stay home,168,1.48
+MCTS,43,46,Stay home,168,1.48
+MCTS,43,47,Stay home,168,1.48
+MCTS,43,48,Stay home,168,1.48
+MCTS,43,49,Stay home,168,1.48
+MCTS,43,50,Stay home,168,1.48
+MCTS,43,51,Stay home,168,1.48
+MCTS,44,0,Stay home,0,400.00
+MCTS,44,1,Stay home,0,400.00
+MCTS,44,2,Stay home,0,400.00
+MCTS,44,3,Stay home,0,400.00
+MCTS,44,4,Stay home,0,400.00
+MCTS,44,5,Stay home,0,400.00
+MCTS,44,6,Stay home,0,400.00
+MCTS,44,7,Stay home,0,400.00
+MCTS,44,8,Stay home,0,400.00
+MCTS,44,9,Stay home,0,400.00
+MCTS,44,10,Stay home,0,400.00
+MCTS,44,11,Stay home,0,400.00
+MCTS,44,12,Stay home,0,400.00
+MCTS,44,13,Stay home,0,400.00
+MCTS,44,14,Stay home,0,400.00
+MCTS,44,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),53,378.68
+MCTS,44,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,82,351.01
+MCTS,44,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),88,336.43
+MCTS,44,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Ardenwood Farm,102,296.22
+MCTS,44,19,Half Moon Bay SB--Francis Beach -> Burleigh Murray SP -> Stanford Dish Trail,118,253.02
+MCTS,44,20,Stay home,118,253.02
+MCTS,44,21,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,123,208.93
+MCTS,44,22,Stay home,123,208.93
+MCTS,44,23,Stay home,123,208.93
+MCTS,44,24,Stay home,123,208.93
+MCTS,44,25,Stay home,123,208.93
+MCTS,44,26,Stay home,123,208.93
+MCTS,44,27,Stay home,123,208.93
+MCTS,44,28,Stay home,123,208.93
+MCTS,44,29,Stay home,123,208.93
+MCTS,44,30,Stay home,123,208.93
+MCTS,44,31,Stay home,123,208.93
+MCTS,44,32,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,128,178.13
+MCTS,44,33,Stay home,128,178.13
+MCTS,44,34,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Golden Gate Park--North Lake -> Hayward Regional Shoreline,144,106.17
+MCTS,44,35,Stay home,144,106.17
+MCTS,44,36,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,152,78.50
+MCTS,44,37,Stay home,152,78.50
+MCTS,44,38,Stay home,152,78.50
+MCTS,44,39,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,158,50.82
+MCTS,44,40,Stay home,158,50.82
+MCTS,44,41,Stay home,158,50.82
+MCTS,44,42,Stay home,158,50.82
+MCTS,44,43,Stay home,158,50.82
+MCTS,44,44,Stay home,158,50.82
+MCTS,44,45,Stay home,158,50.82
+MCTS,44,46,Don Edwards NWR--Ravenswood Salt Pond SF2 -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,182,0.12
+MCTS,44,47,Stay home,182,0.12
+MCTS,44,48,Stay home,182,0.12
+MCTS,44,49,Stay home,182,0.12
+MCTS,44,50,Stay home,182,0.12
+MCTS,44,51,Stay home,182,0.12
+MCTS,45,0,Stay home,0,400.00
+MCTS,45,1,Stay home,0,400.00
+MCTS,45,2,Stay home,0,400.00
+MCTS,45,3,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,67,328.91
+MCTS,45,4,Stay home,67,328.91
+MCTS,45,5,Stay home,67,328.91
+MCTS,45,6,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,93,301.24
+MCTS,45,7,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,104,256.52
+MCTS,45,8,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,111,211.81
+MCTS,45,9,Stay home,111,211.81
+MCTS,45,10,Stay home,111,211.81
+MCTS,45,11,Stay home,111,211.81
+MCTS,45,12,Stanford Dish Trail -> Stanford University--campus,115,197.62
+MCTS,45,13,Stay home,115,197.62
+MCTS,45,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),131,176.31
+MCTS,45,15,Stay home,131,176.31
+MCTS,45,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),138,161.73
+MCTS,45,17,Stay home,138,161.73
+MCTS,45,18,Stay home,138,161.73
+MCTS,45,19,Stay home,138,161.73
+MCTS,45,20,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),150,98.74
+MCTS,45,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),154,84.16
+MCTS,45,22,Stay home,154,84.16
+MCTS,45,23,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,159,56.49
+MCTS,45,24,Stay home,159,56.49
+MCTS,45,25,Stay home,159,56.49
+MCTS,45,26,Stay home,159,56.49
+MCTS,45,27,Stay home,159,56.49
+MCTS,45,28,Stay home,159,56.49
+MCTS,45,29,Stay home,159,56.49
+MCTS,45,30,Stay home,159,56.49
+MCTS,45,31,Stay home,159,56.49
+MCTS,45,32,Stay home,159,56.49
+MCTS,45,33,Stay home,159,56.49
+MCTS,45,34,Stay home,159,56.49
+MCTS,45,35,Stay home,159,56.49
+MCTS,45,36,Stay home,159,56.49
+MCTS,45,37,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,163,28.81
+MCTS,45,38,Stay home,163,28.81
+MCTS,45,39,Stay home,163,28.81
+MCTS,45,40,Stay home,163,28.81
+MCTS,45,41,Stay home,163,28.81
+MCTS,45,42,Ardenwood Farm -> Coyote Hills Regional Park,169,1.13
+MCTS,45,43,Stay home,169,1.13
+MCTS,45,44,Stay home,169,1.13
+MCTS,45,45,Stay home,169,1.13
+MCTS,45,46,Stay home,169,1.13
+MCTS,45,47,Stay home,169,1.13
+MCTS,45,48,Stay home,169,1.13
+MCTS,45,49,Stay home,169,1.13
+MCTS,45,50,Stay home,169,1.13
+MCTS,45,51,Stay home,169,1.13
+MCTS,46,0,Stay home,0,400.00
+MCTS,46,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),59,378.68
+MCTS,46,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,78,356.95
+MCTS,46,3,Stay home,78,356.95
+MCTS,46,4,Stay home,78,356.95
+MCTS,46,5,Stay home,78,356.95
+MCTS,46,6,Stay home,78,356.95
+MCTS,46,7,Stay home,78,356.95
+MCTS,46,8,Stay home,78,356.95
+MCTS,46,9,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,102,329.27
+MCTS,46,10,Stanford Dish Trail -> Lake Lagunita (SCL Co.),107,314.69
+MCTS,46,11,Stanford Dish Trail -> Lake Lagunita (SCL Co.),111,300.11
+MCTS,46,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),115,285.53
+MCTS,46,13,Stay home,115,285.53
+MCTS,46,14,Stay home,115,285.53
+MCTS,46,15,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,133,208.75
+MCTS,46,16,Stanford Dish Trail -> Ardenwood Farm -> Coyote Hills Regional Park,138,177.35
+MCTS,46,17,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),150,114.36
+MCTS,46,18,Stanford Dish Trail -> Ardenwood Farm -> Coyote Hills Regional Park,157,82.96
+MCTS,46,19,Stanford Dish Trail -> Stanford University--campus,158,68.78
+MCTS,46,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),160,54.20
+MCTS,46,21,Stay home,160,54.20
+MCTS,46,22,Stay home,160,54.20
+MCTS,46,23,Stay home,160,54.20
+MCTS,46,24,Stay home,160,54.20
+MCTS,46,25,Stay home,160,54.20
+MCTS,46,26,Stay home,160,54.20
+MCTS,46,27,Stay home,160,54.20
+MCTS,46,28,Stay home,160,54.20
+MCTS,46,29,Stay home,160,54.20
+MCTS,46,30,Stay home,160,54.20
+MCTS,46,31,Stay home,160,54.20
+MCTS,46,32,Stay home,160,54.20
+MCTS,46,33,Stay home,160,54.20
+MCTS,46,34,Stay home,160,54.20
+MCTS,46,35,Stay home,160,54.20
+MCTS,46,36,Stay home,160,54.20
+MCTS,46,37,Stay home,160,54.20
+MCTS,46,38,Stay home,160,54.20
+MCTS,46,39,Stay home,160,54.20
+MCTS,46,40,Stay home,160,54.20
+MCTS,46,41,Stay home,160,54.20
+MCTS,46,42,Foster City Shell Bar -> Hayward Regional Shoreline -> Coyote Hills Regional Park,167,7.14
+MCTS,46,43,Stay home,167,7.14
+MCTS,46,44,Stay home,167,7.14
+MCTS,46,45,Stay home,167,7.14
+MCTS,46,46,Stay home,167,7.14
+MCTS,46,47,Stay home,167,7.14
+MCTS,46,48,Stay home,167,7.14
+MCTS,46,49,Stay home,167,7.14
+MCTS,46,50,Stay home,167,7.14
+MCTS,46,51,Stay home,167,7.14
+MCTS,47,0,Stay home,0,400.00
+MCTS,47,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),49,378.68
+MCTS,47,2,Stay home,49,378.68
+MCTS,47,3,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),74,357.37
+MCTS,47,4,Stay home,74,357.37
+MCTS,47,5,Stay home,74,357.37
+MCTS,47,6,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,88,327.94
+MCTS,47,7,Stay home,88,327.94
+MCTS,47,8,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,103,300.26
+MCTS,47,9,Stanford Dish Trail -> Lake Lagunita (SCL Co.),106,285.68
+MCTS,47,10,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,112,263.95
+MCTS,47,11,Pearson-Arastradero Preserve -> Stanford Dish Trail,114,246.20
+MCTS,47,12,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,132,169.41
+MCTS,47,13,Stay home,132,169.41
+MCTS,47,14,Stanford Dish Trail -> Lake Lagunita (SCL Co.),133,154.83
+MCTS,47,15,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,140,137.67
+MCTS,47,16,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),152,74.69
+MCTS,47,17,Stay home,152,74.69
+MCTS,47,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,155,47.01
+MCTS,47,19,Stay home,155,47.01
+MCTS,47,20,Stay home,155,47.01
+MCTS,47,21,Stay home,155,47.01
+MCTS,47,22,Stay home,155,47.01
+MCTS,47,23,Stay home,155,47.01
+MCTS,47,24,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,158,2.93
+MCTS,47,25,Stay home,158,2.93
+MCTS,47,26,Stay home,158,2.93
+MCTS,47,27,Stay home,158,2.93
+MCTS,47,28,Stay home,158,2.93
+MCTS,47,29,Stay home,158,2.93
+MCTS,47,30,Stay home,158,2.93
+MCTS,47,31,Stay home,158,2.93
+MCTS,47,32,Stay home,158,2.93
+MCTS,47,33,Stay home,158,2.93
+MCTS,47,34,Stay home,158,2.93
+MCTS,47,35,Stay home,158,2.93
+MCTS,47,36,Stay home,158,2.93
+MCTS,47,37,Stay home,158,2.93
+MCTS,47,38,Stay home,158,2.93
+MCTS,47,39,Stay home,158,2.93
+MCTS,47,40,Stay home,158,2.93
+MCTS,47,41,Stay home,158,2.93
+MCTS,47,42,Stay home,158,2.93
+MCTS,47,43,Stay home,158,2.93
+MCTS,47,44,Stay home,158,2.93
+MCTS,47,45,Stay home,158,2.93
+MCTS,47,46,Stay home,158,2.93
+MCTS,47,47,Stay home,158,2.93
+MCTS,47,48,Stay home,158,2.93
+MCTS,47,49,Stay home,158,2.93
+MCTS,47,50,Stay home,158,2.93
+MCTS,47,51,Stay home,158,2.93
+MCTS,48,0,Stay home,0,400.00
+MCTS,48,1,Stay home,0,400.00
+MCTS,48,2,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,60,378.26
+MCTS,48,3,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,94,307.18
+MCTS,48,4,Stay home,94,307.18
+MCTS,48,5,Stay home,94,307.18
+MCTS,48,6,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,109,276.37
+MCTS,48,7,Stanford Dish Trail -> Lake Lagunita (SCL Co.),118,261.79
+MCTS,48,8,Stay home,118,261.79
+MCTS,48,9,Quarry Lakes Regional Park -> Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline,129,217.78
+MCTS,48,10,Stay home,129,217.78
+MCTS,48,11,Stay home,129,217.78
+MCTS,48,12,Stay home,129,217.78
+MCTS,48,13,Stay home,129,217.78
+MCTS,48,14,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,142,190.10
+MCTS,48,15,Stay home,142,190.10
+MCTS,48,16,Stay home,142,190.10
+MCTS,48,17,Presidio--Battery Godfrey -> Tilden Regional Park--Inspiration Pt. and Nimitz Way -> Hayward Regional Shoreline,159,108.05
+MCTS,48,18,Stay home,159,108.05
+MCTS,48,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),165,93.47
+MCTS,48,20,Stay home,165,93.47
+MCTS,48,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),169,78.89
+MCTS,48,22,Stay home,169,78.89
+MCTS,48,23,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Hayward Regional Shoreline,177,17.41
+MCTS,48,24,Stay home,177,17.41
+MCTS,48,25,Stay home,177,17.41
+MCTS,48,26,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,177,0.25
+MCTS,48,27,Stay home,177,0.25
+MCTS,48,28,Stay home,177,0.25
+MCTS,48,29,Stay home,177,0.25
+MCTS,48,30,Stay home,177,0.25
+MCTS,48,31,Stay home,177,0.25
+MCTS,48,32,Stay home,177,0.25
+MCTS,48,33,Stay home,177,0.25
+MCTS,48,34,Stay home,177,0.25
+MCTS,48,35,Stay home,177,0.25
+MCTS,48,36,Stay home,177,0.25
+MCTS,48,37,Stay home,177,0.25
+MCTS,48,38,Stay home,177,0.25
+MCTS,48,39,Stay home,177,0.25
+MCTS,48,40,Stay home,177,0.25
+MCTS,48,41,Stay home,177,0.25
+MCTS,48,42,Stay home,177,0.25
+MCTS,48,43,Stay home,177,0.25
+MCTS,48,44,Stay home,177,0.25
+MCTS,48,45,Stay home,177,0.25
+MCTS,48,46,Stay home,177,0.25
+MCTS,48,47,Stay home,177,0.25
+MCTS,48,48,Stay home,177,0.25
+MCTS,48,49,Stay home,177,0.25
+MCTS,48,50,Stay home,177,0.25
+MCTS,48,51,Stay home,177,0.25
+MCTS,49,0,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),50,378.68
+MCTS,49,1,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,78,356.95
+MCTS,49,2,Presidio--Battery Godfrey -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,102,285.83
+MCTS,49,3,Stay home,102,285.83
+MCTS,49,4,Stay home,102,285.83
+MCTS,49,5,Stay home,102,285.83
+MCTS,49,6,Stanford Dish Trail -> Lake Lagunita (SCL Co.),111,271.25
+MCTS,49,7,Stay home,111,271.25
+MCTS,49,8,Coyote Point County Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,123,222.42
+MCTS,49,9,Stanford Dish Trail -> Lake Lagunita (SCL Co.),127,207.84
+MCTS,49,10,Stay home,127,207.84
+MCTS,49,11,Stay home,127,207.84
+MCTS,49,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),129,193.26
+MCTS,49,13,Stay home,129,193.26
+MCTS,49,14,Pearson-Arastradero Preserve -> Stanford Dish Trail,136,175.50
+MCTS,49,15,Stay home,136,175.50
+MCTS,49,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),142,160.92
+MCTS,49,17,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,158,80.31
+MCTS,49,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),165,65.73
+MCTS,49,19,Stay home,165,65.73
+MCTS,49,20,Stay home,165,65.73
+MCTS,49,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),167,51.15
+MCTS,49,22,Stanford Dish Trail -> Don Edwards NWR--Ravenswood Salt Pond SF2,170,29.70
+MCTS,49,23,Stay home,170,29.70
+MCTS,49,24,Stay home,170,29.70
+MCTS,49,25,Stay home,170,29.70
+MCTS,49,26,Stay home,170,29.70
+MCTS,49,27,Stay home,170,29.70
+MCTS,49,28,Stay home,170,29.70
+MCTS,49,29,Stay home,170,29.70
+MCTS,49,30,Stay home,170,29.70
+MCTS,49,31,Stay home,170,29.70
+MCTS,49,32,Stay home,170,29.70
+MCTS,49,33,Stay home,170,29.70
+MCTS,49,34,Stay home,170,29.70
+MCTS,49,35,Stay home,170,29.70
+MCTS,49,36,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,177,0.28
+MCTS,49,37,Stay home,177,0.28
+MCTS,49,38,Stay home,177,0.28
+MCTS,49,39,Stay home,177,0.28
+MCTS,49,40,Stay home,177,0.28
+MCTS,49,41,Stay home,177,0.28
+MCTS,49,42,Stay home,177,0.28
+MCTS,49,43,Stay home,177,0.28
+MCTS,49,44,Stay home,177,0.28
+MCTS,49,45,Stay home,177,0.28
+MCTS,49,46,Stay home,177,0.28
+MCTS,49,47,Stay home,177,0.28
+MCTS,49,48,Stay home,177,0.28
+MCTS,49,49,Stay home,177,0.28
+MCTS,49,50,Stay home,177,0.28
+MCTS,49,51,Stay home,177,0.28
+MCTS,50,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,58,378.26
+MCTS,50,1,Stay home,58,378.26
+MCTS,50,2,Stanford Dish Trail -> Lake Lagunita (SCL Co.),72,363.68
+MCTS,50,3,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,83,346.14
+MCTS,50,4,Stay home,83,346.14
+MCTS,50,5,Stay home,83,346.14
+MCTS,50,6,Stay home,83,346.14
+MCTS,50,7,Stay home,83,346.14
+MCTS,50,8,Stay home,83,346.14
+MCTS,50,9,Stay home,83,346.14
+MCTS,50,10,Rodeo Lagoon (including beach and offshore) -> Las Gallinas Valley Sanitary District -> MLK Jr. Regional Shoreline,113,254.99
+MCTS,50,11,Stay home,113,254.99
+MCTS,50,12,Stay home,113,254.99
+MCTS,50,13,Pearson-Arastradero Preserve -> Stanford Dish Trail,122,237.24
+MCTS,50,14,Stay home,122,237.24
+MCTS,50,15,Stay home,122,237.24
+MCTS,50,16,Stanford Dish Trail -> Ardenwood Farm -> Coyote Hills Regional Park,131,205.84
+MCTS,50,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,134,188.09
+MCTS,50,18,Stay home,134,188.09
+MCTS,50,19,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,143,144.00
+MCTS,50,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),148,129.42
+MCTS,50,21,Stay home,148,129.42
+MCTS,50,22,Stay home,148,129.42
+MCTS,50,23,Stay home,148,129.42
+MCTS,50,24,Stay home,148,129.42
+MCTS,50,25,Stay home,148,129.42
+MCTS,50,26,Stay home,148,129.42
+MCTS,50,27,Stay home,148,129.42
+MCTS,50,28,Stay home,148,129.42
+MCTS,50,29,Stay home,148,129.42
+MCTS,50,30,Stay home,148,129.42
+MCTS,50,31,Stay home,148,129.42
+MCTS,50,32,Stay home,148,129.42
+MCTS,50,33,Stay home,148,129.42
+MCTS,50,34,Foster City Shell Bar -> Hayward Regional Shoreline -> Ardenwood Farm,154,83.36
+MCTS,50,35,Stay home,154,83.36
+MCTS,50,36,Stay home,154,83.36
+MCTS,50,37,Stay home,154,83.36
+MCTS,50,38,Stay home,154,83.36
+MCTS,50,39,Stay home,154,83.36
+MCTS,50,40,Stay home,154,83.36
+MCTS,50,41,Presidio--Battery Godfrey -> Fort Mason -> Hayward Regional Shoreline,166,13.26
+MCTS,50,42,Stanford University--Escondido Village,168,0.23
+MCTS,50,43,Stay home,168,0.23
+MCTS,50,44,Stay home,168,0.23
+MCTS,50,45,Stay home,168,0.23
+MCTS,50,46,Stay home,168,0.23
+MCTS,50,47,Stay home,168,0.23
+MCTS,50,48,Stay home,168,0.23
+MCTS,50,49,Stay home,168,0.23
+MCTS,50,50,Stay home,168,0.23
+MCTS,50,51,Stay home,168,0.23
+MCTS,51,0,Stay home,0,400.00
+MCTS,51,1,Stay home,0,400.00
+MCTS,51,2,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),40,378.68
+MCTS,51,3,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,66,356.95
+MCTS,51,4,Stay home,66,356.95
+MCTS,51,5,Stay home,66,356.95
+MCTS,51,6,Stay home,66,356.95
+MCTS,51,7,Stay home,66,356.95
+MCTS,51,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),78,342.37
+MCTS,51,9,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,95,314.69
+MCTS,51,10,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,111,287.02
+MCTS,51,11,Stay home,111,287.02
+MCTS,51,12,Stay home,111,287.02
+MCTS,51,13,Stay home,111,287.02
+MCTS,51,14,Stay home,111,287.02
+MCTS,51,15,Stay home,111,287.02
+MCTS,51,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),113,272.44
+MCTS,51,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),121,257.86
+MCTS,51,18,Stay home,121,257.86
+MCTS,51,19,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,130,213.77
+MCTS,51,20,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Stanford Dish Trail,134,169.69
+MCTS,51,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),137,155.11
+MCTS,51,22,Stay home,137,155.11
+MCTS,51,23,Stay home,137,155.11
+MCTS,51,24,Stay home,137,155.11
+MCTS,51,25,Stay home,137,155.11
+MCTS,51,26,Stay home,137,155.11
+MCTS,51,27,Stay home,137,155.11
+MCTS,51,28,Stay home,137,155.11
+MCTS,51,29,Stay home,137,155.11
+MCTS,51,30,Stay home,137,155.11
+MCTS,51,31,Stay home,137,155.11
+MCTS,51,32,Stay home,137,155.11
+MCTS,51,33,Stay home,137,155.11
+MCTS,51,34,Stay home,137,155.11
+MCTS,51,35,Stay home,137,155.11
+MCTS,51,36,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,140,127.43
+MCTS,51,37,Stay home,140,127.43
+MCTS,51,38,Stay home,140,127.43
+MCTS,51,39,Stay home,140,127.43
+MCTS,51,40,Stay home,140,127.43
+MCTS,51,41,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,154,56.22
+MCTS,51,42,Stay home,154,56.22
+MCTS,51,43,Stay home,154,56.22
+MCTS,51,44,Stay home,154,56.22
+MCTS,51,45,Stay home,154,56.22
+MCTS,51,46,Stay home,154,56.22
+MCTS,51,47,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,164,3.87
+MCTS,51,48,Stay home,164,3.87
+MCTS,51,49,Stay home,164,3.87
+MCTS,51,50,Stay home,164,3.87
+MCTS,51,51,Stay home,164,3.87
+MCTS,52,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,52,378.26
+MCTS,52,1,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,71,356.53
+MCTS,52,2,Stay home,71,356.53
+MCTS,52,3,Stay home,71,356.53
+MCTS,52,4,Stay home,71,356.53
+MCTS,52,5,Stanford Dish Trail -> Lake Lagunita (SCL Co.),83,341.95
+MCTS,52,6,Stay home,83,341.95
+MCTS,52,7,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,104,314.27
+MCTS,52,8,Stay home,104,314.27
+MCTS,52,9,Stay home,104,314.27
+MCTS,52,10,Stay home,104,314.27
+MCTS,52,11,Stanford Dish Trail -> Lake Lagunita (SCL Co.),107,299.69
+MCTS,52,12,Pearson-Arastradero Preserve -> Stanford Dish Trail,109,281.94
+MCTS,52,13,Stay home,109,281.94
+MCTS,52,14,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),118,260.62
+MCTS,52,15,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,135,213.46
+MCTS,52,16,Stay home,135,213.46
+MCTS,52,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),139,198.88
+MCTS,52,18,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),147,135.89
+MCTS,52,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),148,121.31
+MCTS,52,20,Stay home,148,121.31
+MCTS,52,21,Pearson-Arastradero Preserve -> Stanford Dish Trail,151,103.56
+MCTS,52,22,Stay home,151,103.56
+MCTS,52,23,Stay home,151,103.56
+MCTS,52,24,Stay home,151,103.56
+MCTS,52,25,Stay home,151,103.56
+MCTS,52,26,Stay home,151,103.56
+MCTS,52,27,Stay home,151,103.56
+MCTS,52,28,Stay home,151,103.56
+MCTS,52,29,Stay home,151,103.56
+MCTS,52,30,Stay home,151,103.56
+MCTS,52,31,Stay home,151,103.56
+MCTS,52,32,Hayward Regional Shoreline -> Ardenwood Farm -> Coyote Hills Regional Park,156,58.06
+MCTS,52,33,Stay home,156,58.06
+MCTS,52,34,Stay home,156,58.06
+MCTS,52,35,Stay home,156,58.06
+MCTS,52,36,Stay home,156,58.06
+MCTS,52,37,Stay home,156,58.06
+MCTS,52,38,Stay home,156,58.06
+MCTS,52,39,Stay home,156,58.06
+MCTS,52,40,Stay home,156,58.06
+MCTS,52,41,Stay home,156,58.06
+MCTS,52,42,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,166,5.85
+MCTS,52,43,Stay home,166,5.85
+MCTS,52,44,Stay home,166,5.85
+MCTS,52,45,Stay home,166,5.85
+MCTS,52,46,Stay home,166,5.85
+MCTS,52,47,Stay home,166,5.85
+MCTS,52,48,Stay home,166,5.85
+MCTS,52,49,Stay home,166,5.85
+MCTS,52,50,Stay home,166,5.85
+MCTS,52,51,Stay home,166,5.85
+MCTS,53,0,Stay home,0,400.00
+MCTS,53,1,Stay home,0,400.00
+MCTS,53,2,Stay home,0,400.00
+MCTS,53,3,Stay home,0,400.00
+MCTS,53,4,Stay home,0,400.00
+MCTS,53,5,Stay home,0,400.00
+MCTS,53,6,Stay home,0,400.00
+MCTS,53,7,Stay home,0,400.00
+MCTS,53,8,Stay home,0,400.00
+MCTS,53,9,Rodeo Lagoon (including beach and offshore) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,75,322.20
+MCTS,53,10,Stanford Dish Trail -> Lake Lagunita (SCL Co.),86,307.62
+MCTS,53,11,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,106,279.94
+MCTS,53,12,Stay home,106,279.94
+MCTS,53,13,Stay home,106,279.94
+MCTS,53,14,Stay home,106,279.94
+MCTS,53,15,Stay home,106,279.94
+MCTS,53,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),115,265.36
+MCTS,53,17,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,128,184.75
+MCTS,53,18,Stanford Dish Trail -> Lake Lagunita (SCL Co.),136,170.17
+MCTS,53,19,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,150,93.42
+MCTS,53,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),151,78.84
+MCTS,53,21,Stay home,151,78.84
+MCTS,53,22,Stay home,151,78.84
+MCTS,53,23,Stay home,151,78.84
+MCTS,53,24,Stay home,151,78.84
+MCTS,53,25,Stay home,151,78.84
+MCTS,53,26,Stay home,151,78.84
+MCTS,53,27,Stay home,151,78.84
+MCTS,53,28,Stay home,151,78.84
+MCTS,53,29,Emily Renzel Wetlands -> Palo Alto Baylands,152,62.15
+MCTS,53,30,Emily Renzel Wetlands -> Palo Alto Baylands,154,45.46
+MCTS,53,31,Stay home,154,45.46
+MCTS,53,32,Stay home,154,45.46
+MCTS,53,33,Stay home,154,45.46
+MCTS,53,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,158,17.79
+MCTS,53,35,Stay home,158,17.79
+MCTS,53,36,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,158,0.25
+MCTS,53,37,Stay home,158,0.25
+MCTS,53,38,Stay home,158,0.25
+MCTS,53,39,Stay home,158,0.25
+MCTS,53,40,Stay home,158,0.25
+MCTS,53,41,Stay home,158,0.25
+MCTS,53,42,Stay home,158,0.25
+MCTS,53,43,Stay home,158,0.25
+MCTS,53,44,Stay home,158,0.25
+MCTS,53,45,Stay home,158,0.25
+MCTS,53,46,Stay home,158,0.25
+MCTS,53,47,Stay home,158,0.25
+MCTS,53,48,Stay home,158,0.25
+MCTS,53,49,Stay home,158,0.25
+MCTS,53,50,Stay home,158,0.25
+MCTS,53,51,Stay home,158,0.25
+MCTS,54,0,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,54,378.26
+MCTS,54,1,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,93,305.33
+MCTS,54,2,Stay home,93,305.33
+MCTS,54,3,Stanford Dish Trail -> Lake Lagunita (SCL Co.),101,290.75
+MCTS,54,4,Stay home,101,290.75
+MCTS,54,5,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,112,263.07
+MCTS,54,6,Stay home,112,263.07
+MCTS,54,7,Stanford Dish Trail -> Lake Lagunita (SCL Co.),114,248.49
+MCTS,54,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),116,233.91
+MCTS,54,9,Stay home,116,233.91
+MCTS,54,10,Stay home,116,233.91
+MCTS,54,11,Stay home,116,233.91
+MCTS,54,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),121,219.33
+MCTS,54,13,Stay home,121,219.33
+MCTS,54,14,Stay home,121,219.33
+MCTS,54,15,Stay home,121,219.33
+MCTS,54,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),130,204.75
+MCTS,54,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),136,190.17
+MCTS,54,18,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,148,162.50
+MCTS,54,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),152,147.92
+MCTS,54,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),154,133.34
+MCTS,54,21,Stay home,154,133.34
+MCTS,54,22,Stay home,154,133.34
+MCTS,54,23,Stay home,154,133.34
+MCTS,54,24,Stay home,154,133.34
+MCTS,54,25,Stay home,154,133.34
+MCTS,54,26,Stay home,154,133.34
+MCTS,54,27,Stay home,154,133.34
+MCTS,54,28,Stay home,154,133.34
+MCTS,54,29,Stay home,154,133.34
+MCTS,54,30,Stay home,154,133.34
+MCTS,54,31,Stay home,154,133.34
+MCTS,54,32,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,161,102.89
+MCTS,54,33,Stay home,161,102.89
+MCTS,54,34,Stay home,161,102.89
+MCTS,54,35,Stay home,161,102.89
+MCTS,54,36,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,169,31.68
+MCTS,54,37,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,171,4.00
+MCTS,54,38,Stay home,171,4.00
+MCTS,54,39,Stay home,171,4.00
+MCTS,54,40,Stay home,171,4.00
+MCTS,54,41,Stay home,171,4.00
+MCTS,54,42,Stay home,171,4.00
+MCTS,54,43,Stay home,171,4.00
+MCTS,54,44,Stay home,171,4.00
+MCTS,54,45,Stay home,171,4.00
+MCTS,54,46,Stay home,171,4.00
+MCTS,54,47,Stay home,171,4.00
+MCTS,54,48,Stay home,171,4.00
+MCTS,54,49,Stay home,171,4.00
+MCTS,54,50,Stay home,171,4.00
+MCTS,54,51,Stay home,171,4.00
+MCTS,55,0,Stay home,0,400.00
+MCTS,55,1,Stay home,0,400.00
+MCTS,55,2,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),55,378.68
+MCTS,55,3,Stanford Dish Trail -> Lake Lagunita (SCL Co.),72,364.10
+MCTS,55,4,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,87,342.37
+MCTS,55,5,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,105,314.69
+MCTS,55,6,Stay home,105,314.69
+MCTS,55,7,Stay home,105,314.69
+MCTS,55,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),108,300.11
+MCTS,55,9,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Ardenwood Farm,122,256.40
+MCTS,55,10,Stay home,122,256.40
+MCTS,55,11,Stay home,122,256.40
+MCTS,55,12,Stay home,122,256.40
+MCTS,55,13,Stanford Dish Trail -> Lake Lagunita (SCL Co.),126,241.82
+MCTS,55,14,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,141,214.14
+MCTS,55,15,Pearson-Arastradero Preserve -> Stanford Dish Trail,147,196.39
+MCTS,55,16,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),164,133.41
+MCTS,55,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),167,118.83
+MCTS,55,18,Quarry Lakes Regional Park -> Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline,172,74.81
+MCTS,55,19,Stay home,172,74.81
+MCTS,55,20,Stay home,172,74.81
+MCTS,55,21,Stay home,172,74.81
+MCTS,55,22,Stay home,172,74.81
+MCTS,55,23,Stay home,172,74.81
+MCTS,55,24,Sunnyvale WPCP--East Pond -> Sunnyvale Baylands Park -> Charleston Slough/Coast Casey Forebay,178,46.83
+MCTS,55,25,Stay home,178,46.83
+MCTS,55,26,Stay home,178,46.83
+MCTS,55,27,Stay home,178,46.83
+MCTS,55,28,Stay home,178,46.83
+MCTS,55,29,Stay home,178,46.83
+MCTS,55,30,Stay home,178,46.83
+MCTS,55,31,Stay home,178,46.83
+MCTS,55,32,Stay home,178,46.83
+MCTS,55,33,Stay home,178,46.83
+MCTS,55,34,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,182,16.38
+MCTS,55,35,Stay home,182,16.38
+MCTS,55,36,Stay home,182,16.38
+MCTS,55,37,Stay home,182,16.38
+MCTS,55,38,Stanford Dish Trail -> Lake Lagunita (SCL Co.),183,1.80
+MCTS,55,39,Stay home,183,1.80
+MCTS,55,40,Stay home,183,1.80
+MCTS,55,41,Stay home,183,1.80
+MCTS,55,42,Stay home,183,1.80
+MCTS,55,43,Stay home,183,1.80
+MCTS,55,44,Stay home,183,1.80
+MCTS,55,45,Stay home,183,1.80
+MCTS,55,46,Stay home,183,1.80
+MCTS,55,47,Stay home,183,1.80
+MCTS,55,48,Stay home,183,1.80
+MCTS,55,49,Stay home,183,1.80
+MCTS,55,50,Stay home,183,1.80
+MCTS,55,51,Stay home,183,1.80
+MCTS,56,0,Stay home,0,400.00
+MCTS,56,1,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),55,378.68
+MCTS,56,2,Stay home,55,378.68
+MCTS,56,3,Stay home,55,378.68
+MCTS,56,4,Stay home,55,378.68
+MCTS,56,5,Stay home,55,378.68
+MCTS,56,6,Stay home,55,378.68
+MCTS,56,7,Stay home,55,378.68
+MCTS,56,8,Stay home,55,378.68
+MCTS,56,9,Stay home,55,378.68
+MCTS,56,10,Stay home,55,378.68
+MCTS,56,11,Stay home,55,378.68
+MCTS,56,12,Stay home,55,378.68
+MCTS,56,13,Stay home,55,378.68
+MCTS,56,14,Stay home,55,378.68
+MCTS,56,15,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,91,301.90
+MCTS,56,16,Stanford Dish Trail -> Lake Lagunita (SCL Co.),102,287.32
+MCTS,56,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,110,269.57
+MCTS,56,18,La Honda Creek OSP (lower) -> Pigeon Pt. -> Hayward Regional Shoreline,128,190.18
+MCTS,56,19,Stay home,128,190.18
+MCTS,56,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,138,162.51
+MCTS,56,21,Half Moon Bay SB--Francis Beach -> Burleigh Murray SP -> Stanford Dish Trail,144,119.31
+MCTS,56,22,Stay home,144,119.31
+MCTS,56,23,Stay home,144,119.31
+MCTS,56,24,Stay home,144,119.31
+MCTS,56,25,Stay home,144,119.31
+MCTS,56,26,Stay home,144,119.31
+MCTS,56,27,Stay home,144,119.31
+MCTS,56,28,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,145,91.63
+MCTS,56,29,Stay home,145,91.63
+MCTS,56,30,Stay home,145,91.63
+MCTS,56,31,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,149,63.96
+MCTS,56,32,Stay home,149,63.96
+MCTS,56,33,Stay home,149,63.96
+MCTS,56,34,Stay home,149,63.96
+MCTS,56,35,Stay home,149,63.96
+MCTS,56,36,Stay home,149,63.96
+MCTS,56,37,Stay home,149,63.96
+MCTS,56,38,Stay home,149,63.96
+MCTS,56,39,Stay home,149,63.96
+MCTS,56,40,Stay home,149,63.96
+MCTS,56,41,Stay home,149,63.96
+MCTS,56,42,Stay home,149,63.96
+MCTS,56,43,Stay home,149,63.96
+MCTS,56,44,Stay home,149,63.96
+MCTS,56,45,Stay home,149,63.96
+MCTS,56,46,Pacific Commons Linear Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,168,4.31
+MCTS,56,47,Stay home,168,4.31
+MCTS,56,48,Stay home,168,4.31
+MCTS,56,49,Stay home,168,4.31
+MCTS,56,50,Stay home,168,4.31
+MCTS,56,51,Stay home,168,4.31
+MCTS,57,0,Stay home,0,400.00
+MCTS,57,1,Stay home,0,400.00
+MCTS,57,2,Stay home,0,400.00
+MCTS,57,3,Stay home,0,400.00
+MCTS,57,4,Stay home,0,400.00
+MCTS,57,5,Stay home,0,400.00
+MCTS,57,6,Stay home,0,400.00
+MCTS,57,7,Stay home,0,400.00
+MCTS,57,8,Stay home,0,400.00
+MCTS,57,9,Stay home,0,400.00
+MCTS,57,10,Stay home,0,400.00
+MCTS,57,11,Stay home,0,400.00
+MCTS,57,12,Stay home,0,400.00
+MCTS,57,13,Stay home,0,400.00
+MCTS,57,14,Stay home,0,400.00
+MCTS,57,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),66,378.68
+MCTS,57,16,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,102,351.01
+MCTS,57,17,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,115,323.33
+MCTS,57,18,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),133,260.35
+MCTS,57,19,Stay home,133,260.35
+MCTS,57,20,Stay home,133,260.35
+MCTS,57,21,Stay home,133,260.35
+MCTS,57,22,Stay home,133,260.35
+MCTS,57,23,Stanford Dish Trail -> Lake Lagunita (SCL Co.),137,245.77
+MCTS,57,24,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,143,193.56
+MCTS,57,25,Stay home,143,193.56
+MCTS,57,26,Stay home,143,193.56
+MCTS,57,27,Don Edwards NWR (ALA Co.) -> Hayward Regional Shoreline -> Coyote Hills Regional Park,143,150.59
+MCTS,57,28,Stay home,143,150.59
+MCTS,57,29,Stay home,143,150.59
+MCTS,57,30,Stay home,143,150.59
+MCTS,57,31,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,147,109.38
+MCTS,57,32,Stay home,147,109.38
+MCTS,57,33,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,147,81.70
+MCTS,57,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,152,54.03
+MCTS,57,35,Stay home,152,54.03
+MCTS,57,36,Stay home,152,54.03
+MCTS,57,37,Stay home,152,54.03
+MCTS,57,38,Stay home,152,54.03
+MCTS,57,39,Stay home,152,54.03
+MCTS,57,40,Stay home,152,54.03
+MCTS,57,41,Stay home,152,54.03
+MCTS,57,42,Stay home,152,54.03
+MCTS,57,43,Stay home,152,54.03
+MCTS,57,44,Stay home,152,54.03
+MCTS,57,45,Stay home,152,54.03
+MCTS,57,46,MLK Jr. Regional Shoreline -> San Leandro Marina -> Hayward Regional Shoreline,165,1.68
+MCTS,57,47,Stay home,165,1.68
+MCTS,57,48,Stay home,165,1.68
+MCTS,57,49,Stay home,165,1.68
+MCTS,57,50,Stay home,165,1.68
+MCTS,57,51,Stay home,165,1.68
+MCTS,58,0,Stay home,0,400.00
+MCTS,58,1,Stay home,0,400.00
+MCTS,58,2,Stay home,0,400.00
+MCTS,58,3,Stay home,0,400.00
+MCTS,58,4,Stay home,0,400.00
+MCTS,58,5,Stay home,0,400.00
+MCTS,58,6,Stay home,0,400.00
+MCTS,58,7,Stay home,0,400.00
+MCTS,58,8,Stay home,0,400.00
+MCTS,58,9,Stay home,0,400.00
+MCTS,58,10,Stay home,0,400.00
+MCTS,58,11,Stay home,0,400.00
+MCTS,58,12,Stay home,0,400.00
+MCTS,58,13,Stay home,0,400.00
+MCTS,58,14,Stay home,0,400.00
+MCTS,58,15,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),51,378.68
+MCTS,58,16,Stay home,51,378.68
+MCTS,58,17,Stay home,51,378.68
+MCTS,58,18,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,90,298.07
+MCTS,58,19,Stanford Dish Trail -> Emily Renzel Wetlands,96,279.41
+MCTS,58,20,Stanford Dish Trail -> Emily Renzel Wetlands,107,260.76
+MCTS,58,21,Stanford Dish Trail -> Lake Lagunita (SCL Co.),110,246.18
+MCTS,58,22,Stanford Dish Trail -> Lake Lagunita (SCL Co.),113,231.60
+MCTS,58,23,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,119,203.92
+MCTS,58,24,Stay home,119,203.92
+MCTS,58,25,Stay home,119,203.92
+MCTS,58,26,Stay home,119,203.92
+MCTS,58,27,Stay home,119,203.92
+MCTS,58,28,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Hayward Regional Shoreline -> Coyote Hills Regional Park,126,162.71
+MCTS,58,29,Stay home,126,162.71
+MCTS,58,30,Stay home,126,162.71
+MCTS,58,31,Stay home,126,162.71
+MCTS,58,32,Stay home,126,162.71
+MCTS,58,33,Stay home,126,162.71
+MCTS,58,34,Stay home,126,162.71
+MCTS,58,35,Stay home,126,162.71
+MCTS,58,36,Stay home,126,162.71
+MCTS,58,37,Stay home,126,162.71
+MCTS,58,38,Stay home,126,162.71
+MCTS,58,39,Palo Alto Baylands -> Ardenwood Farm -> Coyote Hills Regional Park,134,131.90
+MCTS,58,40,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,152,60.69
+MCTS,58,41,Stay home,152,60.69
+MCTS,58,42,Stay home,152,60.69
+MCTS,58,43,Stay home,152,60.69
+MCTS,58,44,Stay home,152,60.69
+MCTS,58,45,Stay home,152,60.69
+MCTS,58,46,Stay home,152,60.69
+MCTS,58,47,Stay home,152,60.69
+MCTS,58,48,MLK Jr. Regional Shoreline -> Hayward Regional Shoreline -> Coyote Hills Regional Park,164,8.48
+MCTS,58,49,Stay home,164,8.48
+MCTS,58,50,Stay home,164,8.48
+MCTS,58,51,Stay home,164,8.48
+MCTS,59,0,Stay home,0,400.00
+MCTS,59,1,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,53,378.26
+MCTS,59,2,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),68,356.95
+MCTS,59,3,Stay home,68,356.95
+MCTS,59,4,Stay home,68,356.95
+MCTS,59,5,Stay home,68,356.95
+MCTS,59,6,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,86,329.27
+MCTS,59,7,Stanford Dish Trail -> Lake Lagunita (SCL Co.),93,314.69
+MCTS,59,8,Rodeo Lagoon (including beach and offshore) -> Fort Mason -> Hayward Regional Shoreline,110,237.91
+MCTS,59,9,Quarry Lakes Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,123,193.20
+MCTS,59,10,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),130,171.88
+MCTS,59,11,Stay home,130,171.88
+MCTS,59,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),133,157.30
+MCTS,59,13,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,140,129.62
+MCTS,59,14,Stay home,140,129.62
+MCTS,59,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,150,101.95
+MCTS,59,16,Stay home,150,101.95
+MCTS,59,17,Pillar Point Harbor -> Burleigh Murray SP -> Stanford Dish Trail,160,54.78
+MCTS,59,18,Stay home,160,54.78
+MCTS,59,19,Stay home,160,54.78
+MCTS,59,20,Stay home,160,54.78
+MCTS,59,21,Stay home,160,54.78
+MCTS,59,22,Stay home,160,54.78
+MCTS,59,23,Stay home,160,54.78
+MCTS,59,24,Stay home,160,54.78
+MCTS,59,25,Stay home,160,54.78
+MCTS,59,26,Stay home,160,54.78
+MCTS,59,27,Stay home,160,54.78
+MCTS,59,28,Stay home,160,54.78
+MCTS,59,29,Stay home,160,54.78
+MCTS,59,30,Stay home,160,54.78
+MCTS,59,31,Stay home,160,54.78
+MCTS,59,32,Stay home,160,54.78
+MCTS,59,33,Stay home,160,54.78
+MCTS,59,34,Stay home,160,54.78
+MCTS,59,35,Stay home,160,54.78
+MCTS,59,36,Stay home,160,54.78
+MCTS,59,37,Stay home,160,54.78
+MCTS,59,38,Stay home,160,54.78
+MCTS,59,39,Stay home,160,54.78
+MCTS,59,40,Stay home,160,54.78
+MCTS,59,41,Stay home,160,54.78
+MCTS,59,42,Lake Merced--Concrete Bridge area -> Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Stanford Dish Trail,169,0.37
+MCTS,59,43,Stay home,169,0.37
+MCTS,59,44,Stay home,169,0.37
+MCTS,59,45,Stay home,169,0.37
+MCTS,59,46,Stay home,169,0.37
+MCTS,59,47,Stay home,169,0.37
+MCTS,59,48,Stay home,169,0.37
+MCTS,59,49,Stay home,169,0.37
+MCTS,59,50,Stay home,169,0.37
+MCTS,59,51,Stay home,169,0.37
+MCTS,60,0,Stay home,0,400.00
+MCTS,60,1,Stay home,0,400.00
+MCTS,60,2,Stay home,0,400.00
+MCTS,60,3,Stay home,0,400.00
+MCTS,60,4,Stay home,0,400.00
+MCTS,60,5,Stay home,0,400.00
+MCTS,60,6,Stay home,0,400.00
+MCTS,60,7,Stay home,0,400.00
+MCTS,60,8,Stay home,0,400.00
+MCTS,60,9,Tilden Nature Area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,81,328.91
+MCTS,60,10,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,92,307.18
+MCTS,60,11,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,99,285.44
+MCTS,60,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),104,270.86
+MCTS,60,13,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,118,243.18
+MCTS,60,14,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,137,166.44
+MCTS,60,15,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,144,138.76
+MCTS,60,16,Stay home,144,138.76
+MCTS,60,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,150,121.01
+MCTS,60,18,Stay home,150,121.01
+MCTS,60,19,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Hills Regional Park,158,76.65
+MCTS,60,20,Stay home,158,76.65
+MCTS,60,21,Stay home,158,76.65
+MCTS,60,22,Stay home,158,76.65
+MCTS,60,23,Stay home,158,76.65
+MCTS,60,24,Stay home,158,76.65
+MCTS,60,25,Stay home,158,76.65
+MCTS,60,26,Stay home,158,76.65
+MCTS,60,27,Stay home,158,76.65
+MCTS,60,28,Half Moon Bay SB--Venice Beach and Pilarcitos/Frenchman's Creek Mouth -> Burleigh Murray SP -> Hayward Regional Shoreline,162,15.17
+MCTS,60,29,Stay home,162,15.17
+MCTS,60,30,Stay home,162,15.17
+MCTS,60,31,Stay home,162,15.17
+MCTS,60,32,Stay home,162,15.17
+MCTS,60,33,Stay home,162,15.17
+MCTS,60,34,Stay home,162,15.17
+MCTS,60,35,San Francisquito Creek Trail--Geng Rd. (SCL Co.),162,0.30
+MCTS,60,36,Stay home,162,0.30
+MCTS,60,37,Stay home,162,0.30
+MCTS,60,38,Stay home,162,0.30
+MCTS,60,39,Stay home,162,0.30
+MCTS,60,40,Stay home,162,0.30
+MCTS,60,41,Stay home,162,0.30
+MCTS,60,42,Stay home,162,0.30
+MCTS,60,43,Stay home,162,0.30
+MCTS,60,44,Stay home,162,0.30
+MCTS,60,45,Stay home,162,0.30
+MCTS,60,46,Stay home,162,0.30
+MCTS,60,47,Stay home,162,0.30
+MCTS,60,48,Stay home,162,0.30
+MCTS,60,49,Stay home,162,0.30
+MCTS,60,50,Stay home,162,0.30
+MCTS,60,51,Stay home,162,0.30
+MCTS,61,0,Stay home,0,400.00
+MCTS,61,1,Stay home,0,400.00
+MCTS,61,2,Stay home,0,400.00
+MCTS,61,3,Pearson-Arastradero Preserve -> Palo Alto Baylands -> San Francisquito Creek Trail--Geng Rd. (SCL Co.),54,378.68
+MCTS,61,4,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,88,305.75
+MCTS,61,5,Stay home,88,305.75
+MCTS,61,6,Stay home,88,305.75
+MCTS,61,7,Stay home,88,305.75
+MCTS,61,8,Stay home,88,305.75
+MCTS,61,9,Stay home,88,305.75
+MCTS,61,10,Stay home,88,305.75
+MCTS,61,11,Stay home,88,305.75
+MCTS,61,12,Stay home,88,305.75
+MCTS,61,13,Stay home,88,305.75
+MCTS,61,14,Stay home,88,305.75
+MCTS,61,15,Stay home,88,305.75
+MCTS,61,16,Pigeon Pt. -> Burleigh Murray SP -> Hayward Regional Shoreline,116,225.13
+MCTS,61,17,Stanford Dish Trail -> Stanford University--campus,123,210.94
+MCTS,61,18,Stay home,123,210.94
+MCTS,61,19,Stanford Dish Trail -> Lake Lagunita (SCL Co.),130,196.36
+MCTS,61,20,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,141,168.69
+MCTS,61,21,Stay home,141,168.69
+MCTS,61,22,Stay home,141,168.69
+MCTS,61,23,Stay home,141,168.69
+MCTS,61,24,Stay home,141,168.69
+MCTS,61,25,Stay home,141,168.69
+MCTS,61,26,Stay home,141,168.69
+MCTS,61,27,Stay home,141,168.69
+MCTS,61,28,Stay home,141,168.69
+MCTS,61,29,Stay home,141,168.69
+MCTS,61,30,Stay home,141,168.69
+MCTS,61,31,Stay home,141,168.69
+MCTS,61,32,Stay home,141,168.69
+MCTS,61,33,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,152,141.01
+MCTS,61,34,Ardenwood Farm -> Coyote Hills Regional Park -> Bedwell Bayfront Park-Menlo Park,155,110.56
+MCTS,61,35,Stay home,155,110.56
+MCTS,61,36,Stay home,155,110.56
+MCTS,61,37,Stay home,155,110.56
+MCTS,61,38,Stay home,155,110.56
+MCTS,61,39,Don Edwards NWR (ALA Co.) -> Ardenwood Farm -> Coyote Hills Regional Park,159,81.14
+MCTS,61,40,Stay home,159,81.14
+MCTS,61,41,Ocean Beach-- across from Oceanside Water Polution Plant (FOR STATIONARY SEAWATCH ONLY) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,170,9.92
+MCTS,61,42,Stay home,170,9.92
+MCTS,61,43,Stay home,170,9.92
+MCTS,61,44,Stay home,170,9.92
+MCTS,61,45,Stay home,170,9.92
+MCTS,61,46,Stay home,170,9.92
+MCTS,61,47,Stay home,170,9.92
+MCTS,61,48,Stay home,170,9.92
+MCTS,61,49,Stay home,170,9.92
+MCTS,61,50,Stay home,170,9.92
+MCTS,61,51,Stay home,170,9.92
+MCTS,62,0,Stay home,0,400.00
+MCTS,62,1,Stay home,0,400.00
+MCTS,62,2,Stay home,0,400.00
+MCTS,62,3,Stay home,0,400.00
+MCTS,62,4,Stay home,0,400.00
+MCTS,62,5,Lake Lagunita (SCL Co.) -> Palo Alto Baylands,42,382.46
+MCTS,62,6,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,79,354.78
+MCTS,62,7,Rodeo Lagoon (including beach and offshore) -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,105,276.98
+MCTS,62,8,Stanford Dish Trail -> Lake Lagunita (SCL Co.),111,262.40
+MCTS,62,9,Stay home,111,262.40
+MCTS,62,10,Stay home,111,262.40
+MCTS,62,11,Stay home,111,262.40
+MCTS,62,12,Stay home,111,262.40
+MCTS,62,13,Stay home,111,262.40
+MCTS,62,14,Lake Lagunita (SCL Co.) -> Pearson-Arastradero Preserve,120,245.24
+MCTS,62,15,Pillar Point Harbor -> Burleigh Murray SP -> Hayward Regional Shoreline,139,180.68
+MCTS,62,16,Stay home,139,180.68
+MCTS,62,17,Stanford Dish Trail -> Lake Lagunita (SCL Co.),142,166.10
+MCTS,62,18,Stay home,142,166.10
+MCTS,62,19,Rodeo Lagoon (including beach and offshore) -> Presidio--Battery Godfrey -> Hayward Regional Shoreline,150,89.35
+MCTS,62,20,Stanford Dish Trail -> Lake Lagunita (SCL Co.),153,74.77
+MCTS,62,21,Stanford Dish Trail -> Emily Renzel Wetlands,155,56.12
+MCTS,62,22,Stay home,155,56.12
+MCTS,62,23,Stay home,155,56.12
+MCTS,62,24,Stay home,155,56.12
+MCTS,62,25,Stay home,155,56.12
+MCTS,62,26,Stay home,155,56.12
+MCTS,62,27,Stay home,155,56.12
+MCTS,62,28,Stay home,155,56.12
+MCTS,62,29,Stay home,155,56.12
+MCTS,62,30,Stay home,155,56.12
+MCTS,62,31,Stay home,155,56.12
+MCTS,62,32,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,159,28.44
+MCTS,62,33,Stay home,159,28.44
+MCTS,62,34,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,162,0.76
+MCTS,62,35,Stay home,162,0.76
+MCTS,62,36,Stay home,162,0.76
+MCTS,62,37,Stay home,162,0.76
+MCTS,62,38,Stay home,162,0.76
+MCTS,62,39,Stay home,162,0.76
+MCTS,62,40,Stay home,162,0.76
+MCTS,62,41,Stay home,162,0.76
+MCTS,62,42,Stay home,162,0.76
+MCTS,62,43,Stay home,162,0.76
+MCTS,62,44,Stay home,162,0.76
+MCTS,62,45,Stay home,162,0.76
+MCTS,62,46,Stay home,162,0.76
+MCTS,62,47,Stay home,162,0.76
+MCTS,62,48,Stay home,162,0.76
+MCTS,62,49,Stay home,162,0.76
+MCTS,62,50,Stay home,162,0.76
+MCTS,62,51,Stay home,162,0.76
+MCTS,63,0,Stay home,0,400.00
+MCTS,63,1,Pearson-Arastradero Preserve -> Emily Renzel Wetlands -> Palo Alto Baylands,53,378.26
+MCTS,63,2,Shadow Cliffs Regional Park -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,94,305.33
+MCTS,63,3,Stay home,94,305.33
+MCTS,63,4,Stay home,94,305.33
+MCTS,63,5,Don Edwards NWR--Ravenswood Salt Pond SF2 -> Ardenwood Farm -> Coyote Hills Regional Park,111,277.65
+MCTS,63,6,Redwood Regional Park--Canyon Meadow area -> MLK Jr. Regional Shoreline -> Hayward Regional Shoreline,118,213.80
+MCTS,63,7,Stay home,118,213.80
+MCTS,63,8,Coyote Point County Park -> Hayward Regional Shoreline -> Ardenwood Farm,122,165.97
+MCTS,63,9,Stay home,122,165.97
+MCTS,63,10,Garin/Dry Creek Pioneer Regional Park -> Hayward Regional Shoreline -> Coyote Point County Park,130,115.21
+MCTS,63,11,Stanford Dish Trail -> Lake Lagunita (SCL Co.),132,100.63
+MCTS,63,12,Stanford Dish Trail -> Lake Lagunita (SCL Co.),138,86.05
+MCTS,63,13,Stay home,138,86.05
+MCTS,63,14,Stay home,138,86.05
+MCTS,63,15,Stay home,138,86.05
+MCTS,63,16,Stay home,138,86.05
+MCTS,63,17,Pearson-Arastradero Preserve -> Stanford Dish Trail,143,68.30
+MCTS,63,18,Burleigh Murray SP -> Pigeon Pt. -> La Honda Creek OSP (lower),159,5.31
+MCTS,63,19,Stay home,159,5.31
+MCTS,63,20,Stay home,159,5.31
+MCTS,63,21,Stay home,159,5.31
+MCTS,63,22,Stay home,159,5.31
+MCTS,63,23,Stay home,159,5.31
+MCTS,63,24,Stay home,159,5.31
+MCTS,63,25,Stay home,159,5.31
+MCTS,63,26,Stay home,159,5.31
+MCTS,63,27,Stay home,159,5.31
+MCTS,63,28,Stay home,159,5.31
+MCTS,63,29,Stay home,159,5.31
+MCTS,63,30,Stay home,159,5.31
+MCTS,63,31,Stay home,159,5.31
+MCTS,63,32,Stay home,159,5.31
+MCTS,63,33,Stay home,159,5.31
+MCTS,63,34,Stay home,159,5.31
+MCTS,63,35,Stay home,159,5.31
+MCTS,63,36,Stay home,159,5.31
+MCTS,63,37,Stay home,159,5.31
+MCTS,63,38,Stay home,159,5.31
+MCTS,63,39,Stay home,159,5.31
+MCTS,63,40,Stay home,159,5.31
+MCTS,63,41,Stay home,159,5.31
+MCTS,63,42,Stay home,159,5.31
+MCTS,63,43,Stay home,159,5.31
+MCTS,63,44,Stay home,159,5.31
+MCTS,63,45,Stay home,159,5.31
+MCTS,63,46,Stay home,159,5.31
+MCTS,63,47,Stay home,159,5.31
+MCTS,63,48,Stay home,159,5.31
+MCTS,63,49,Stay home,159,5.31
+MCTS,63,50,Stay home,159,5.31
+MCTS,63,51,Stay home,159,5.31

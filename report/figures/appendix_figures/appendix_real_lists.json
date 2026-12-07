@@ -1,0 +1,255 @@
+{
+ "marks": {
+  "no limit, January 1 forecast": 694.9,
+  "receding horizon, $30,000, car and plane (mean, 8 years)": 567.875,
+  "receding horizon, $8,000, weekends (mean, 8 years)": 404.875
+ },
+ "counts": {
+  "b_real_chance_species": {
+   "2016": {
+    "highest": 707,
+    "tenth_highest": 582,
+    "observers_with_100_or_more": 21484,
+    "p99": 422.0,
+    "p95": 341.0,
+    "p90": 300.0
+   },
+   "2017": {
+    "highest": 713,
+    "tenth_highest": 588,
+    "observers_with_100_or_more": 23966,
+    "p99": 424.0,
+    "p95": 343.0,
+    "p90": 304.0
+   },
+   "2018": {
+    "highest": 711,
+    "tenth_highest": 619,
+    "observers_with_100_or_more": 27788,
+    "p99": 431.0,
+    "p95": 348.0,
+    "p90": 307.0
+   },
+   "2019": {
+    "highest": 713,
+    "tenth_highest": 607,
+    "observers_with_100_or_more": 31588,
+    "p99": 426.130000000001,
+    "p95": 341.0,
+    "p90": 299.0
+   },
+   "2020": {
+    "highest": 676,
+    "tenth_highest": 562,
+    "observers_with_100_or_more": 33586,
+    "p99": 391.0,
+    "p95": 310.0,
+    "p90": 275.0
+   },
+   "2021": {
+    "highest": 713,
+    "tenth_highest": 628,
+    "observers_with_100_or_more": 40523,
+    "p99": 421.0,
+    "p95": 331.0,
+    "p90": 290.8000000000029
+   },
+   "2022": {
+    "highest": 701,
+    "tenth_highest": 647,
+    "observers_with_100_or_more": 46665,
+    "p99": 422.0,
+    "p95": 335.0,
+    "p90": 294.0
+   },
+   "2023": {
+    "highest": 709,
+    "tenth_highest": 653,
+    "observers_with_100_or_more": 51839,
+    "p99": 421.0,
+    "p95": 334.0,
+    "p90": 294.0
+   },
+   "2024": {
+    "highest": 715,
+    "tenth_highest": 660,
+    "observers_with_100_or_more": 55469,
+    "p99": 419.0,
+    "p95": 333.0,
+    "p90": 291.0
+   },
+   "2025": {
+    "highest": 705,
+    "tenth_highest": 650,
+    "observers_with_100_or_more": 60282,
+    "p99": 413.1900000000023,
+    "p95": 329.0,
+    "p90": 287.0
+   }
+  },
+  "c_real_chance_planner_rules": {
+   "2016": {
+    "highest": 621,
+    "tenth_highest": 500,
+    "observers_with_100_or_more": 14911,
+    "p99": 395.0,
+    "p95": 317.0,
+    "p90": 281.0
+   },
+   "2017": {
+    "highest": 648,
+    "tenth_highest": 516,
+    "observers_with_100_or_more": 16858,
+    "p99": 397.0,
+    "p95": 322.0,
+    "p90": 285.0
+   },
+   "2018": {
+    "highest": 644,
+    "tenth_highest": 563,
+    "observers_with_100_or_more": 19656,
+    "p99": 404.0,
+    "p95": 326.0,
+    "p90": 288.0
+   },
+   "2019": {
+    "highest": 639,
+    "tenth_highest": 531,
+    "observers_with_100_or_more": 22226,
+    "p99": 396.0,
+    "p95": 320.0,
+    "p90": 282.0
+   },
+   "2020": {
+    "highest": 593,
+    "tenth_highest": 527,
+    "observers_with_100_or_more": 24655,
+    "p99": 374.0,
+    "p95": 295.0,
+    "p90": 264.0
+   },
+   "2021": {
+    "highest": 628,
+    "tenth_highest": 563,
+    "observers_with_100_or_more": 30091,
+    "p99": 396.0,
+    "p95": 315.0,
+    "p90": 277.0
+   },
+   "2022": {
+    "highest": 626,
+    "tenth_highest": 573,
+    "observers_with_100_or_more": 34584,
+    "p99": 398.0,
+    "p95": 318.0,
+    "p90": 280.0
+   },
+   "2023": {
+    "highest": 662,
+    "tenth_highest": 584,
+    "observers_with_100_or_more": 38203,
+    "p99": 397.0,
+    "p95": 318.0,
+    "p90": 280.0
+   },
+   "2024": {
+    "highest": 640,
+    "tenth_highest": 597,
+    "observers_with_100_or_more": 40515,
+    "p99": 394.0,
+    "p95": 314.0,
+    "p90": 277.0
+   },
+   "2025": {
+    "highest": 628,
+    "tenth_highest": 566,
+    "observers_with_100_or_more": 44078,
+    "p99": 392.0,
+    "p95": 314.0,
+    "p90": 275.0
+   }
+  },
+  "d_real_chance_public_hotspots": {
+   "2016": {
+    "highest": 681,
+    "tenth_highest": 546,
+    "observers_with_100_or_more": 18201,
+    "p99": 410.0,
+    "p95": 329.0,
+    "p90": 291.0
+   },
+   "2017": {
+    "highest": 673,
+    "tenth_highest": 544,
+    "observers_with_100_or_more": 20412,
+    "p99": 412.8899999999994,
+    "p95": 333.0,
+    "p90": 295.0
+   },
+   "2018": {
+    "highest": 672,
+    "tenth_highest": 586,
+    "observers_with_100_or_more": 23458,
+    "p99": 419.0,
+    "p95": 340.0,
+    "p90": 298.0
+   },
+   "2019": {
+    "highest": 695,
+    "tenth_highest": 575,
+    "observers_with_100_or_more": 26439,
+    "p99": 413.0,
+    "p95": 331.0,
+    "p90": 292.0
+   },
+   "2020": {
+    "highest": 623,
+    "tenth_highest": 537,
+    "observers_with_100_or_more": 27520,
+    "p99": 382.0,
+    "p95": 302.0,
+    "p90": 271.0
+   },
+   "2021": {
+    "highest": 671,
+    "tenth_highest": 591,
+    "observers_with_100_or_more": 33843,
+    "p99": 408.0,
+    "p95": 324.8999999999978,
+    "p90": 285.0
+   },
+   "2022": {
+    "highest": 659,
+    "tenth_highest": 604,
+    "observers_with_100_or_more": 39775,
+    "p99": 412.0,
+    "p95": 328.0,
+    "p90": 288.0
+   },
+   "2023": {
+    "highest": 684,
+    "tenth_highest": 616,
+    "observers_with_100_or_more": 44310,
+    "p99": 409.0,
+    "p95": 327.0,
+    "p90": 288.0
+   },
+   "2024": {
+    "highest": 694,
+    "tenth_highest": 636,
+    "observers_with_100_or_more": 47237,
+    "p99": 408.0,
+    "p95": 325.0,
+    "p90": 286.0
+   },
+   "2025": {
+    "highest": 669,
+    "tenth_highest": 616,
+    "observers_with_100_or_more": 51317,
+    "p99": 405.0,
+    "p95": 322.0,
+    "p90": 282.0
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "receding_horizon": {
+    "years": 8,
+    "species": 397.125,
+    "money": 7733.174731721002,
+    "nights_away": 18.375,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 33.0,
+      "no_stays_or_infeasible": 1.0,
+      "starts_later": 17.0,
+      "went_home": 2.0
+    },
+    "forecast_january_1_species": 425.38300735966163
+  }
+}

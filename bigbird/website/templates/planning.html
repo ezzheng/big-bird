@@ -1,0 +1,13 @@
+{#- Planning your week: shown while the first plan for a profile builds its outing list (4-11 s). It is
+    shaped like the real page and reloads itself at once to ask for the plan (no script needed). #}
+{% extends "base.html" %}
+{% block title %}Planning your week{% endblock %}
+{% block head %}<meta http-equiv="refresh" content="0; url={{ again }}">{% endblock %}
+{% block main %}
+<section class="hero" aria-live="polite"><h1>Planning your week</h1>
+<p>{{ w.planning_line() }}</p></section>
+<div class="week"><div class="col-main">
+{% for n in [1, 2] %}<div class="outing" aria-hidden="true"><span class="skeleton short"></span><span class="skeleton tall"></span><span class="skeleton mid"></span><span class="skeleton mid"></span><span class="skeleton"></span><span class="skeleton"></span></div>{% endfor %}
+</div><div class="col-side" aria-hidden="true"><div class="map"></div><span class="skeleton mid"></span><span class="skeleton mid"></span></div></div>
+<p><a href="{{ again }}">{{ w.planning_link() }}</a></p>
+{% endblock %}

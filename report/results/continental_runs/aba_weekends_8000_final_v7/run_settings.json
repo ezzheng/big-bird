@@ -1,0 +1,65 @@
+{
+  "merged_from": [
+    {
+      "command": "python -m research.experiments.run_continental --model data/continental/aba_2016_2024 --world data/continental/aba_2025 --seed 0 --years 8 --profile research/profiles/aba_weekends_8000.json --planners paced_greedy,greedy,random,home_only --workers 2 --out data/results/aba_weekends_8000_final_v5/baselines",
+      "seed": 0,
+      "years": 8,
+      "planners": [
+        "paced_greedy",
+        "greedy",
+        "random",
+        "home_only"
+      ],
+      "profile": "research/profiles/aba_weekends_8000.json",
+      "settings": {},
+      "model": "data/continental/aba_2016_2024",
+      "world": "data/continental/aba_2025",
+      "commit": "7581507",
+      "date": "2026-12-02",
+      "folder": "data/results/aba_weekends_8000_final_v7/baselines",
+      "planners_in_years": [
+        "greedy",
+        "home_only",
+        "paced_greedy",
+        "random"
+      ]
+    },
+    {
+      "command": "python -m research.experiments.run_continental --model data/continental/aba_2016_2024 --world data/continental/aba_2025 --seed 0 --years 8 --profile research/profiles/aba_weekends_8000.json --planners ceiling --workers 2 --out data/results/c68/aba_weekends_8000/ceiling",
+      "seed": 0,
+      "years": 8,
+      "planners": [
+        "ceiling"
+      ],
+      "profile": "research/profiles/aba_weekends_8000.json",
+      "settings": {},
+      "model": "data/continental/aba_2016_2024",
+      "world": "data/continental/aba_2025",
+      "commit": "927c414",
+      "date": "2026-12-02",
+      "folder": "data/results/aba_weekends_8000_final_v7/ceiling",
+      "planners_in_years": [
+        "ceiling"
+      ]
+    },
+    {
+      "command": "python -m research.experiments.run_continental --model data/continental/aba_2016_2024 --world data/continental/aba_2025 --seed 0 --years 8 --profile research/profiles/aba_weekends_8000.json --planners receding_horizon --workers 2 --out data/results/c68/aba_weekends_8000/receding_horizon",
+      "seed": 0,
+      "years": 8,
+      "planners": [
+        "receding_horizon"
+      ],
+      "profile": "research/profiles/aba_weekends_8000.json",
+      "settings": {},
+      "model": "data/continental/aba_2016_2024",
+      "world": "data/continental/aba_2025",
+      "commit": "927c414",
+      "date": "2026-12-02",
+      "folder": "data/results/aba_weekends_8000_final_v7/receding_horizon",
+      "planners_in_years": [
+        "receding_horizon"
+      ]
+    }
+  ],
+  "date": "2026-12-02"
+}

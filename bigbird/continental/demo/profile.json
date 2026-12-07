@@ -1,0 +1,14 @@
+{
+ "_about": "The demo Big Year birder: Stanford, car and plane, $30,000, every day free (prices: bigbird/continental/prices/, estimates)",
+ "name": "Stanford Big Year birder",
+ "home_latitude": 37.4275,
+ "home_longitude": -122.1697,
+ "modes": [
+  "car",
+  "plane"
+ ],
+ "local_mode": "car",
+ "annual_budget_dollars": 30000,
+ "prices": "default",
+ "home_airport": "SFO"
+}

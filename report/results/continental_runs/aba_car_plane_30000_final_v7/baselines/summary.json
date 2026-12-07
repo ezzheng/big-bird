@@ -1,0 +1,58 @@
+{
+  "paced_greedy": {
+    "years": 8,
+    "species": 384.75,
+    "money": 29929.784342630704,
+    "nights_away": 94.125,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 0.125,
+      "no_stays_or_infeasible": 51.875,
+      "starts_later": 0.0,
+      "went_home": 39.125
+    },
+    "forecast_january_1_species": 153.63017456012813
+  },
+  "greedy": {
+    "years": 8,
+    "species": 489.125,
+    "money": 29992.31552285442,
+    "nights_away": 90.875,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 13.375,
+      "no_stays_or_infeasible": 38.625,
+      "starts_later": 0.0,
+      "went_home": 1.25
+    },
+    "forecast_january_1_species": 203.21970438142
+  },
+  "random": {
+    "years": 8,
+    "species": 400.75,
+    "money": 29572.049566587768,
+    "nights_away": 74.375,
+    "first_stay_week": 1.25,
+    "skips": {
+      "past_this_week": 3.25,
+      "no_stays_or_infeasible": 48.75,
+      "starts_later": 0.0,
+      "went_home": 0.0
+    },
+    "forecast_january_1_species": 35.41690833930039
+  },
+  "home_only": {
+    "years": 8,
+    "species": 237.75,
+    "money": 2986.9813622647407,
+    "nights_away": 0.0,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 0.0,
+      "no_stays_or_infeasible": 1.0,
+      "starts_later": 51.0,
+      "went_home": 0.0
+    },
+    "forecast_january_1_species": 233.38006816615848
+  }
+}

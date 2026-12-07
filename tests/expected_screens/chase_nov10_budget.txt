@@ -1,0 +1,84 @@
+This week ends Tue Nov 11. The days after it are in next week’s plan.
+
+Chase?  Bar-tailed Godwit · Hayward Regional Shoreline
+  Not in your plan this week
+  Chasing it costs $52. Your plan goes there Dec 3–9, when the bird is still there with a chance of 15%.
+  Report              Reported today · First reported Sun Nov 2
+  How rare            About 2 a year here
+  Travel              48 min each way by car · 6 h 42 min door to door · $52
+  Outing to chase it  MLK Jr. Regional Shoreline → San Leandro Marina → Hayward Regional Shoreline
+  Chance by day       Mon 70% · Tue 60% · Wed 55% · Thu 50% · Fri 50% · Sat 45% · Sun 40%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 45%
+
+Chase?  Black Scoter · Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only]
+  Not in your plan this week
+  Chasing it costs $54. Your plan saves the money for Dec 3–9, when its outing finds about 11 new birds.
+  Report              Reported today · First reported Mon Nov 3
+  How rare            About 54 a year here
+  Travel              49 min each way by car · 6 h 19 min door to door · $54
+  Outing to chase it  Coyote Point County Park → Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] → Lake Merced—Wooden Bridge area
+  Chance by day       Mon 70% · Tue 60% · Wed 55% · Thu 50% · Fri 50% · Sat 45% · Sun 40%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 45%
+
+Chase?  Harlequin Duck · Coyote Point County Park
+  Not in your plan this week
+  Chasing it costs $54. Your plan saves the money for Dec 3–9, when its outing finds about 11 new birds.
+  Report              Reported today · First reported Thu Oct 9
+  How rare            About 10 a year here
+  Travel              29 min each way by car · 6 h 19 min door to door · $54
+  Outing to chase it  Coyote Point County Park → Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] → Lake Merced—Wooden Bridge area
+  Chance by day       Mon 70% · Tue 60% · Wed 55% · Thu 50% · Fri 50% · Sat 45% · Sun 40%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 45%
+
+Chase?  Lawrence's Goldfinch · Tilden Regional Park—Vollmer Peak
+  Cannot afford the trip
+  Every outing that goes there costs more than the money left.
+  Report              Last reported Sun Nov 9 · First reported Sun Nov 9
+  How rare            About 24 a year here
+  Chance by day       Mon 30% · Tue 30% · Wed 25% · Thu 25% · Fri 25% · Sat 20% · Sun 20%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 20%
+
+Chase?  Least Bittern · Las Gallinas Valley Sanitary District
+  Cannot afford the trip
+  Every outing that goes there costs more than the money left.
+  Report              Reported today · First reported Fri Nov 7
+  How rare            About 8 a year here
+  Chance by day       Mon 70% · Tue 60% · Wed 55% · Thu 50% · Fri 50% · Sat 45% · Sun 40%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 45%
+
+Chase?  Red Crossbill · Skylawn Cemetery
+  Already on your year list
+
+Chase?  Red Crossbill · Presidio—Battery Godfrey
+  Already on your year list
+
+Chase?  Rusty Blackbird · Fort Mason
+  Cannot afford the trip
+  Every outing that goes there costs more than the money left.
+  Report              Reported today · First reported Mon Nov 10
+  How rare            Under 1 a year here
+  Chance by day       Mon 70% · Tue 30% · Wed 30% · Thu 25% · Fri 25% · Sat 25% · Sun 20%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 20%
+
+Chase?  Tropical Kingbird · Coyote Point County Park
+  Already on your year list
+
+Chase?  Tropical Kingbird · Valley Ford Wetlands - Sonoma County
+  Already on your year list
+
+Chase?  Yellow-headed Blackbird · Waterbird Regional Preserve/McNabney Marsh
+  Cannot afford the trip
+  Every outing that goes there costs more than the money left.
+  Report              Reported today · First reported Mon Nov 10
+  How rare            About 12 a year here
+  Chance by day       Mon 70% · Tue 30% · Wed 30% · Thu 25% · Fri 25% · Sat 25% · Sun 20%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 20%
+
+Travel times: openrouteservice.org by HeiGIT. Map data © OpenStreetMap contributors

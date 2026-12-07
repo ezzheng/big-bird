@@ -1,0 +1,6626 @@
+[
+ {
+  "planner": "ceiling",
+  "seed": 0,
+  "species": 454,
+  "money": 7999.642518564382,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 96,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 116,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 128,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 139,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 153,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 158,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 161,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 172,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 187,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 202,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 211,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 212,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 215,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 219,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 280,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 344,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 344,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 347,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 353,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 356,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 356,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 357,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 358,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 360,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 362,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 367,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 371,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 406,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 4,
+    "species_so_far": 441,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 442,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 444,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 447,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 447,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 448,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 448,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 452,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 453,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 45,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 4,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 565.1
+ },
+ {
+  "planner": "ceiling",
+  "seed": 1,
+  "species": 457,
+  "money": 7998.078954649006,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 82,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 102,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 104,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 107,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 129,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 141,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 162,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 170,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 171,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 183,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 196,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 196,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 199,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 205,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 218,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 276,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 345,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 346,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 346,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 346,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 347,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 347,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 351,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 351,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 353,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 354,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 354,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 357,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 358,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 358,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 359,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 403,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-coastal-bend",
+    "days": 4,
+    "species_so_far": 440,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 441,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 442,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 445,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 445,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 447,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 448,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 455,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 457,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 46,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 3,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 614.6
+ },
+ {
+  "planner": "ceiling",
+  "seed": 2,
+  "species": 455,
+  "money": 7984.335058289487,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 76,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 106,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 137,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 153,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 165,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 166,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 174,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 183,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 184,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 189,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 192,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 194,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 203,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 207,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 215,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 220,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 220,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 282,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 349,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 350,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 351,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 353,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 358,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 362,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 368,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 368,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 409,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-coastal-bend",
+    "days": 4,
+    "species_so_far": 439,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 440,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 443,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 446,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 446,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 446,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 448,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 453,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 455,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 44,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 5,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 570.9
+ },
+ {
+  "planner": "ceiling",
+  "seed": 3,
+  "species": 464,
+  "money": 7993.551385778447,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 85,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 114,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 130,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 134,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 150,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 170,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 178,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 185,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 186,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 188,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 199,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 202,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 204,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 211,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 216,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "il-peoria",
+    "days": 2,
+    "species_so_far": 279,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 350,
+    "mode": "plane",
+    "from": "il-peoria"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 351,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 351,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 353,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 356,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 356,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 359,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 359,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 360,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 362,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 362,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 367,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 368,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 373,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 373,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 414,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 4,
+    "species_so_far": 447,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 454,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 456,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 457,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 458,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 460,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 460,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 461,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 461,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 462,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 463,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 464,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 464,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 464,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 44,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 5,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 585.9
+ },
+ {
+  "planner": "ceiling",
+  "seed": 4,
+  "species": 461,
+  "money": 7991.371475381886,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 89,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 119,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 132,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 149,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 170,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 172,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 178,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 179,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 188,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 196,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 201,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 204,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 211,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 212,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 221,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 221,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 282,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 356,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 356,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 357,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 371,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 371,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 373,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 374,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 375,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 375,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 375,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 375,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 375,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 376,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 376,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 376,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 379,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 380,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 414,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-coastal-bend",
+    "days": 4,
+    "species_so_far": 450,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 452,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 456,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 456,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 456,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 457,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 458,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 459,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 459,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 460,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 460,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 460,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 460,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 460,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 461,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 45,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 4,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 574.3
+ },
+ {
+  "planner": "ceiling",
+  "seed": 5,
+  "species": 458,
+  "money": 7984.847097716014,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 93,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 120,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 132,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 142,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 157,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 169,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 171,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 178,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 183,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 186,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 188,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 195,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 201,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 208,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 210,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 216,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 277,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 346,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 349,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 349,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 352,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 356,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 358,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 360,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 362,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 367,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 371,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 407,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 4,
+    "species_so_far": 443,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 443,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 446,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 455,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 458,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 458,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 44,
+   "no_stays_or_infeasible": 2,
+   "starts_later": 4,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 586.8
+ },
+ {
+  "planner": "ceiling",
+  "seed": 6,
+  "species": 454,
+  "money": 7985.760144865056,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 87,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 110,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 128,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 138,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 158,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 161,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 168,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 186,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 193,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 197,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 202,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 211,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 215,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 217,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 218,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 218,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 283,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 356,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 357,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 357,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 358,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 361,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 366,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 368,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 369,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 374,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 376,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 379,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 379,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 381,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 416,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 4,
+    "species_so_far": 444,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 445,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 445,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 446,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 450,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 453,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 453,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 453,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 454,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 454,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 45,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 4,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 493.1
+ },
+ {
+  "planner": "ceiling",
+  "seed": 7,
+  "species": 453,
+  "money": 7988.5580897806785,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 82,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 106,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 119,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 131,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 145,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 154,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 174,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 175,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 185,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 187,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 188,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 198,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 206,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 214,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 219,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 225,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "mi-berrien",
+    "days": 2,
+    "species_so_far": 290,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "az-chiricahuas",
+    "days": 4,
+    "species_so_far": 348,
+    "mode": "plane",
+    "from": "mi-berrien"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 1,
+    "species_so_far": 349,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 19,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 350,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 353,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 355,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 357,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 359,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 359,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 360,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 362,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 27,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 363,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 364,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 365,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 368,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 370,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 371,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 373,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 375,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 402,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 4,
+    "species_so_far": 440,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 442,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 444,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 446,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 43,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 447,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 448,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 448,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 449,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 451,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 452,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 453,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 45,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 4,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 436.0842159564372,
+   "money": 7995.302545603595,
+   "nights_away": 20
+  },
+  "seconds": 491.1
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 0,
+  "species": 390,
+  "money": 7983.0986122717095,
+  "nights_away": 19,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 76,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 104,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 124,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 129,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 140,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 147,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 151,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 158,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 173,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 174,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 176,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 196,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 197,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 198,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 266,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 284,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 287,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 293,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 20,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 297,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 304,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 356,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 382,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 382,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 39,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 383,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 40,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 40,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 388,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 31,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 19,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 840.4
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 1,
+  "species": 399,
+  "money": 7991.320547665533,
+  "nights_away": 19,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 79,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 106,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 119,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 132,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 140,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 150,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 157,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 165,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 169,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 175,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 183,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 187,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 195,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 198,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 260,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 277,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 280,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 286,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 20,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 288,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 20,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 289,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 291,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 293,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 294,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 296,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 297,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 298,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 298,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 304,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 307,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 357,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 389,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 390,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 39,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 394,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 45,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 399,
+    "mode": "car",
+    "from": "home"
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 30,
+   "no_stays_or_infeasible": 6,
+   "starts_later": 15,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 877.0
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 2,
+  "species": 394,
+  "money": 7979.885627083822,
+  "nights_away": 20,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 75,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 93,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 116,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 125,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 134,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 142,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 147,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 156,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 172,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 172,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 176,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 178,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 184,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 269,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 282,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 282,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 285,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 294,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 348,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 379,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 42,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 381,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 44,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 387,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 46,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 389,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 47,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 389,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 47,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 391,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 394,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 394,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 27,
+   "no_stays_or_infeasible": 0,
+   "starts_later": 24,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 875.4
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 3,
+  "species": 412,
+  "money": 7987.547379134362,
+  "nights_away": 19,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 77,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 85,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 118,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 135,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 145,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 150,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 150,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 161,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 167,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 179,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 180,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 183,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 185,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 193,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 194,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 266,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 287,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-columbia-basin",
+    "days": 1,
+    "species_so_far": 290,
+    "mode": "car",
+    "from": "wa-ellensburg"
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 296,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 20,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 297,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 300,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 301,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 25,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 304,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 26,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 305,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 29,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 306,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 30,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 307,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 31,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 311,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 32,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 311,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 33,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 312,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 313,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 313,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 318,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 366,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 43,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 402,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 45,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 410,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 51,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 412,
+    "mode": "car",
+    "from": "home"
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 35,
+   "no_stays_or_infeasible": 0,
+   "starts_later": 16,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 877.4
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 4,
+  "species": 404,
+  "money": 7292.73113602202,
+  "nights_away": 17,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 81,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 106,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 128,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 141,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 150,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 157,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 158,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 160,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 164,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 171,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 173,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 178,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 179,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 179,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 186,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 191,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 192,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 271,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 285,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 291,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 295,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 20,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 297,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 300,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 35,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 311,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 317,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 365,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 396,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 400,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 41,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 400,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 402,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-santa-cruz",
+    "days": 1,
+    "species_so_far": 402,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 403,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 404,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 404,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 36,
+   "no_stays_or_infeasible": 0,
+   "starts_later": 15,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 747.1
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 5,
+  "species": 397,
+  "money": 7566.993626472236,
+  "nights_away": 17,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 76,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 109,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 130,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 136,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 143,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 149,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 155,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 162,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 168,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 175,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 176,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 182,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 189,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 191,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 194,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 194,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 260,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 282,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 286,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 291,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 20,
+    "hub": "ca-santa-clara",
+    "days": 2,
+    "species_so_far": 291,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 21,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 295,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 298,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 23,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 300,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 24,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 301,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 28,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 303,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 34,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 304,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 310,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 359,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 386,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 388,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 41,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 390,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 391,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 391,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 395,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 396,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 397,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-monterey",
+    "days": 1,
+    "species_so_far": 397,
+    "mode": "car",
+    "from": "home"
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 38,
+   "no_stays_or_infeasible": 0,
+   "starts_later": 13,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 727.4
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 6,
+  "species": 393,
+  "money": 7995.0476504370845,
+  "nights_away": 19,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 84,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 88,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 111,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 126,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 139,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 149,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 153,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 159,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 161,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 171,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 181,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 185,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 185,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 190,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 267,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 286,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 291,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 292,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 20,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 296,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 21,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 296,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 22,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 304,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 36,
+    "hub": "ca-san-joaquin",
+    "days": 3,
+    "species_so_far": 305,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 353,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "tx-brownsville",
+    "days": 1,
+    "species_so_far": 380,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 383,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 39,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 384,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 39,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 40,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 40,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 388,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 388,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 388,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 389,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 391,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 392,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 393,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 32,
+   "no_stays_or_infeasible": 1,
+   "starts_later": 18,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 663.2
+ },
+ {
+  "planner": "receding_horizon",
+  "seed": 7,
+  "species": 388,
+  "money": 7068.77327468125,
+  "nights_away": 17,
+  "trips": [
+   {
+    "week": 0,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 77,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 1,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 110,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 2,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 127,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 3,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 138,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 4,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 142,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 5,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 149,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 6,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 155,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 7,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 162,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 8,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 163,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 9,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 172,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 10,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 175,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 11,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 176,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 176,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 12,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 13,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 177,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 14,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 186,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 15,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 191,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 16,
+    "hub": "ca-santa-cruz",
+    "days": 2,
+    "species_so_far": 197,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 17,
+    "hub": "az-chiricahuas",
+    "days": 3,
+    "species_so_far": 266,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 2,
+    "species_so_far": 282,
+    "mode": "plane",
+    "from": "az-chiricahuas"
+   },
+   {
+    "week": 18,
+    "hub": "wa-ellensburg",
+    "days": 1,
+    "species_so_far": 291,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 19,
+    "hub": "ca-san-joaquin",
+    "days": 2,
+    "species_so_far": 295,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 36,
+    "hub": "ca-monterey",
+    "days": 3,
+    "species_so_far": 303,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "fl-indian-river",
+    "days": 2,
+    "species_so_far": 360,
+    "mode": "plane",
+    "from": "home"
+   },
+   {
+    "week": 37,
+    "hub": "nj-cape-may",
+    "days": 1,
+    "species_so_far": 374,
+    "mode": "plane",
+    "from": "fl-indian-river"
+   },
+   {
+    "week": 38,
+    "hub": "ca-monterey",
+    "days": 2,
+    "species_so_far": 377,
+    "mode": "car",
+    "from": "home"
+   },
+   {
+    "week": 39,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 379,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 40,
+    "hub": "ca-bay-area",
+    "days": 2,
+    "species_so_far": 380,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 380,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 41,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 380,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 380,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 42,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 381,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 382,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 43,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 382,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 44,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 382,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 384,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 45,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 46,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 385,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 47,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 386,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-marin",
+    "days": 1,
+    "species_so_far": 386,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 48,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 386,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 49,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 387,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 50,
+    "hub": "ca-marin",
+    "days": 2,
+    "species_so_far": 387,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-santa-clara",
+    "days": 1,
+    "species_so_far": 388,
+    "mode": null,
+    "from": null
+   },
+   {
+    "week": 51,
+    "hub": "ca-bay-area",
+    "days": 1,
+    "species_so_far": 388,
+    "mode": null,
+    "from": null
+   }
+  ],
+  "first_stay_week": 0,
+  "skips": {
+   "past_this_week": 35,
+   "no_stays_or_infeasible": 0,
+   "starts_later": 16,
+   "went_home": 2
+  },
+  "forecast_january_1": {
+   "expected_species": 425.38300735966163,
+   "money": 7996.210182448569,
+   "nights_away": 19
+  },
+  "seconds": 717.9
+ }
+]

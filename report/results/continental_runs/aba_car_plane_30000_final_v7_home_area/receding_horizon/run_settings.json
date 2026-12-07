@@ -1,0 +1,21 @@
+{
+  "command": "python -m research.experiments.run_continental --model data/continental/aba_2016_2024 --world data/continental/aba_2025 --seed 0 --years 8 --profile research/profiles/aba_car_plane_30000.json --set home_area_hubs=[\"ca-bay-area\",\"ca-santa-clara\",\"ca-santa-cruz\",\"ca-marin\"] --planners receding_horizon --workers 4 --out data/results/aba_car_plane_30000_final_v5_home_area_c67/receding_horizon",
+  "seed": 0,
+  "years": 8,
+  "planners": [
+    "receding_horizon"
+  ],
+  "profile": "research/profiles/aba_car_plane_30000.json",
+  "settings": {
+    "home_area_hubs": [
+      "ca-bay-area",
+      "ca-santa-clara",
+      "ca-santa-cruz",
+      "ca-marin"
+    ]
+  },
+  "model": "data/continental/aba_2016_2024",
+  "world": "data/continental/aba_2025",
+  "commit": "7748b1f",
+  "date": "2026-12-02"
+}

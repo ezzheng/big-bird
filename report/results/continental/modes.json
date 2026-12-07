@@ -1,0 +1,274 @@
+{
+ "_about": "car only against car and plane at three budgets (None: no limit), every day free, from Stanford",
+ "_note": "FORECAST: the January 1 plan's own expected numbers (plan_season), not a simulated outcome; the simulated years show how far forecasts overshoot",
+ "model": "data/continental/aba_2016_2025",
+ "year": 2026,
+ "base_profile": "research/profiles/aba_car_plane_30000.json",
+ "rows": [
+  {
+   "settings": {
+    "annual_budget_dollars": 8000,
+    "modes": [
+     "car"
+    ]
+   },
+   "expected_species": 454.2,
+   "money_planned": 7997.0,
+   "money_by_category": {
+    "fares": 0.0,
+    "gas": 3425.0,
+    "lodging": 4572.0,
+    "rental": 0.0,
+    "access": 0.0
+   },
+   "money_at_home": 1275.0,
+   "nights_away": 32,
+   "trips": 3,
+   "days_used": 101.0,
+   "stays": 36,
+   "first_stay_week": 1,
+   "legs_by_mode": {
+    "car": 8
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 208.1
+    },
+    {
+     "hub": "tx-rio-grande",
+     "expected_new_species": 105.7
+    },
+    {
+     "hub": "fl-palm-beach",
+     "expected_new_species": 59.5
+    }
+   ],
+   "plan_seconds": 43.3
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 8000,
+    "modes": [
+     "car",
+     "plane"
+    ]
+   },
+   "expected_species": 459.2,
+   "money_planned": 7991.0,
+   "money_by_category": {
+    "fares": 1897.0,
+    "gas": 1676.0,
+    "lodging": 4000.0,
+    "rental": 419.0,
+    "access": 0.0
+   },
+   "money_at_home": 677.0,
+   "nights_away": 24,
+   "trips": 4,
+   "days_used": 63.0,
+   "stays": 25,
+   "first_stay_week": 2,
+   "legs_by_mode": {
+    "car": 5,
+    "plane": 7
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 195.2
+    },
+    {
+     "hub": "tx-brownsville",
+     "expected_new_species": 59.8
+    },
+    {
+     "hub": "nh-strafford",
+     "expected_new_species": 50.0
+    }
+   ],
+   "plan_seconds": 43.3
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 30000,
+    "modes": [
+     "car"
+    ]
+   },
+   "expected_species": 567.7,
+   "money_planned": 29994.0,
+   "money_by_category": {
+    "fares": 0.0,
+    "gas": 8002.0,
+    "lodging": 21732.0,
+    "rental": 0.0,
+    "access": 260.0
+   },
+   "money_at_home": 637.0,
+   "nights_away": 123,
+   "trips": 10,
+   "days_used": 165.0,
+   "stays": 39,
+   "first_stay_week": 4,
+   "legs_by_mode": {
+    "car": 34
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 189.8
+    },
+    {
+     "hub": "mn-marshall",
+     "expected_new_species": 81.3
+    },
+    {
+     "hub": "wa-ellensburg",
+     "expected_new_species": 50.6
+    }
+   ],
+   "plan_seconds": 104.4
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 30000,
+    "modes": [
+     "car",
+     "plane"
+    ]
+   },
+   "expected_species": 609.1,
+   "money_planned": 29993.0,
+   "money_by_category": {
+    "fares": 6453.0,
+    "gas": 3224.0,
+    "lodging": 17566.0,
+    "rental": 2250.0,
+    "access": 500.0
+   },
+   "money_at_home": 519.0,
+   "nights_away": 89,
+   "trips": 10,
+   "days_used": 126.0,
+   "stays": 41,
+   "first_stay_week": 16,
+   "legs_by_mode": {
+    "plane": 23,
+    "car": 15
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "mn-marshall",
+     "expected_new_species": 179.6
+    },
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 57.4
+    },
+    {
+     "hub": "wa-ellensburg",
+     "expected_new_species": 48.8
+    }
+   ],
+   "plan_seconds": 144.5
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": null,
+    "modes": [
+     "car"
+    ]
+   },
+   "expected_species": 631.0,
+   "money_planned": 89112.0,
+   "money_by_category": {
+    "fares": 0.0,
+    "gas": 15956.0,
+    "lodging": 72735.0,
+    "rental": 0.0,
+    "access": 421.0
+   },
+   "money_at_home": 40.0,
+   "nights_away": 357,
+   "trips": 7,
+   "days_used": 365.0,
+   "stays": 50,
+   "first_stay_week": 0,
+   "legs_by_mode": {
+    "car": 54
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "fl-orlando",
+     "expected_new_species": 95.3
+    },
+    {
+     "hub": "ca-monterey",
+     "expected_new_species": 80.0
+    },
+    {
+     "hub": "ak-homer",
+     "expected_new_species": 72.3
+    }
+   ],
+   "plan_seconds": 61.1
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": null,
+    "modes": [
+     "car",
+     "plane"
+    ]
+   },
+   "expected_species": 694.9,
+   "money_planned": 136763.0,
+   "money_by_category": {
+    "fares": 20757.0,
+    "gas": 7702.0,
+    "lodging": 92905.0,
+    "rental": 13207.0,
+    "access": 2192.0
+   },
+   "money_at_home": 0.0,
+   "nights_away": 360,
+   "trips": 5,
+   "days_used": 365.0,
+   "stays": 53,
+   "first_stay_week": 0,
+   "legs_by_mode": {
+    "plane": 49,
+    "car": 9
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "fl-tampa",
+     "expected_new_species": 74.4
+    },
+    {
+     "hub": "tx-zapata",
+     "expected_new_species": 58.4
+    },
+    {
+     "hub": "id-jerome",
+     "expected_new_species": 56.5
+    }
+   ],
+   "plan_seconds": 33.7
+  }
+ ],
+ "peak_memory_gb": 1.31
+}

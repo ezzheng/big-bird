@@ -1,0 +1,3 @@
+planner,reference,mean_difference,standard_error,fraction_of_years_better,fraction_of_years_worse
+Receding horizon (ignores alerts),Receding horizon,-17.6094,0.8106,0.0000,1.0000
+Oracle (knows presence),Receding horizon,12.2656,0.5977,1.0000,0.0000

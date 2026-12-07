@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv
+
+# macOS
+.DS_Store
+
+# data/ holds what each machine downloads or builds: the eBird Basic Dataset, the tables built from it, road times,
+# the website's saved setup and experiment outputs. None of it is shared publicly (eBird's terms). Tracked: the public
+# price inputs (BTS DB1B fare pairs, EIA and Statistics Canada gas prices, GSA and DTMO lodging rates).
+data/*
+!data/flights/
+!data/gas/
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/gas/
+!data/raw/lodging/
+data/raw/lodging/*.pdf
+
+# eBird-derived tables, shared only within the project team under eBird's terms
+data_share/
+
+*.tar
+*.gz
+.claude/
+CLAUDE.md
+PRINCIPLES.md

@@ -1,0 +1,14 @@
+This week ends Tue Nov 11. The days after it are in next week’s plan.
+
+Chase?  Bar-tailed Godwit · Hayward Regional Shoreline
+  Go on Mon Nov 10
+  This week’s outing goes there.
+  Report              Reported today · First reported Sun Nov 2
+  How rare            About 2 a year here
+  Travel              48 min each way by car · 7 h 47 min door to door
+  This week’s outing  Presidio—Battery Godfrey → Las Gallinas Valley Sanitary District → Hayward Regional Shoreline
+  Chance by day       [Mon 70%] · Tue 60% · Wed 55% · Thu 50% · Fri 50% · Sat 45% · Sun 40%
+                      The chance it is still there, times a 70% chance of finding it (assumed).
+  A week later        Chance 45%
+
+Travel times: openrouteservice.org by HeiGIT. Map data © OpenStreetMap contributors

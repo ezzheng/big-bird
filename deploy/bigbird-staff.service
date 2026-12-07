@@ -1,0 +1,15 @@
+# The staff site, started at boot and restarted after a crash. deploy/server_setup.sh installs it.
+[Unit]
+Description=Big Bird staff site
+After=network-online.target
+
+[Service]
+User=bigbird
+WorkingDirectory=/srv/bigbird
+EnvironmentFile=/etc/bigbird-staff.env
+ExecStart=/srv/bigbird/.venv/bin/python -m deploy.staff_site --port 8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

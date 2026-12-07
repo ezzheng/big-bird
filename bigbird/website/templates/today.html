@@ -1,0 +1,122 @@
+{#- Next on a home outing day (screens.morning), built for a phone first. The line at the top says what the
+    page is for. Then the answer card: no outing today (even if Update today was already saved), today's outing, or the
+    next stops from where you are (numbered as on the map), with one row of facts (Today, This week, New birds, Home at,
+    Cost) and a link to the round trip in Google Maps; when the planned stops no longer fit, a line under "Next from" says
+    why. Then the map, the alerts, the other options with "Head home now" last, "Update today", and "After that" (Year's
+    next row). On a phone the order is card, map, "Update today", alerts, options (.t-right is display: contents there, so
+    its parts join the grid); from 1024 px the form is under the card, and the map, alerts and options in one column
+    beside it. #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% import "changes.html" as changes with context %}
+{% block title %}Next{% endblock %}
+{% set uses_map = true %}
+{% block main %}
+{#- an outing skipped this week, with the control that brings it back, as on Year #}
+{% for day, kind, stops in skipped or [] %}{{ changes.outing_gone(day, kind, stops) }}{% endfor -%}
+{% set best = data.options[0] if data.options else none %}
+{% set somewhere = data.at_place is not none %}   {#- the birder said where they are: a hotspot, or a place they marked #}
+{% set showing_options = somewhere and best and data.head_home_rate is none %}
+{% set at_where = "place" if state.at_point else "hotspot" %}
+{#- The card's row of facts: the date and this week's dates (as This Week's strip says them), then New
+    birds, Home at and Cost (only when it is known) #}
+{% macro card_facts(new_birds, home_at, cost) -%}
+<dl class="facts top summary"><div><dt>Today</dt><dd>{{ w.day(weekly.date) }}</dd></div>
+<div><dt>This week</dt><dd>{{ w.week_range(weekly.week_dates) }}</dd></div>
+<div><dt>New birds</dt><dd>{{ w.about(new_birds) }}</dd></div>
+<div><dt>Home at</dt><dd>{{ w.clock(home_at) }}</dd></div>
+{% if cost is not none %}<div><dt>Cost</dt><dd>{{ w.money(cost) }}</dd></div>{% endif %}</dl>
+{%- endmacro %}
+{% if request.args.skipped %}<p class="notice" role="status">{{ w.skipped_note() }}</p>{% endif %}
+{#- Next's layout, as on a trip day: 1. the kind tag; 2. the summary line (Today, This week, New birds,
+    Home at, Cost), above the stops; 3. the map; 4. the day's cards (today's outing, then the alerts and the other
+    options); 5. the action (Update today); 6. After that #}
+{% set kind = w.kind_outing(0) %}<h1 class="kind-tag"><b>{{ kind[0] }}</b> · {{ kind[1] }}</h1>
+{{ parts.road_notice() }}
+{% if outing and not clock.late and somewhere and showing_options %}{{ card_facts(best.expected_new_species, arrival(clock, best.hours_until_home), best.added_money) }}
+{% elif outing and not clock.late and not somewhere %}{{ card_facts(outing.expected_new_species, arrival(clock, outing.hours), outing.money) }}{% if clock.too_long %}<p class="note">{{ w.home_by_too_short() }}</p>{% endif %}
+{% else %}<dl class="facts top summary"><div><dt>Today</dt><dd>{{ w.day(weekly.date) }}</dd></div><div><dt>This week</dt><dd>{{ w.week_range(weekly.week_dates) }}</dd></div></dl>{% endif %}
+<div class="today-grid">
+<div class="t-card">
+<section class="next">
+{% if not outing %}
+<h2>{{ w.no_outing_today()[0] }}</h2>
+<p>{{ w.next_outing_day(weekly) or w.no_outing_today()[1] }}</p>
+{% elif clock.late %}
+<h2>{{ w.no_time_left()[0] }}</h2>{% set next = w.next_outing_day(weekly) %}<p>{{ w.no_time_left()[1] }}{% if next %} {{ next }}{% endif %}</p>
+{% elif somewhere %}
+<p class="from">Next from {% if data.at %}{{ parts.hotspot(data.at) }}{% else %}{{ w.marked_place() }}{% endif %}</p>
+{% for item in data.warnings if item.code == "rest_no_longer_fits" %}<p class="small plan-changed">{{ w.plan_changed_note(item.hours, clock.home_by)|links }}</p>{% endfor %}
+{% if not showing_options %}
+<h2>Head home</h2><p>{{ w.head_home_line(data) }}</p>
+{% else %}
+{{ parts.numbered_stops(best.stops, none, True) }}
+{{ parts.maps_link(data.at_place, best.places, data.home, weekly.travel_mode) }}
+{% if best.targets %}{{ parts.target_table(best.targets[:4], none) }}{% endif %}
+<details class="more" id="next-more"><summary>More</summary><dl class="facts rows">
+{% if not data.at %}<div><dt>{{ w.travel_estimated_label() }}{{ parts.estimated_info() }}</dt><dd>{{ w.from_marked_place() }}</dd></div>{% endif %}
+<div><dt>Per extra hour</dt><dd>{{ w.birds_per_hour(best.per_added_hour) }}</dd></div>
+<div><dt>Extra time</dt><dd>{{ w.extra_time(best.added_hours) }}</dd></div>
+{% if best.saved_for %}<div><dt>Later in the plan</dt><dd>{{ w.saved_for_line(best.saved_for) }}</dd></div>{% endif %}
+{% if best.rest_of_plan %}<div><dt>Plan</dt><dd>{{ w.rest_of_plan_label() }}</dd></div>{% endif %}
+</dl>{{ parts.all_targets(best, none) }}</details>
+{% endif %}
+{% elif outing %}
+{{ parts.numbered_stops(outing.stops, none, True) }}
+{{ parts.maps_link(data.home, outing.places, data.home, weekly.travel_mode) }}
+{% if outing.targets %}{{ parts.target_table(outing.targets[:4], none) }}{% endif %}
+{% if outing.targets %}<details class="more" id="next-more"><summary>More</summary>{{ parts.all_targets(outing, none) }}</details>{% endif %}
+{#- today's outing's own controls: I did this outing, Skip this outing, Can't go this day, as on Year's card.
+    There is no "Most hours for this outing": Next's two times set today's hours #}
+{% set controls = home_controls_of(outing) %}{% if controls %}{{ changes.outing_controls(controls) }}{% endif %}
+{% endif %}
+</section>
+</div>
+<div class="t-right">
+<div class="t-map">{% if map_data %}<figure class="mapbox">{{ parts.map_box("map", "Map of today's stops", True) }}
+<figcaption class="note">{{ w.today_map_caption(map_data.start is defined) }}</figcaption></figure>{% endif %}</div>
+<div class="t-side">
+{% set route_alerts = best.alerts_here if showing_options else (outing.alerts_here if outing and not somewhere else []) %}
+{% if weekly.alerts %}<section class="side-alerts"><h2>Alerts</h2>
+{% set on_names = route_alerts|map(attribute="species")|list %}
+{% set off_route = weekly.alerts|rejectattr("species", "in", on_names)|list %}
+{% if route_alerts %}<ul>{% for alert in weekly.alerts if alert.species in on_names %}{% set here = route_alerts|selectattr("species", "equalto", alert.species)|first %}<li><a href="{{ url_for('alerts', alert=alert.species) }}">{{ alert.species }}</a><span class="where">{{ parts.hotspot(alert.location) }}</span><span class="plan">{{ w.on_route(here.chance) }}</span></li>{% endfor %}</ul>{% endif %}
+{% if off_route %}<details class="more" id="off-route"><summary>{{ w.off_route_heading(off_route|length, route_alerts|length > 0) }}</summary><ul>{% for alert in off_route %}<li><a href="{{ url_for('alerts', alert=alert.species) }}">{{ alert.species }}</a><span class="where">{{ parts.hotspot(alert.location) }}</span><span class="plan">{{ w.not_on_route() }}</span></li>{% endfor %}</ul></details>{% endif %}
+</section>{% endif %}
+{% if showing_options %}
+<section><h2>Other options</h2><ol class="options">
+{% for option in data.options[1:] %}<li><div class="opt"><span class="opt-label">Option {{ loop.index }}</span><span class="opt-stops">{{ parts.stops_line(option.stops) }}</span><span class="num-col">{{ w.about_birds(option.expected_new_species) }}</span></div>
+<p class="small">{{ w.option_line(option, arrival(clock, option.hours_until_home)) }}</p></li>
+{% endfor %}<li><div class="opt"><span class="opt-label">{% if data.options|length > 1 %}Option {{ data.options|length }}{% else %}Option 1{% endif %}</span><span class="opt-stops">Head home now</span><span class="num-col">{{ w.about_birds(0) }}</span></div>
+<p class="small">{{ w.head_home_now_line(arrival(clock, data.straight_home_hours)) }}</p></li></ol></section>
+{% endif %}
+{{ parts.warnings(data.warnings|rejectattr("code", "equalto", "rest_no_longer_fits")|list) }}
+</div>
+</div>
+<div class="t-rest">
+<form method="post" action="{{ url_for('next') }}" class="saving">{{ stamp() }}
+{% if somewhere %}<details class="change" id="today-change"{% if error %} open{% endif %}>{{ parts.change_summary(w.update_heading(), w.update_values(clock.leaving, clock.home_by, data.at_place.name, (state.seen or [])|length)) }}<div class="panel">{% else %}<section class="where"><h2>{{ w.update_heading() }}</h2>{% endif %}
+{% if error %}<p class="error" role="alert">{{ w.form_error(error) }}</p>{% endif %}
+<div class="field-row"><div class="field"><label for="leaving">Leaving at</label>{{ parts.select("leaving", times, clock.leaving.strftime("%H:%M")) }}</div>
+<div class="field"><label for="home_by">Be home by</label>{{ parts.select("home_by", times, clock.home_by.strftime("%H:%M")) }}</div></div>
+<fieldset class="field"><legend>You are at</legend>
+<div><span class="choice-info"><label class="choice"><input type="radio" name="at_where" value="hotspot"{% if at_where == "hotspot" %} checked{% endif %}> At a hotspot</label>{{ parts.info("hotspot") }}</span><label class="choice"><input type="radio" name="at_where" value="place"{% if at_where == "place" %} checked{% endif %}> Somewhere else</label></div>
+<div class="where-hotspot"><p class="hint">{{ w.at_hint() }}</p>{{ parts.picker("at", "radio", [(none, hotspots)], [state.at] if state.at else [], "hotspots", "You are at") }}</div>
+<div class="where-place"><div id="at-point-map" class="map small-map js-only" role="img" aria-label="Map: click where you are"></div>
+<div class="inline"><label class="coord">Latitude <input class="input short" name="at_latitude" id="at_latitude" inputmode="decimal" value="{{ state.at_point[0] if state.at_point else '' }}"></label><label class="coord">Longitude <input class="input short" name="at_longitude" id="at_longitude" inputmode="decimal" value="{{ state.at_point[1] if state.at_point else '' }}"></label></div>
+<p class="hint">{{ w.at_point_hint() }}</p></div></fieldset>
+<div class="field"><span class="label">Seen today{{ parts.info("", w.seen_today_tip()) }}</span>{{ parts.picker("seen", "checkbox", seen_groups, state.seen or [], "species", "Seen today", "ticked") }}</div>
+<div class="field"><span class="label">Done earlier today</span><p class="hint">{{ w.done_today_hint() }}</p>{{ parts.picker("done", "checkbox", [(none, hotspots)], state.done or [], "hotspots", "Done earlier today") }}</div>
+<div class="save-row"><button class="btn" type="submit" name="action" value="replan">{{ w.update_today_button() }}</button>{% if state %}<button class="btn quiet" type="submit" name="action" value="clear">Clear today</button>{% endif %}<span class="save-state" aria-live="polite"></span></div>
+{% if somewhere %}</div></details>{% else %}</section>{% endif %}
+</form>
+</div>
+</div>
+{{ parts.after_line(after) }}
+{% endblock %}
+{% block scripts %}{% if map_data %}
+<script>addEventListener("DOMContentLoaded", function () {
+  drawMap("map", {{ map_data|tojson }}, {pickHotspots: "at", point: ["at_latitude", "at_longitude"], pointName: {{ w.marked_place()|tojson }}});
+  pickPoint("at-point-map", "at_latitude", "at_longitude", {{ (state.at_point or home)|list|tojson }}, {{ "true" if state.at_point else "false" }});
+});</script>   {#- after the deferred map scripts #}
+{% endif %}{% endblock %}

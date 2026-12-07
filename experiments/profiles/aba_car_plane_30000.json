@@ -1,0 +1,12 @@
+{
+ "_about": "An ABA Big Year by car and plane with $30,000 and every day free (the experiments' main profile; prices from bigbird/continental/prices/, estimates)",
+ "name": "ABA birder (car and plane, $30,000)",
+ "modes": [
+  "car",
+  "plane"
+ ],
+ "local_mode": "car",
+ "annual_budget_dollars": 30000,
+ "prices": "default",
+ "home_airport": "SFO"
+}

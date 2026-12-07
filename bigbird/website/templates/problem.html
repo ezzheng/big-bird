@@ -1,0 +1,8 @@
+{#- A problem in the saved setup: the one-line message of the product's own checks, and where to fix it. #}
+{% extends "base.html" %}
+{% block title %}Setup problem{% endblock %}
+{% block main %}
+<section class="hero"><h1>{{ w.problem_heading() }}</h1>
+<p class="warn">{{ w.sentence(message) }}</p>
+<p><a href="{{ url_for('setup') }}">Fix it in My Setup</a></p></section>
+{% endblock %}

@@ -1,0 +1,26 @@
+{
+ "_about": "A working birder: weekends plus two weeks of vacation, $8,000, car and plane (prices from bigbird/continental/prices/, estimates)",
+ "name": "ABA birder (weekends, $8,000)",
+ "modes": [
+  "car",
+  "plane"
+ ],
+ "local_mode": "car",
+ "annual_budget_dollars": 8000,
+ "available_weekdays": [
+  "sat",
+  "sun"
+ ],
+ "available_ranges": [
+  [
+   "2025-05-03",
+   "2025-05-11"
+  ],
+  [
+   "2025-09-13",
+   "2025-09-21"
+  ]
+ ],
+ "prices": "default",
+ "home_airport": "SFO"
+}

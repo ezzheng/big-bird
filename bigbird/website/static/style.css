@@ -1,0 +1,896 @@
+/* Big Bird's one stylesheet. Four type sizes (--small 14px, --body 17px, --head 22px, --big 44px), two weights
+   (400, 700; 800 for the wordmark and the hero number), one radius (4px), no shadows. Colour carries meaning only:
+   bar green (chances), link blue (anything you can act on), caution brown (what needs your attention). */
+
+@font-face { font-family: "Atkinson Hyperlegible Next"; font-weight: 400 700; font-display: block;
+  src: url(fonts/atkinson-next-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; font-weight: 400 700; font-display: block;
+  src: url(fonts/atkinson-next-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; font-weight: 400 700; font-display: block;
+  src: url(fonts/atkinson-next-symbols.woff2) format("woff2"); unicode-range: U+2192; }
+@font-face { font-family: "National Park"; font-weight: 700 800; font-display: block;
+  src: url(fonts/national-park-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "National Park"; font-weight: 700 800; font-display: block;
+  src: url(fonts/national-park-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  --gap-after-text: 16px;   /* the gap between a text block and the controls or section after it */
+  --small: 14px; --body: 17px; --head: 22px; --big: 44px; --mark: 26px; --lead: 19px;   /* --mark: the wordmark only; --lead: Today's opening line only */
+  --title-font: "National Park", "Atkinson Hyperlegible Next", sans-serif;
+  --body-font: "Atkinson Hyperlegible Next", sans-serif;
+  --band: #111111; --band-ink: #FFFFFF; --band-secondary: #B8BDB9;
+  --page: #FFFFFF; --surface: #FFFFFF; --ink: #1A1A1A; --secondary: #50565A;
+  --rule: #D5D9D4; --rule-strong: #9AA19B; --bar: #3B7A3F; --bar-empty: #E6E6E6;
+  --link: #1F5E99; --caution: #8A4F00; --tint: #F2F3F1;
+  color-scheme: light;
+  interpolate-size: allow-keywords;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --band: #060707; --band-ink: #E8EAE6; --page: #131517; --surface: #1C1F22; --ink: #E8EAE6; --secondary: #A3AAA5;
+    --rule: #2E3337; --rule-strong: #4A5157; --bar: #6FB772; --bar-empty: #2A2E31; --link: #7FB2E5; --caution: #E2A54B; --tint: #1C1F22;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --band: #060707; --band-ink: #E8EAE6; --page: #131517; --surface: #1C1F22; --ink: #E8EAE6; --secondary: #A3AAA5;
+  --rule: #2E3337; --rule-strong: #4A5157; --bar: #6FB772; --bar-empty: #2A2E31; --link: #7FB2E5; --caution: #E2A54B; --tint: #1C1F22;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }   /* hidden always wins over a display set by a class */
+html { -webkit-text-size-adjust: 100%; overflow-y: scroll; }   /* the scrollbar is always there, so one that appears never shifts the page sideways
+   (scrollbar-gutter: stable left the shift in Chrome and WebKit with classic scrollbars; tested) */
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 var(--body)/1.45 var(--body-font); }
+a { color: var(--link); text-underline-offset: 2px; transition: color 150ms ease-out; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+h1, h2, h3 { margin: 0; font-size: var(--head); font-weight: 700; line-height: 1.25; }
+h1, h2 { font-family: var(--title-font); }
+h3 { font-size: var(--body); font-family: var(--body-font); }
+p { margin: 0 0 8px; }
+.small, .kicker, figcaption, th, dt { font-size: var(--small); color: var(--secondary); }
+.road-times { margin: 0 0 16px; }
+.cn { font-weight: 700; }
+.sci { font-style: italic; color: var(--secondary); font-size: var(--small); white-space: nowrap; }
+.tag { font-size: var(--small); color: var(--secondary); border: 1px solid var(--rule-strong); border-radius: 4px; padding: 0 4px; white-space: nowrap; }
+.warn { color: var(--caution); }
+.warn.box { border: 1px solid var(--caution); border-radius: 4px; padding: 8px 12px; }
+.warnings { list-style: none; padding: 0; margin: 0 0 24px; }
+.warnings li { color: var(--caution); padding: 4px 0; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 400; padding: 4px 12px 4px 0; }
+td { padding: 8px 12px 8px 0; border-top: 1px solid var(--rule); vertical-align: top; }
+.num-col { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* the band */
+.band { background: var(--band); color: var(--band-ink); position: sticky; top: 0; z-index: 5; }
+.band-inner { max-width: 1200px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); display: flex; align-items: center; gap: 24px; min-height: 56px; }
+.wordmark { font: 800 var(--mark)/1 var(--title-font); color: var(--band-ink); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.wordmark img { display: block; width: 40px; height: 40px; margin-left: -6px; }   /* the logo (white circles, black bird: the band is black in both themes); its drawing sits inside a 64-unit square, so the -6 px lines the circles up with the content's edge */
+nav { display: flex; gap: 4px; flex: 1; }
+nav a { color: var(--band-secondary); text-decoration: none; padding: 0 12px; min-height: 56px; display: inline-flex; align-items: center; }
+nav a:hover { color: var(--band-ink); }
+nav a[aria-current="page"] { color: var(--band-ink); box-shadow: inset 0 -3px 0 var(--band-ink); }
+.about-link { color: var(--band-secondary); text-decoration: none; padding: 0 12px; min-height: 56px; display: inline-flex; align-items: center; }
+.about-link:hover { color: var(--band-ink); }
+.about-link[aria-current="page"] { color: var(--band-ink); box-shadow: inset 0 -3px 0 var(--band-ink); }
+.theme { margin-right: -11px; /* the icon's right edge on the content's edge */ background: none; border: none; color: var(--band-ink); width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; border-radius: 4px; }
+.theme svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.theme .moon { display: none; }
+:root[data-theme="dark"] .theme .sun { display: none; }
+:root[data-theme="dark"] .theme .moon { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme .sun { display: none; }
+  :root:not([data-theme="light"]) .theme .moon { display: block; }
+}
+
+main { max-width: 1200px; margin: 0 auto; padding: 16px max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left)); }
+footer { max-width: 1200px; margin: 32px auto 0; padding: 16px max(16px, env(safe-area-inset-right)) 40px max(16px, env(safe-area-inset-left)); border-top: 1px solid var(--rule); }
+footer p { text-wrap: wrap; }   /* pretty wrap moved the dots before "Travel times" and "Map" onto the next line */
+
+/* label + value pairs */
+dl { margin: 0; }
+dd { margin: 0; }
+.context { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-bottom: 24px; }
+.context div, .facts.top div { display: flex; flex-direction: column; }
+.context .context-link { justify-content: flex-end; }   /* "Change in My Setup", on the values' line */
+.facts.top { display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 12px 0 16px; }
+/* label-value rows: one label column per list, as wide as its longest label (at most half the width, so
+   "eBird checklists at each stop" stays on one line), shared by every row (subgrid), so the values align */
+.facts.rows { display: grid; grid-template-columns: fit-content(50%) minmax(0, 1fr); column-gap: 24px; }
+.facts.rows div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; padding: 8px 0; border-top: 1px solid var(--rule); }
+.facts.rows dd p { margin: 0; }
+
+/* the answer at the top of a page */
+.hero { margin-bottom: 32px; }
+.hero-line { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; font-size: var(--head); margin-bottom: 8px; }
+.big { font: 800 var(--big)/1 var(--title-font); font-variant-numeric: tabular-nums; }
+.hero h1 { margin-bottom: 8px; }
+
+/* This week: outings beside the map; the side column is not sticky */
+.week { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: start; }
+.col-side { display: flex; flex-direction: column; gap: 24px; }
+
+/* the outing card: the only box besides the verdict */
+.outing { border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--surface); padding: 16px; margin-bottom: 24px; }
+.outing dd { text-wrap: wrap; }   /* the More time line: pretty wrap ended it before "2 h 30 min at each stop" */
+.kicker { margin: 0 0 2px; }
+.stops { list-style: none; padding: 0; margin: 0 0 8px; }
+/* each stop row is linked to its pin on the map (map.js): pointing at or tapping a row lights both; a
+   row is 44 px to tap, and its tint reaches 6 px past the text on each side */
+.stops li { display: flex; gap: 10px; align-items: center; min-height: 44px; padding: 4px 6px; margin: 0 -6px; border-radius: 4px; transition: background-color 150ms ease-out; }
+.stops li.linked { cursor: pointer; }   /* only once map.js has linked it (no map offline) */
+.stops li.lit { background: var(--tint); }
+.stops.lead li { font: 700 var(--head)/1.25 var(--title-font); }   /* Today's answer: the stops are the headline */
+.stops.lead { margin-top: 4px; }
+/* a stop's number: the same pill as its pin on the map, wide enough for "1.2" */
+.num { flex: none; min-width: 24px; height: 24px; padding: 0 5px; border: 1.5px solid var(--ink); border-radius: 12px; display: inline-flex; align-items: center; justify-content: center;
+  font: 700 var(--small)/1 var(--body-font); font-variant-numeric: tabular-nums; }
+.maps-link { margin: 0 0 8px; }
+.maps-link a { display: inline-flex; align-items: center; min-height: 44px; }   /* a link that stands alone: 44 px to tap */
+/* Target tables: one line a row. The common name never wraps (an ellipsis as the last resort, the full name in its
+   title), and on a phone the season strip narrows to make room */
+.targets { table-layout: fixed; }
+/* every target table (Next, Year's week cards, the trip page and its PDF: parts.html target_table) at the small size,
+   in one style: names at the regular weight in ink (a name is neither a value nor a status), the rows close, the season
+   strip low */
+.targets td { font-size: var(--small); padding-top: 5px; padding-bottom: 5px; }
+.targets .cn { font-weight: 400; }
+.targets .strip { height: 14px; }
+.targets td.sp { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.targets .season { text-align: right; }
+.strip { display: block; margin-left: auto; width: 100%; max-width: 208px; height: 20px; }
+.strip .bar { fill: var(--bar); }
+.strip .empty { fill: var(--bar-empty); }
+.strip .now { fill: var(--ink); }   /* this week: the strip's full height, 2 px, ink, both themes */
+.plain-rows p { margin: 0; }
+
+/* More, Alternative outings this week: only the opened area moves; place.js animates every <details> */
+/* Every disclosure's summary: link blue, with a 7 px chevron that turns up when open (not on the map's credit, which
+   MapLibre draws as a <details> of its own) */
+details:not(.maplibregl-ctrl-attrib) > summary { cursor: pointer; color: var(--link); align-items: center; list-style: none; }
+details:not(.maplibregl-ctrl-attrib) > summary::-webkit-details-marker { display: none; }
+details:not(.maplibregl-ctrl-attrib) > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin: -4px 0 0 10px;
+  transition: transform 300ms cubic-bezier(0.2, 0, 0, 1), margin-top 300ms cubic-bezier(0.2, 0, 0, 1); }
+details[open]:not(.maplibregl-ctrl-attrib):not(.closing) > summary::after { transform: rotate(-135deg); margin-top: 4px; }   /* .closing: place.js, the chevron turns back with the click */
+details.more { margin-top: 8px; }
+details.more > summary { min-height: 44px; display: inline-flex; }
+details.more[open] { padding-bottom: 8px; }   /* inside the box, so nothing outside it moves by a margin */
+details.more > table, details.more > dl, details.more > p:last-child { margin-bottom: 0; }
+
+/* the map: a fixed place, reserved before it loads */
+.mapbox { margin: 0; }
+.map { height: 340px; border: 1px solid var(--rule); border-radius: 4px; background: var(--tint); position: relative; overflow: hidden; }
+.small-map { height: 260px; }
+.map .offline { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--secondary); font-size: var(--small); margin: 0; }
+.mapbox figcaption { margin-top: 6px; }
+.pin span { display: block; min-width: 30px; height: 30px; padding: 0 4px; border-radius: 15px; background: var(--page); border: 2px solid var(--ink); color: var(--ink);
+  font: 700 var(--small)/26px var(--body-font); text-align: center; font-variant-numeric: tabular-nums; }
+/* the moved start pin's line back to its true place (map.js mergeOverlapping), the routes' ink and width, behind the pin */
+.pin-lead { position: absolute; left: 50%; top: 50%; height: 2px; margin-top: -1px; transform-origin: 0 50%; background: var(--ink);
+  opacity: 0.75; z-index: -1; pointer-events: none; }
+.pin.home span { border-radius: 4px; background: var(--ink); color: var(--page); }
+.pin.lit span { background: var(--ink); color: var(--page); }   /* the pin of the stop row pointed at (map.js) */
+.here-pin svg { display: block; }   /* where you are (map.js herePin): link blue with a white edge, as the hotspot dots */
+.here-pin path { fill: var(--link); stroke: var(--page); stroke-width: 2; }
+.here-pin circle { fill: var(--page); }
+
+/* the alerts beside the map */
+.side-alerts h2 { margin-bottom: 4px; }
+.side-alerts ul { list-style: none; padding: 0; margin: 0; }
+.side-alerts li { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; padding: 8px 0; border-top: 1px solid var(--rule); }
+.side-alerts a { font-weight: 700; }
+.side-alerts .where { grid-column: 1; font-size: var(--small); color: var(--secondary); }
+.side-alerts .plan { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: var(--small); }
+
+.rest { margin-top: 32px; }
+.rest h2 { margin-bottom: 4px; }
+.rest-table th { width: 130px; color: var(--ink); font-weight: 700; font-size: var(--body); border-top: 1px solid var(--rule); padding-top: 8px; vertical-align: top; }
+.rest-table p { margin: 0; }
+
+/* the alerts page and the chase card */
+.alerts-layout { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 32px; align-items: start; }
+/* the alerts list: each row is one link (the whole row opens its chase card under itself) */
+.alert-list { display: flex; flex-direction: column; margin-bottom: 8px; }
+.alert-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.2fr) minmax(0, 0.7fr) minmax(0, 0.9fr); gap: 4px 16px;
+  padding: 10px 8px; border-top: 1px solid var(--rule); color: var(--ink); text-decoration: none; border-radius: 4px; align-items: baseline; }
+.alert-row.head { font-size: var(--small); color: var(--secondary); border-top: none; padding-top: 0; padding-bottom: 4px; padding-right: 36px; }   /* lines up with the rows' chevron space */
+/* each row opens its chase card under itself: the form row's chevron, without its circle, pointing
+   down, and up while that row's card is open. A tint on hover, the open row tinted */
+a.alert-row { position: relative; padding-right: 52px; transition: background-color 150ms ease-out; }
+a.alert-row .sum-chevron { position: absolute; right: 8px; top: 0; bottom: 0; margin: auto 0; border: none; }
+.alert-row.selected .sum-chevron::before { transform: rotate(-135deg); margin-top: 4px; }
+.alert-entry .chase { margin: 4px 0 16px; }
+.alert-entry .days { max-width: 480px; }   /* seven days stay grouped */
+a.alert-row:hover { background: var(--tint); }
+a.alert-row:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.alert-row.selected, .alert-row.waiting { background: var(--tint); }   /* waiting: the card is still on its way; the arrow turns when it starts to grow */
+.alert-row.selected .cn { color: var(--ink); }
+.a-place, .a-meta { overflow-wrap: break-word; }
+.a-meta { font-size: var(--small); color: var(--secondary); }
+.alerts-main { min-width: 0; }
+/* no alerts at all: "Add an alert" is the page, in the one column (beside an empty list column it left a blank half page) */
+.alerts-layout.alone { grid-template-columns: minmax(0, 600px); }
+.alerts-layout.alone .alerts-main { display: none; }
+.alerts-layout.alone .alerts-side { padding-top: 0; }
+/* the right column: "Add an alert". place.js moves the chase card under the row that was clicked */
+.alerts-side { min-width: 0; padding-top: 24px; }   /* the "Species" heading is 24 px, so "Add an alert"'s line meets the first row's line */
+#add-alert { scroll-margin-top: 72px; }   /* Change jumps here (#add-alert): its heading stays below the sticky band */
+.card-actions { display: flex; gap: 8px; align-items: center; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.chase .card { border: 1px solid var(--rule-strong); border-radius: 4px; padding: 16px; background: var(--surface); }
+.chase .card p, .chase .card dd { text-wrap: wrap; }   /* the notes, the verdict and the trip line: pretty wrap ended each line early */
+.chase header p { margin: 0; }
+.verdict { border: 2px solid var(--ink); border-radius: 4px; padding: 12px; margin: 16px 0; }
+.verdict-head { font: 800 var(--head)/1.2 var(--title-font); margin-bottom: 6px; }
+.verdict p:last-child { margin: 0; }
+.chase h3 { margin-bottom: 8px; }
+.days { list-style: none; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(7, minmax(44px, 1fr)); gap: 4px; overflow-x: auto; }   /* 44 px taps; on a 320 px phone the row scrolls, not the page */
+.days a { display: flex; flex-direction: column; align-items: center; padding: 4px 2px 8px; border: 2px solid transparent; border-radius: 4px;
+  font-size: var(--small); color: var(--ink); text-decoration: none; min-height: 44px; }
+.days a:hover .day { color: var(--link); }
+.days a[aria-current="true"] { border-color: var(--ink); }
+.days .pct { font-weight: 700; font-variant-numeric: tabular-nums; }
+.days .col { display: block; width: 18px; height: 64px; background: var(--bar-empty); position: relative; margin: 4px 0; }
+.days .fill { position: absolute; left: 0; right: 0; bottom: 0; background: var(--bar); }
+.days .daynote { color: var(--secondary); min-height: 20px; line-height: 20px; }
+
+/* Today: built for a phone first */
+/* Today: the answer card, the map, "Update today", then the alerts and the other options, in that order
+   on a phone (.t-right, the map and the side, is display: contents, so they join the grid); from 1024 px
+   .t-right is one column beside the card and the form, so the alerts follow the map with no gap */
+.today-grid { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "map" "card" "side" "form"; gap: 24px; }   /* the skeleton: map, cards, then the action */
+.facts.top.summary { margin-bottom: 24px; }
+.t-right { display: contents; }
+.t-card { grid-area: card; min-width: 0; }
+.t-map { grid-area: map; min-width: 0; }
+.t-rest { grid-area: form; min-width: 0; max-width: 600px; }
+.t-side { grid-area: side; min-width: 0; max-width: 600px; }
+.t-rest > section, .t-rest > form, .t-side > section { margin-bottom: 24px; }
+.next { border: 2px solid var(--ink); border-radius: 4px; padding: 16px; margin: 0; max-width: 600px; }
+.next p { text-wrap: wrap; }   /* the answer card: pretty wrap ended each line short of the card */
+.options { list-style: none; padding: 0; margin: 0; }
+.options li { border-top: 1px solid var(--rule); padding: 8px 0; }
+.opt { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 12px; align-items: baseline; }
+.opt-label { font-size: var(--small); color: var(--secondary); white-space: nowrap; }
+.options .small { margin: 2px 0 0 88px; }
+.where h2 { margin-bottom: 4px; }
+@media (min-width: 1024px) {
+  .today-grid { grid-template-columns: minmax(0, 600px) minmax(0, 1fr); grid-template-rows: auto 1fr; grid-template-areas: "card right" "form right"; gap: 24px 32px; align-items: start; }   /* row 1 is the card's height: "Update today" right under the card, and opening it moves nothing above */
+  .t-right { display: block; grid-area: right; min-width: 0; }
+  .t-right > .t-map { margin-bottom: 24px; }
+  .t-map .map { height: 420px; }
+}
+
+/* forms: one style for every control, in both themes */
+.btn { font: 700 var(--body) var(--body-font); background: var(--link); color: var(--page); border: 1px solid var(--link); border-radius: 4px;
+  padding: 0 16px; min-height: 44px; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; transition: background-color 150ms ease-out; }
+.btn.ghost { background: none; color: var(--link); }
+.btn.quiet { background: none; color: var(--link); border-color: transparent; padding: 0 4px; font-weight: 400; text-decoration: underline; text-underline-offset: 2px; }
+fieldset { border: none; padding: 0; margin: 0; min-width: 0; }
+.error { color: var(--caution); margin: 0; }
+[aria-invalid="true"] { border-color: var(--caution); }
+.js-only { display: none; }
+.js .js-only { display: revert; }
+.js .pick-top.js-only, .js .inline.js-only { display: flex; }
+
+/* One form style: every control the same font, height, border, radius and focus ring */
+.input, .select select, .pick-filter {
+  font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 4px;
+  min-height: 44px; padding: 8px 10px; width: 100%; max-width: 560px; }
+.input.short { max-width: 140px; }
+.select { position: relative; display: inline-block; width: 100%; max-width: 200px; }
+.select.wide { max-width: 560px; }
+.select select { appearance: none; -webkit-appearance: none; padding-right: 36px; cursor: pointer; }
+.select::after { content: ""; position: absolute; right: 14px; top: 50%; width: 7px; height: 7px; pointer-events: none;
+  border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: translateY(-70%) rotate(45deg); }
+.input:focus-visible, .select select:focus-visible, .pick-filter:focus-visible { outline: 2px solid var(--link); outline-offset: 1px; }
+.hint { font-size: var(--small); color: var(--secondary); margin: 0; }
+.field { margin-bottom: 20px; display: flex; flex-direction: column; gap: 6px; }
+.field > label, .field > .label, legend { font-weight: 700; padding: 0; }
+.inline { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
+/* radios and checkboxes: drawn by us, the same in every browser and theme */
+.choice { vertical-align: middle; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; min-width: 44px; margin-right: 24px; cursor: pointer; }
+.choice input, .pick input { appearance: none; -webkit-appearance: none; flex: none; width: 20px; height: 20px; margin: 0;
+  border: 1.5px solid var(--rule-strong); background: var(--surface); display: inline-grid; place-content: center; cursor: pointer; }
+.choice input[type=radio], .pick input[type=radio] { border-radius: 50%; }
+.choice input[type=checkbox], .pick input[type=checkbox] { border-radius: 4px; }
+.choice input:checked, .pick input:checked { border-color: var(--link); background: var(--link); }
+.choice input[type=radio]:checked::after, .pick input[type=radio]:checked::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--page); }
+.choice input[type=checkbox]:checked::after, .pick input[type=checkbox]:checked::after { content: ""; width: 5px; height: 10px; margin-top: -2px;
+  border-right: 2px solid var(--page); border-bottom: 2px solid var(--page); transform: rotate(45deg); }
+.choice input:focus-visible, .pick input:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+/* The pick list: a filter box over a fixed-height list of checkboxes (many) or radios (one).
+   The list keeps its height while filtering, so nothing below it moves. */
+.picker { max-width: 560px; }
+.picker.wide { max-width: none; }
+.pick-top { display: flex; align-items: center; gap: 12px; justify-content: space-between; margin-bottom: 8px; }
+.pick-top .pick-filter { flex: 1; max-width: none; }
+.pick-count { font-size: var(--small); color: var(--secondary); white-space: nowrap; min-width: 92px; text-align: right; font-variant-numeric: tabular-nums; }
+.pick-list { height: min(320px, 60svh); overflow-y: auto; overscroll-behavior: contain; border: 1px solid var(--rule); border-radius: 4px; padding: 0 12px; background: var(--surface); }
+.picker.wide .pick-list { height: min(440px, 60svh); }   /* a list never taller than most of a phone's screen (landscape) */
+.picker.wide .pick-group { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); column-gap: 32px; }
+.picker.wide .pick-group h4 { grid-column: 1 / -1; }
+.pick-group h4 { margin: 0; padding: 12px 0 4px; font-size: var(--small); font-weight: 700; color: var(--secondary); }
+.pick { display: flex; align-items: center; gap: 10px; min-height: 44px; border-top: 1px solid var(--rule); cursor: pointer; break-inside: avoid; }
+.pick .cn { font-weight: 400; }
+.pick input:checked + .cn { font-weight: 700; }
+.pick .dist { margin-left: auto; font-size: var(--small); color: var(--secondary); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pick-none { color: var(--secondary); padding: 12px 0; margin: 0; }
+
+/* Save: the button, then a quiet state in a slot reserved for it */
+.save-row { display: flex; align-items: center; gap: 16px; min-height: 44px; }
+.save-state { font-size: var(--small); color: var(--secondary); min-width: 140px; }
+/* The unsaved-changes bar: fixed to the bottom of the screen (above the phone's tab bar), it slides and fades in over
+   180 ms ease-out, like every disclosure. It overlays the page, never moves it, and a page with a form keeps room for it
+   below its last field */
+.save-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 8; background: var(--surface); border-top: 1px solid var(--rule-strong);
+  padding-bottom: env(safe-area-inset-bottom); opacity: 0; visibility: hidden; transform: translateY(100%);
+  transition: transform 180ms ease-out, opacity 180ms ease-out, visibility 0s linear 180ms; }
+.save-bar.shown { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.save-bar-inner { max-width: 1200px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; justify-content: flex-end; gap: 16px; }
+.save-bar-inner span { margin-right: auto; font-weight: 700; }
+/* the bar's buttons stay on one line: its Save names the form ("Save my setup"); on a phone the gaps and the button's padding
+   give way first, and only the "Unsaved changes" label may wrap (inside the 16 px gutter) */
+.save-bar-inner .btn { white-space: nowrap; }
+/* the two buttons go together: when the label and a long Save ("Plan the rest of this trip again") don't fit on a
+   phone, the buttons wrap under the label as one group, never over it */
+.save-bar-inner { flex-wrap: wrap; row-gap: 6px; }
+.save-bar-buttons { display: flex; align-items: center; gap: inherit; margin-left: auto; }
+/* the room at the foot of the page is the same for the save bar and the change bar, so a save that brings the change bar
+   never changes the page's height under the reader */
+body:has(form.saving) main, body:has(.change-bar:not([hidden])) main { padding-bottom: 120px; }
+@media (max-width: 420px) { .save-bar-inner { gap: 10px; } .save-bar-inner .btn { padding-left: 10px; padding-right: 10px; }
+  body:has(form.saving) main, body:has(.change-bar:not([hidden])) main { padding-bottom: 128px; } }
+
+/* Desktop forms: section title and purpose on the left, fields on the right */
+.form-section { border-top: 1px solid var(--rule); padding: 24px 0; }
+.form-section > .about h2 { margin-bottom: 4px; }
+.form-section > .about p { color: var(--secondary); max-width: 32ch; }
+.form-section > .about p:has(.info) { color: var(--ink); }   /* Home's purpose carries the areas' i, so it is ink: never both */
+@media (min-width: 1024px) {
+  .form-section { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 40px; }
+}
+
+/* Day buttons: the 7 days of this planner week; a chosen day is filled */
+.region-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0 12px; max-height: 260px; overflow-y: auto; margin-top: 8px; }
+.trip-options .field + .field { margin-top: 16px; }
+.trip-options .field-row .field + .field { margin-top: 0; }   /* a pair of fields side by side starts level (stacked, the 20 px below each is enough) */
+.days-pick { display: grid; grid-template-columns: repeat(7, minmax(44px, 1fr)); gap: 4px; max-width: 560px; overflow-x: auto; }
+.day-btn { position: relative; }
+.day-btn input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.day-btn span { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 56px; border: 1px solid var(--rule-strong);
+  border-radius: 4px; font-size: var(--small); line-height: 1.25; text-align: center; }
+.day-btn b { font-size: var(--body); font-variant-numeric: tabular-nums; }
+.day-btn input:checked + span { background: var(--ink); color: var(--page); border-color: var(--ink); }
+.day-btn input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 2px; }
+.day-btn input:disabled + span { color: var(--secondary); border-style: dashed; opacity: 0.6; }
+.outing-hours { display: grid; grid-template-columns: minmax(0, 140px) minmax(0, 200px); gap: 8px 16px; align-items: center; margin-top: 12px; }
+.outing-hours .select { max-width: 100%; }
+
+/* The forms that change the plan (parts.html change_summary: Change this week, Update today, Add an alert): a row with
+   the heading, one line of the current values under it, and a round chevron at the right; a tint on hover, the whole row
+   one target. Rules rather than a box: one above, and one below only while open. The summary reaches 8 px past the text
+   on each side, so its tint doesn't touch the heading's first letter */
+details.change { border-top: 1px solid var(--rule); margin: 0 0 24px; }
+details.change[open] { border-bottom: 1px solid var(--rule); }
+details.change > summary { display: flex; align-items: center; gap: 16px; min-height: 64px; padding: 10px 8px; margin: 0 -8px;
+  border-radius: 4px; color: var(--ink); transition: background-color 150ms ease-out; }
+details.change > summary:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+details.change > summary::after { content: none; }   /* the round chevron below replaces the small one */
+.sum-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sum-title { font: 700 var(--head)/1.25 var(--title-font); text-wrap: pretty; }   /* "Plan the rest of this trip again" never leaves "again" alone on a phone */
+.sum-values { font-size: var(--small); color: var(--secondary); }
+.sum-chevron { flex: none; margin-left: auto; width: 36px; height: 36px; border: 1.5px solid var(--rule); border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center; color: var(--link); }
+.sum-chevron::before { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg); margin-top: -4px; transition: transform 300ms cubic-bezier(0.2, 0, 0, 1), margin-top 300ms cubic-bezier(0.2, 0, 0, 1); }
+details.change[open]:not(.closing) .sum-chevron::before { transform: rotate(-135deg); margin-top: 4px; }
+details.change > summary:hover .sum-chevron { border-color: var(--link); }
+details.change > .panel { padding: 8px 0 16px; max-width: 760px; }
+
+/* The welcome page: the photo beside the words (on a phone, a band of it above) */
+.welcome { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; max-width: 1080px; margin: 24px auto 0; }
+.welcome figure { margin: 0; }
+.welcome img { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 1590; border-radius: 4px; background: var(--tint); }
+.welcome figcaption { margin-top: 6px; }
+.welcome h1 { font: 800 var(--big)/1.05 var(--title-font); margin-bottom: 16px; }
+.welcome .lede { font-size: var(--head); line-height: 1.35; margin-bottom: 24px; text-wrap: pretty; }
+.steps { list-style: none; padding: 0; margin: 0 0 32px; counter-reset: step; }
+.steps li { counter-increment: step; display: grid; grid-template-columns: 36px 1fr; padding: 10px 0; border-top: 1px solid var(--rule); }
+.steps li::before { content: counter(step); font: 800 var(--head)/1.2 var(--title-font); }
+.steps b { display: block; }
+.step-links { display: flex; gap: 16px; }   /* the page(s) a step happens on */
+.step-links a, footer > p > a { display: inline-flex; align-items: center; min-height: 44px; }   /* links that stand alone: 44 px to tap */
+.btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .welcome { grid-template-columns: 1fr; gap: 20px; margin-top: 0; }
+  .welcome figure { order: -1; }
+  .welcome img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 6%; }   /* the whole bird, head included, with water below */
+}
+
+/* the empty state before setup */
+.empty { max-width: 560px; padding: 24px 0; }
+.empty h1 { margin-bottom: 8px; }
+
+/* line measure: text in a column uses the column's width (only the reference page keeps a reading
+   measure), and pretty wraps so no line ends on one stray word */
+p, h1, h2, dd { text-wrap: pretty; }
+
+
+/* the reference page */
+/* the reference page: one ruled section per topic; from 1024 px the heading on the left and the text
+   on the right (as My Setup), so the page uses its width while each line keeps a reading measure */
+.prose { max-width: 1040px; }
+.prose h1 { margin-bottom: 24px; }
+.prose-section { border-top: 1px solid var(--rule); padding: 16px 0 12px; }
+.prose-section h3 { margin: 0 0 4px; }
+.prose-part { margin: 32px 0 12px; }   /* "How the numbers work": a part of the About page */
+.prose-section p { max-width: 72ch; }
+@media (min-width: 1024px) {
+  .prose-section { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 40px; }
+}
+
+/* the "Planning your week" page: grey blocks where the real rows will be, no motion */
+.skeleton { display: block; background: var(--bar-empty); border-radius: 4px; height: 16px; margin: 8px 0; }
+.skeleton.short { width: 40%; }
+.skeleton.mid { width: 70%; }
+.skeleton.tall { height: 44px; width: 30%; }
+
+@media (max-width: 960px) {
+  .week { grid-template-columns: 1fr; }
+}
+@media (max-width: 1100px) {   /* one column: the list (a card opens under its row), then "Add an alert".
+                                  order:-1 only applies before place.js moves the card under its row */
+  .alerts-layout { grid-template-columns: minmax(0, 1fr); }   /* minmax: the column may be narrower than a long row (320 px) */
+  .alerts-side { display: contents; }
+  .alerts-layout .chase { order: -1; max-width: 600px; }
+}
+@media (max-width: 700px) {
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .band-inner { min-height: 48px; }
+  .band-inner nav { position: fixed; left: 0; right: 0; bottom: 0; background: var(--band); justify-content: space-around; z-index: 10; gap: 0;
+    padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }   /* clear of the home indicator */
+  .band-inner nav a { flex: 1; justify-content: center; min-height: 52px; padding: 0 2px; font-size: var(--body); white-space: nowrap; }   /* the same size as About; nowrap so "This Week" stays one line on a narrow phone */
+  .about-link { margin-left: auto; margin-right: -12px; min-height: 48px; }   /* the tab bar holds the five pages; About stays in the band, close to the theme switch */
+  .context { gap: 8px 24px; }
+  .alert-row.head { display: none; }
+  .alert-row { grid-template-columns: auto auto minmax(0, 1fr); column-gap: 0; padding: 10px 8px; }   /* the two facts share one line, at the left; the arrow stays at the right */
+  .a-species, .a-place { grid-column: 1 / -1; }
+  .a-place { font-size: var(--small); color: var(--secondary); }
+  .a-meta + .a-meta::before { content: "·"; margin: 0 0.2em; }
+  .options .small { margin-left: 0; }
+  .opt { grid-template-columns: minmax(0, 1fr) auto; }
+  .opt-label { grid-column: 1 / -1; }
+  .rest-table th, .rest-table td { display: block; border: none; padding: 0; width: auto; }
+  .rest-table tr { display: block; border-top: 1px solid var(--rule); padding: 8px 0; }
+  .rest-table p { margin-bottom: 4px; }
+  .sci { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  a, .save-bar, details > summary, details > summary::after, .sum-chevron::before { transition: none; }
+}
+
+/* small parts */
+/* Today's opening line: what the page is for, its first words in bold, in a tinted box with no border. It is the one
+   text at 19 px (between --body and --head) and the one box that is not an outing or a verdict. An ink "i" at its left
+   says it is a tip (ink, not link blue: it is not a button). The line fits on one line from 1024 px */
+.lead-in { font: 400 var(--lead)/1.4 var(--body-font); display: flex; gap: 12px; align-items: flex-start;
+  background: var(--tint); border-radius: 4px; padding: 12px 16px; margin-bottom: 24px; }
+.lead-in p { margin: 0; text-wrap: wrap; }   /* pretty wrap ended each line short of the box on a phone */
+.lead-in .tip-mark { flex: none; width: 22px; height: 22px; margin-top: 2px; border: 1.5px solid var(--ink); border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center; font: 700 var(--small)/1 var(--body-font); }
+.from { margin: 0; color: var(--secondary); }
+.plan-changed { margin: 4px 0 8px; }   /* why the stops are not the planned ones, under "Next from" */
+.plan-changed a { white-space: nowrap; }   /* "This Week" stays one phrase */
+.today-updated { margin: 8px 0 0; }
+
+/* The "i" buttons (parts.html info): a 20 px circle in a 44 px button (44 px to tap; negative margins keep the line its
+   own height). The explanation is laid over the page, so showing it moves nothing: on hover (a mouse), on keyboard focus,
+   and on a tap (forms.js adds .open; a phone has no hover). */
+/* vertical-align: middle centres the circle on the baseline plus half the x-height, which is below the middle of the capitals
+   of the text it follows (2 px low at 17 px); 0.12em up centres it on the capitals at any text size */
+.info { position: relative; top: -0.12em; display: inline-block; vertical-align: middle; font-weight: 400; }
+/* beside a link or a choice in a flex row (.pdf-row, .choice-info), align-items: center already centres it on the text */
+.pdf-row > .info, .choice-info > .info { top: 0; }
+.info-btn { width: 44px; height: 44px; margin: -12px -12px -12px -8px; padding: 0; border: none; background: none; color: var(--link); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 22px; }
+.info-btn span { width: 20px; height: 20px; border: 1.5px solid currentColor; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font: 700 var(--small)/1 var(--body-font); }
+.info-tip { display: none; position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; width: max-content; max-width: min(320px, calc(100vw - 32px));
+  background: var(--surface); color: var(--ink); border: 1px solid var(--rule-strong); border-radius: 4px; padding: 8px 12px;
+  font: 400 var(--small)/1.45 var(--body-font); text-align: left; white-space: normal; }
+.choice-info { vertical-align: middle; display: inline-flex; align-items: center; margin-right: 24px; }   /* a choice with an "i" after it: the gap to the next choice comes after the "i" */
+.choice-info .choice { margin-right: 0; }
+.choice-info .info-btn { margin-left: -6px; }
+.info.open .info-tip, .info-btn:focus-visible + .info-tip { display: block; }
+@media (hover: hover) { .info:hover .info-tip { display: block; } }
+/* A tip never holds the controls under it. Shown by hover or focus it lets the pointer through, so moving onto what it
+   covers closes it and a click reaches that control; opened by a tap it takes the next tap and closes (forms.js 5).
+   Escape shuts it even while its button keeps the focus. */
+.info-tip { pointer-events: none; }
+.info-tip { white-space: pre-line; }   /* a tip of one line per choice (Availability) */
+.info.open .info-tip { pointer-events: auto; cursor: pointer; }
+.info.shut .info-tip { display: none !important; }
+.info.above .info-tip { top: auto; bottom: calc(100% + 4px); }   /* below it would lie over a control (forms.js 5, placeTip) */
+
+/* the dismissed alerts: one row each, its two actions at the right */
+.dismissed-list { list-style: none; padding: 0; margin: 0; }
+.dismissed-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; padding: 4px 0; border-top: 1px solid var(--rule); }
+.dismissed-list li > div { display: flex; flex-direction: column; }
+.dismissed-actions { display: flex; gap: 8px; align-items: center; }
+.field-row { display: grid; grid-template-columns: repeat(2, minmax(0, 260px)); gap: 0 32px; }   /* two short fields side by side */
+@media (max-width: 560px) { .field-row { grid-template-columns: minmax(0, 1fr); } }
+.below-targets { margin: 8px 0 0; }
+.notice { font-weight: 700; }   /* a sentence, not a box */
+.start { margin: 12px 0 0; }   /* today's outing: the card's first action, right under the date */
+.rest-outing { display: flex; gap: 8px; align-items: baseline; }
+.outing-no { flex: none; font-size: var(--small); color: var(--secondary); width: 12px; font-variant-numeric: tabular-nums; }
+.rest-table td.num-col { width: 150px; font-size: var(--small); color: var(--secondary); }
+.th-sub { display: block; font-weight: 400; font-size: var(--small); }   /* "Chance" over "per visit" */
+.targets col.num-w { width: 96px; }   /* fixed columns, so the More rows line up with the first four */
+.targets col.season-w { width: 228px; }
+.home-map { height: 300px; max-width: 560px; margin-bottom: 8px; }
+.coord { display: inline-flex; flex-direction: column; gap: 4px; font-size: var(--small); color: var(--secondary); }
+.coord .input { font-size: var(--body); }   /* a field at 16 px or more: Safari does not zoom in on it */
+.form-end { border-top: 1px solid var(--rule); padding-top: 16px; }
+.hours-of { display: contents; }
+.where-place .map { margin: 8px 0; max-width: 560px; }
+.empty .btn-row { margin-top: 16px; }
+@media (max-width: 700px) {
+  .rest-table td.num-col { width: auto; text-align: left; }   /* under the stops, not floating right of nothing */
+  .save-bar { bottom: calc(52px + env(safe-area-inset-bottom)); padding-bottom: 0; }   /* above the tab bar */
+  .targets col.num-w { width: 80px; }      /* room for "Over 95%"; the strip narrows before a name wraps */
+  .targets td, .targets th { padding-right: 8px; }
+  .chase .card { padding: 16px 12px; }     /* 7 days of 44 px fit a 390 px phone */
+  .days { gap: 2px; }
+  .targets col.season-w { width: 16%; }   /* about 1 px a week */
+  .pick-top { flex-wrap: wrap; }
+  .pick-top .pick-filter { flex-basis: 100%; }
+  .pick-count { text-align: left; }
+}
+.welcome figcaption a { white-space: nowrap; }   /* "CC BY-SA 3.0" never splits */
+
+/* Phones */
+.maplibregl-ctrl-group button { width: 44px; height: 44px; }                 /* the map's + and -: 44 px to tap */
+.maplibregl-ctrl-attrib { font-size: var(--small); }                         /* nothing under 14 px */
+/* the map's credit, closed to its "i" (map.js): a 30 px white circle in the corner, the icon its usual 24 px, inside an
+   invisible 44 px button (44 px to tap) */
+.maplibregl-ctrl-attrib.maplibregl-compact { box-sizing: border-box; margin: 14px; min-height: 30px; padding: 0; border-radius: 15px; background: #FFFFFF; }   /* white, as MapLibre's own controls in both themes */
+.maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show) { width: 30px; height: 30px; padding: 0; }
+.maplibregl-ctrl-attrib.maplibregl-compact-show { padding: 5px 34px 5px 12px; line-height: 20px; display: flex; align-items: center; }   /* open: the same 30 px height, margin and rounding, so nothing jumps */
+.maplibregl-ctrl-attrib.maplibregl-compact .maplibregl-ctrl-attrib-button { width: 44px; height: 44px; border-radius: 22px; left: auto; right: -7px; top: auto; bottom: -7px;
+  background-size: 24px; background-repeat: no-repeat; background-position: center; background-color: transparent; }   /* 44 px, centred on the 30 px circle, which stays where it is when the credit opens */
+.maplibregl-ctrl-attrib.maplibregl-compact::after { display: none; }
+.maplibregl-ctrl-attrib.maplibregl-compact-show .maplibregl-ctrl-attrib-inner { animation: credit-in 180ms ease-out; }   /* the credit fades in, like every disclosure */
+@keyframes credit-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .maplibregl-ctrl-attrib.maplibregl-compact-show .maplibregl-ctrl-attrib-inner { animation: none; } }
+.maplibregl-ctrl-attrib-button:focus, .maplibregl-ctrl-group button:focus { box-shadow: none; }   /* MapLibre's glow: no shadows; */
+.maplibregl-ctrl-attrib-button:focus-visible, .maplibregl-ctrl-group button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }   /* the site's focus ring, for the keyboard */
+@media (max-height: 500px) and (orientation: landscape) { .band { position: static; } }   /* a phone on its side: the band scrolls away */
+@media (max-width: 700px) { .keyboard .band-inner nav, .keyboard .save-bar { display: none; } }   /* the keyboard is up: no fixed bar covers the field */
+@media (max-width: 420px) { .opt { grid-template-columns: minmax(0, 1fr); } .opt .num-col { text-align: left; } }   /* a small phone: the count under the stops */
+.done-places .label { font-weight: 700; }   /* "Tick the places you birded on it": a label like every other */
+
+/* A trip (/trip/N): the days beside the map on a laptop, as This Week's outings; days of travel are plain rows (only an
+   outing gets a box); "‹ Year" above, quiet, as a way back rather than a tab */
+.back { margin: 0 0 8px; }
+.pdf-row { display: flex; align-items: center; gap: 4px; }
+.trip-layout.with-map { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: start; }
+.travel-line { margin: 0 0 8px; }
+.print-only { display: none; }
+@media (max-width: 960px) { .trip-layout.with-map { grid-template-columns: 1fr; gap: 16px; } }
+
+/* THE TRIP'S PDF (Chrome prints the print view, trip_page.py): ink on white, no band, tabs, map, footer or bars; each outing
+   kept on one page where it fits */
+@media print {
+  /* paper is the light theme whatever the screen's, so a dark screen's pale notes, labels and links never print pale on
+     white */
+  :root[data-theme], :root:not([data-theme]) {
+    --page: #FFFFFF; --surface: #FFFFFF; --ink: #1A1A1A; --secondary: #50565A; --rule: #D5D9D4; --rule-strong: #9AA19B;
+    --bar: #3B7A3F; --bar-empty: #E6E6E6; --link: #1F5E99; --caution: #8A4F00; --tint: #F2F3F1; color-scheme: light; }
+  /* a link prints as words with nowhere to go: Google Maps' round trip is not printed (Find flights is no-print already) */
+  .band, footer, .save-bar, .no-print, .trip-map, .info, .maps-link { display: none !important; }
+  .print-only { display: block; }
+  html, body, .outing { background: #FFFFFF; color: #1A1A1A; }
+  main { padding: 0; max-width: none; }
+  .outing { border-color: #9AA19B; }
+  .outing header, .outing .facts { break-after: avoid; }
+  /* a flight's card and a day of travel on one page; an outing card breaks only between its rows, its heading and facts
+     kept with what follows (keeping a whole card on one page left pages nearly blank) */
+  .flight-card, .outing tr, .stops li, .outing .facts > div { break-inside: avoid; }
+  /* a target table (at most four rows) on one page with its heading row, rather than the whole card */
+  .outing table.targets { break-inside: avoid; }
+  .outing table.targets.continued { break-before: avoid; }
+  .trip-layout.with-map { display: block; }
+}
+/* This Week with trips: each trip a section with a rule above, its days inside; "Continues next week" in bold */
+.week-trip { border-top: 1px solid var(--rule); padding-top: 12px; margin-bottom: 24px; }
+.week-trip > header h2 { margin: 0 0 8px; }
+.trip-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin: 0 0 16px; }
+.continues { margin: 0 0 12px; }
+
+/* Year's rows (year.html). One row a stretch: its dates, what it is, its new birds, and a chevron (a home week opens in
+   place) or an arrow (a trip opens its page). Rules between rows, no boxes; the whole row is one target with the form
+   rows' hover tint; today's row has the green bar at its left only. */
+.year-rows { list-style: none; padding: 0; margin: 0; }
+.year-rows > li { border-top: 1px solid var(--rule); }
+.year-list > .year-rows:last-of-type, .show-rest > .year-rows { border-bottom: 1px solid var(--rule); }
+.year-row { display: grid; grid-template-columns: 160px minmax(0, 1fr) 150px 36px; gap: 2px 16px; align-items: center;
+  min-height: calc(2lh + 16px);   /* every row holds two lines, so rows keep one rhythm; a longer one grows to three */
+  padding: 8px 8px; margin: 0 -8px; border-radius: 4px; color: var(--ink); text-decoration: none; transition: background-color 150ms ease-out; }
+.year-list details > summary.year-row::after { content: none; }   /* the chevron at the right replaces the small one */
+/* this week is marked by the green bar alone, no gray box; gray shows only under a hovering pointer, on a row that
+   opens (a week, a trip's link), so a tap on a phone never leaves a row gray */
+@media (hover: hover) { a.year-row:hover, summary.year-row:hover { background: var(--tint); } }
+.year-row.now, .now > summary.year-row { box-shadow: inset 3px 0 0 var(--bar); }
+summary.year-row:focus-visible, a.year-row:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.row-dates { font-weight: 700; }
+.year-row .row-what { text-wrap: pretty; }
+/* A booked trip's mark (Year's rows and trip blocks): a check and "Booked" in the quiet secondary colour, never a pill or
+   a colour alone; it stays on one line with its word and sits after what the row holds */
+.booked-mark { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; font-size: var(--small); font-weight: 400;
+  color: var(--secondary); white-space: nowrap; vertical-align: baseline; }
+.booked-mark svg { flex: none; }   /* a long week ("... · 1 outing near home") never leaves one word on its last line */
+.row-new { font-size: var(--small); color: var(--secondary); text-align: right; }   /* a value that changes with the plan */
+.year-row .sum-chevron { grid-column: 4; }
+details.year-row-open[open]:not(.closing) > summary .sum-chevron::before { transform: rotate(-135deg); margin-top: 4px; }
+.row-go { grid-column: 4; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; color: var(--link); }
+.row-go::before { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); margin-left: -4px; }
+.row-body { padding: 8px 0 16px; }
+.row-body > details.change { margin-top: 0; }
+.row-outings { list-style: none; padding: 0; margin: 0; }
+.row-outings li { display: flex; gap: 8px; align-items: baseline; padding: 2px 0; }
+.past-fold > summary.past-line { grid-template-columns: minmax(0, 1fr) 36px; min-height: 48px; }
+.past-fold > summary .sum-chevron { grid-column: 2; }
+details.past-fold[open]:not(.closing) > summary .sum-chevron::before { transform: rotate(-135deg); margin-top: 4px; }
+.past-row { grid-template-columns: 160px minmax(0, 1fr); min-height: 44px; color: var(--secondary); }   /* over: a status */
+.past-fold { margin-bottom: 8px; }
+/* The long-list pattern (parts.html long_list): "Show all N" under the first few, link blue, the rest open under it */
+details.show-rest > summary { display: flex; min-height: 44px; padding: 8px 0; }
+.show-rest .show-open, .show-rest[open]:not(.closing) .show-closed { display: none; }
+.show-rest[open]:not(.closing) .show-open { display: inline; }
+@media (max-width: 700px) {   /* each row: dates, then what it is and its new birds on one lighter line; the chevron at the right */
+  .year-row { grid-template-columns: minmax(0, 1fr) auto 36px; gap: 0 12px; min-height: 52px; }
+  .row-dates { grid-column: 1 / 3; }
+  .row-what { grid-column: 1; font-size: var(--small); }
+  .row-new { grid-column: 2; grid-row: 2; }
+  .year-row .sum-chevron, .row-go { grid-column: 3; grid-row: 1 / span 2; }
+  .past-row { grid-template-columns: minmax(0, 1fr); }
+  .past-row .row-dates, .past-row .row-what { grid-column: 1; }
+}
+
+/* Next (next.html, today.html, trip.html in Next's mode) */
+.next-hero h1 { margin-bottom: 4px; }
+.after-that { margin: 24px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); }
+.after-that .label { font-weight: 700; }   /* the space after it is the gap, so no margin of its own */
+.plan-today, .skip-trip { margin: 24px 0 0; }
+.plan-today .hint, .skip-trip .hint { margin: 6px 0 0; }
+/* A FLIGHT'S CARD: a lighter box than an outing's (its rule, not the strong one), the airports as its heading */
+.flight-card { border: 1px solid var(--rule); border-radius: 4px; padding: 12px 16px; margin-bottom: 24px; }
+.flight-card h3 { margin: 0 0 4px; font-variant-numeric: tabular-nums; }
+.flight-card p { margin: 0 0 4px; }
+.flight-card p:last-child { margin-bottom: 0; }
+.find-flights { white-space: nowrap; margin-left: 4px; }   /* right after the estimate, never split over two lines */
+/* The tick box (I've booked this, and a done trip outing folded to one line with a tick) */
+.outing > header { position: relative; }
+.tick-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border: 1px solid var(--rule-strong);
+  border-radius: 4px; background: none; color: var(--ink); font: 700 var(--body) var(--body-font); cursor: pointer; }
+.tick-btn:hover { border-color: var(--link); }
+.tick-box { width: 18px; height: 18px; border: 1.5px solid var(--rule-strong); border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.tick-btn[aria-pressed="true"] .tick-box, .tick-btn[aria-checked="true"] .tick-box, .tick-box.on { background: var(--bar); border-color: var(--bar); }
+.trip-book-skip .tick-btn[aria-pressed="true"] .tick-box { background: var(--link); border-color: var(--link); }   /* booking's tick is blue */
+.trip-book-skip { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }   /* booking and skip on one line */
+.trip-book-skip form { display: inline-flex; align-items: center; gap: 4px; margin: 0; }
+.tick-btn[aria-pressed="true"] .tick-box::before, .tick-btn[aria-checked="true"] .tick-box::before, .tick-box.on::before { content: ""; width: 5px; height: 9px; border-right: 2px solid var(--page);
+  border-bottom: 2px solid var(--page); transform: rotate(45deg); margin-top: -2px; }
+details.done-card { border-top: 1px solid var(--rule); margin-bottom: 16px; }
+details.done-card > summary { display: flex; align-items: center; gap: 12px; min-height: 48px; color: var(--ink); }
+details.done-card[open] > summary { margin-bottom: 8px; }
+/* The trip's map: its natural shape, never stretched to the page. On a phone it comes before the days, 260 px as
+   Today's. From 961 px it is the right column, square at that column's width, and stays in view while the days scroll
+   (sticky under the band). Its height is capped at the window less the band, its caption and the footer: a sticky box
+   taller than that is pushed up by the end of its column, and then slides down when a part near the end opens. */
+.trip-layout.with-map .trip-map { margin-bottom: 0; }   /* the grid's gap is the space under it */
+.trip-layout.with-map .trip-map .map { height: 340px; }   /* the size of the other pages' maps (.map) */
+@media (min-width: 961px) {
+  .trip-layout.with-map .trip-map { grid-column: 2; grid-row: 1; position: sticky; top: 72px; margin-bottom: 0; }
+  .trip-layout.with-map .trip-days { grid-column: 1; grid-row: 1; }
+  .trip-layout.with-map .trip-map .map { height: 420px; max-height: calc(100vh - 320px); min-height: 240px; }   /* Next's .t-map */
+}
+/* Next's layout: the kind tag at the heading size, then the summary line */
+.kind-tag { font: 400 var(--head)/1.3 var(--body-font); margin: 0 0 12px; }   /* National Park has no 400: the rest in Atkinson */
+.kind-tag b { font-family: var(--title-font); font-weight: 700; }
+.context.summary { margin-bottom: 24px; }
+.trip-today { margin-bottom: 8px; }
+.trip-all { margin: 24px 0 0; }
+.trip-all > h2 { margin: 0 0 8px; }
+.trip-actions { margin-top: 24px; }
+.trip-actions > .pdf-row { margin: 16px 0 0; min-height: 44px; }
+.trip-controls { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+.trip-controls form, .trip-controls .skip-trip { margin: 0; }
+.trip-controls .hint { margin: 6px 0 0; }
+/* Every day of the trip, one line a day (a trip day on Next): Year's row (date in bold, what it is, the new birds as a
+   gray value, the round chevron), opening to the day's card; today's line has Year's bar, as Year marks today's row */
+.day-rows { list-style: none; padding: 0; margin: 0; border-bottom: 1px solid var(--rule); }
+.day-rows > li { border-top: 1px solid var(--rule); }
+.day-row, .day-line { display: grid; grid-template-columns: 150px minmax(0, 1fr) auto 36px; gap: 2px 16px; align-items: center; min-height: 52px;
+  padding: 4px 8px; margin: 0 -8px; color: var(--ink); }
+.day-line { grid-template-columns: 150px minmax(0, 1fr); }
+.day-line.now { box-shadow: inset 3px 0 0 var(--bar); border-radius: 4px; }   /* today: the green bar alone, as Year's this week */
+details.day-fold > summary.day-row::after { content: none; }   /* the round chevron at the right replaces the small one */
+details.day-fold > summary.day-row { color: var(--ink); }   /* a row, as Year's: ink, its chevron says it opens */
+summary.day-row:hover { background: var(--tint); }
+summary.day-row:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.day-row .row-dates, .day-line .row-dates { display: inline-flex; align-items: center; gap: 8px; }
+.day-row .sum-chevron { grid-column: 4; }
+details.day-fold[open]:not(.closing) > summary .sum-chevron::before { transform: rotate(-135deg); margin-top: 4px; }
+.fold-body { padding: 8px 0 8px; }
+.fold-body > .outing, .fold-body > .flight-card { margin-bottom: 8px; }
+@media (max-width: 700px) {   /* a day: its date, then its place and new birds small under it, the chevron at the right */
+  .day-row { grid-template-columns: minmax(0, 1fr) auto 36px; gap: 0 12px; }
+  .day-row .row-dates { grid-column: 1 / 3; }
+  .day-row .row-what { grid-column: 1; font-size: var(--small); }
+  .day-row .row-new { grid-column: 2; grid-row: 2; }
+  .day-row .sum-chevron { grid-column: 3; grid-row: 1 / span 2; }
+  .day-line { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .day-line .row-what { font-size: var(--small); }
+}
+
+/* Gray text and the "i": gray (--secondary) is only a value that changes or a status, and the label of a label + value
+   pair; a line that explains (a hint, a note) is ink at the small size; the "i" holds what a term means; one item never
+   has both an "i" and a gray line. */
+.hint, .note { color: var(--ink); }
+.note { font-size: var(--small); margin: 4px 0 0; }
+figcaption.note { margin-top: 6px; }
+dt:has(.info), th:has(.info), .kicker:has(.info) { color: var(--ink); }   /* a label with an "i" is ink: never both */
+
+/* The controls that change the plan (templates/changes.html), with existing tokens only. */
+/* the line after a change: a sentence at body size, not a box */
+/* The line after a change: a bar over the foot of the window, like the unsaved-changes bar, so the page under it keeps
+   its place (it comes back scrolled where the change was made) and the line is in view wherever that is. Close takes it
+   away; the page's foot has room for it */
+.change-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 7; background: var(--surface); border-top: 1px solid var(--rule-strong);
+  padding-bottom: env(safe-area-inset-bottom); }
+.change-bar-inner { max-width: 1200px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; gap: 16px; }
+.change-bar-inner p { margin: 0; flex: 1 1 auto; min-width: 0; }
+.change-bar-inner .btn { flex: none; }
+.change-bar[hidden] { display: none; }
+body:has(.save-bar.shown) .change-bar { visibility: hidden; }   /* an unsaved edit's bar takes its place */
+@media (max-width: 700px) { .change-bar { bottom: calc(52px + env(safe-area-inset-bottom)); padding-bottom: 0; } .keyboard .change-bar { display: none; } }
+/* an outing's own controls, at the foot of its card under one rule: its hours, then one row of its actions (ghost
+   buttons in link blue, equal widths, so I did this outing, Skip this outing and Can't go this day read as one set; on a
+   phone each label wraps inside its button and the row stays one row), then one line on what each does */
+.outing-controls { border-top: 1px solid var(--rule); margin-top: 16px; padding-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.outing-controls form { margin: 0; }
+.outing-hours-form { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.outing-hours-form label { font-weight: 700; }
+.outing-hours-form .select { max-width: 140px; }
+.outing-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.outing-buttons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 600px; }   /* a third each, however many */
+.outing-buttons form { display: flex; }
+.outing-buttons .btn { flex: 1; justify-content: center; text-align: center; line-height: 1.2; padding: 6px 8px; }
+.outing-gone { display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; padding: 8px 0; }
+.outing-gone p { margin: 0; }
+/* a trip's own controls: I've booked this (a toggle, the Done tick's look), then Skip this trip */
+.trip-controls { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; }
+.trip-controls form { margin: 0; }
+.trip-controls .skip-trip { margin-top: 8px; }
+/* My Setup's money: No limit and Up to $ on one line, the $ close to its box */
+.money-row .choice { margin-right: 24px; }
+.money-up { display: inline-flex; align-items: center; gap: 4px; }
+.money-up .money-limit { margin-right: 0; }
+/* The calendar: a month at a time on a phone, two side by side from 1024 px (with scripts; without them every month
+   shows). Usual is a plain day, Busy is filled ink (the chosen day's look) with its word, Extra outing has a 2 px ink edge
+   with its word, a day of a planned trip is tinted (named under its month), a past day is dashed. The words carry the
+   meaning, never the colour alone. */
+.cal-tools { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 24px; margin-bottom: 12px; }
+.js .cal-tools.js-only { display: flex; }
+.cal-marks .choice-row { display: flex; flex-wrap: wrap; }
+.js .cal-nav.js-only { display: flex; }
+.cal-nav { justify-content: space-between; max-width: 420px; margin-bottom: 4px; }
+/* no earlier month in January and no later one in December (one calendar year, never wrapping): the arrow is gray,
+   not a link that does nothing */
+.cal-nav .btn.quiet:disabled { color: var(--secondary); text-decoration: none; cursor: default; }
+@media (min-width: 1024px) { .cal-nav { max-width: 864px; } }
+.cal-months { display: grid; grid-template-columns: minmax(0, 420px); gap: 24px; }
+@media (min-width: 1024px) { .js .cal-months { grid-template-columns: repeat(2, minmax(0, 420px)); } }
+.js .cal-month:not(.shown) { display: none; }
+.cal-month h3 { margin: 0 0 8px; font-size: var(--body); }
+.cal-head, .cal-days { display: grid; grid-template-columns: repeat(7, minmax(44px, 1fr)); gap: 4px; }
+/* a 320 px phone: the month reaches into the page's 16 px gutters, so 7 days of 44 px (the smallest tap) fit with no sideways scroll */
+@media (max-width: 380px) { .cal-grid { margin: 0 -16px; } .cal-head, .cal-days { gap: 1px; } }
+.cal-head span { text-align: center; font-size: var(--small); color: var(--secondary); }
+/* a tap marks a day and a drag marks a run (calendar.js, pointer events). touch-action: none on the day cells only, so
+   a drag inside the grid never scrolls the page, and the page still scrolls from everywhere else */
+.cal-days { -webkit-user-select: none; user-select: none; }
+.cal-day { touch-action: none; -webkit-touch-callout: none; }
+.cal-day { font: 400 var(--small)/1.2 var(--body-font); min-height: 52px; padding: 4px 0; border: 1px solid var(--rule-strong); border-radius: 4px;
+  background: var(--surface); color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out; }
+.cal-day b { font-size: var(--body); font-variant-numeric: tabular-nums; }
+.cal-state { min-height: 1.2em; }
+/* a planned trip's days: the rule grey (the plain tint is too close to the page in dark; blue is for actions), a booked trip's
+   the strong rule; each says "Trip" in words, and its swatch is round (not a box to tick) */
+.cal-day.on-trip, .cal-swatch { background: var(--rule); }
+.cal-day.on-trip.booked, .cal-swatch.booked { background: var(--rule-strong); }
+.cal-day.free { border: 2px solid var(--ink); font-weight: 700; }
+.cal-day.busy, .cal-day.on-trip.busy { background: var(--ink); color: var(--page); border-color: var(--ink); }
+.cal-day:disabled { color: var(--secondary); border-style: dashed; cursor: default; opacity: 0.6; }
+.cal-day:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.cal-trips { list-style: none; padding: 0; margin: 8px 0 0; font-size: var(--small); }
+.cal-trips li { display: flex; align-items: center; gap: 8px; }
+.cal-swatch { width: 16px; height: 16px; border-radius: 50%; flex: none; }   /* round: not a box to tick */
+/* the booked trip a busy day unbooks on Save, named under the months (caution: it says what Save will do) */
+.cal-unbooks p { margin: 12px 0 0; max-width: 864px; }
+/* Year as full weeks (year.html). Every week is the same disclosure: the dates, what it holds and its new birds, the
+   round chevron; a trip week looks and behaves like a home week. Opened, its items are in day order at the left and its
+   map at the right from 961 px; on a phone the map comes first. A run of plain home weeks is one line that opens in place
+   on those weeks. A control inside an opened week is one level below the row: a text button or a blue link, never the
+   row's round chevron. */
+.what-short { display: none; }
+.row-body.with-map { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0 32px; align-items: start; }
+.row-body.with-map > .week-map { grid-column: 2; grid-row: 1; margin: 0; }
+.row-body.with-map > .week-items { grid-column: 1; grid-row: 1; }
+.week-map .note { margin-top: 4px; }
+.week-items > :last-child { margin-bottom: 0; }
+.week-items > .outing:last-of-type { margin-bottom: 12px; }        /* the last card sits close to "Alternative outings this week" */
+.week-items > details.more { margin-top: 0; }
+.outing-light { padding: 12px 16px; margin-bottom: 12px; }
+.outing-light p { margin: 0; }
+.outing-light .small { color: var(--secondary); margin-top: 4px; }
+.trip-block { border: 1px solid var(--rule-strong); border-radius: 4px; background: var(--surface); padding: 12px 16px; margin: 0 0 12px; }   /* boxed like a home outing (.outing, .outing-light) */
+.trip-block h3 { margin: 0 0 4px; font-size: var(--body); }
+.trip-block p { margin: 0 0 4px; }
+.trip-block .small { color: var(--secondary); }
+.open-trip { margin-top: 8px !important; }
+.open-trip a { display: inline-flex; align-items: center; min-height: 44px; }
+/* every row of weeks in ink, the same for a home week, a trip week and a fold: a row opens in place, and blue is for
+   the controls inside it; the dates column fits "Fri Apr 30 – Thu May 6" on one line from 701 px */
+details.week-row > summary.year-row { color: var(--ink); }
+@media (min-width: 701px) {
+  /* the new birds on one line ("About 136 new birds this week" left "week" alone on a second line in 150 px): the column is as wide
+     as its words, at least 150 px, and what the row is wraps instead */
+  .year-rows .year-row { grid-template-columns: 200px minmax(0, 1fr) minmax(150px, max-content) 36px; }
+  .year-rows .row-new { white-space: nowrap; }
+}
+.since-line { margin: 4px 0 0; }
+/* what trips would add (Year, home area only): its place is the height of its longest form from the first load, so
+   "Working out what trips would add…" turning into the full sentence moves nothing: one line from 701 px, two on a
+   phone */
+.trips-preview { min-height: 1lh; }
+p.trips-preview[role="status"] { color: var(--secondary); }
+@media (max-width: 700px) { .trips-preview { min-height: 2lh; } }
+.row-body details.change > summary .sum-chevron { width: auto; height: auto; border: 0; }
+@media (max-width: 960px) {
+  .row-body.with-map { display: block; }
+  .row-body.with-map > .week-map { margin-bottom: 16px; }
+}
+@media (max-width: 700px) {
+  .what-long { display: none; }
+  .what-short { display: inline; }
+  /* the top bar's facts on a phone: two columns with one left edge, so every label and value starts on the same line */
+  .context { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; }
+  .context .context-link { grid-column: 1 / -1; justify-content: flex-start; }
+}
+/* the suggestion (Year's verdict box): one verdict, its headline a verb; Undo after "Use the new plan" is the quiet
+   button */
+.suggestion h2 { margin: 0 0 6px; font-size: var(--head); }
+.suggestion .btn-row { margin-top: 12px; }
+.used-new p { margin: 4px 0 0; }
+
+/* The gap after a text block: a paragraph or hint followed by controls or the next field */
+.panel > :is(p, .hint) + :is(.field-row, .field, .save-row), .field-row + :is(p.hint) + .field { margin-top: var(--gap-after-text); }
+
+/* Year while its plan is made: the loaded layout held still, quiet placeholders in the rule colour, no shimmer */
+.placeholder-number { color: transparent; background: var(--rule); border-radius: 6px; }
+.placeholder-row .bar { display: block; height: 0.9em; border-radius: 4px; background: var(--rule); opacity: 0.6; }
+.placeholder-row .row-dates .bar { width: 120px; }
+.placeholder-row .row-what .bar { width: 70%; }
+.placeholder-row .row-new .bar { width: 80px; }

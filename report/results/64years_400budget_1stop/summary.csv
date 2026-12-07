@@ -1,0 +1,4 @@
+planner,mean_species,std_species,standard_error,min_species,max_species,mean_rare_species,mean_trips,mean_hours,mean_money_spent,seconds_per_decision
+Greedy,101.3750,5.7831,0.7229,90.0000,114.0000,0.2344,6.0781,22.3784,395.4479,0.0000
+Paced greedy,135.6094,4.8815,0.6102,123.0000,147.0000,0.3906,27.6250,53.7007,396.8829,0.0000
+Receding horizon,144.7812,5.5648,0.6956,132.0000,157.0000,1.7031,16.5312,38.0471,396.8963,0.0159

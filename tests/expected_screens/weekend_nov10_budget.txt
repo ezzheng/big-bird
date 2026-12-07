@@ -1,0 +1,41 @@
+Big Bird · This week · Mon Nov 10 · Week 45 of 52, Nov 5–11
+Stanford birder (car, $400 a year) · 1 outing a week · Up to 8 h door to door · $56 left
+Year list 170 species
+This week ends Tue Nov 11. The days after it are in next week’s plan.
+
+Stay home this week
+  Spending $52 now finds about 10 new birds. The same outing finds about 11 new birds in the week of Dec 3–9, so your plan saves the money for then.
+11 new birds expected by Dec 31 with this plan
+
+Alternative outings this week (not valued over the year, the plan above is)
+Most new birds this week
+  MLK Jr. Regional Shoreline → San Leandro Marina → Hayward Regional Shoreline
+  6 h 42 min door to door · 2 h 12 min by car · 3 stops of 1 h 30 min · $52
+  About 10 new birds expected · Over 99% chance of at least 1
+  Targets   Glaucous-winged Gull 90% · Black Turnstone 80% · Greater Scaup 75% · Ridgway's Rail 70%
+            Horned Grebe 65% · Short-billed Dowitcher 55% · Blue-winged Teal 50%
+  Data      Good data: 106 checklists · Good data: 57 checklists · Good data: 160 checklists
+  Alerts    Bar-tailed Godwit
+  Can wait  Planned for Dec 3–9 at MLK Jr. Regional Shoreline
+Short morning
+  Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only]
+  3 h 10 min door to door · 1 h 40 min by car · 1 stop of 1 h 30 min · $53
+  About 5 new birds expected · Over 99% chance of at least 1
+  Targets   Short-billed Gull 70% · Glaucous-winged Gull 65% · Pacific Loon 50% · Iceland Gull 45%
+            Common Murre 35% · Bonaparte's Gull 30% · Greater Scaup 30%
+  Data      Fair data: 24 checklists
+  Alerts    Black Scoter
+
+Rare-bird alerts
+  Bar-tailed Godwit · Hayward Regional Shoreline · Reported Mon Nov 10 · Planned Dec 3–9
+  Black Scoter · Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] · Reported Mon Nov 10 · Not planned
+  Harlequin Duck · Coyote Point County Park · Reported Mon Nov 10 · Not planned
+  Cannot afford: Lawrence's Goldfinch, Least Bittern, Rusty Blackbird and Yellow-headed Blackbird
+  Chase card: python -m bigbird.recommend chase --alert NAME
+
+Rest of the year (redone every week, alerts still to come are not in it)
+  Dec 3–9       MLK Jr. Regional Shoreline → San Leandro Marina → Hayward Regional Shoreline
+  $52 planned · $56 left
+
+Expect fewer: on real 2025 checklists, picked outings found 13–34% fewer new birds than shown.
+Travel times: openrouteservice.org by HeiGIT. Map data © OpenStreetMap contributors

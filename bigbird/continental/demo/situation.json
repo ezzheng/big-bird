@@ -1,0 +1,8 @@
+{"_about": "A demo week: Nov 20, at home, a short year list typed in (self-contained: no eBird file needed), money left, one ABA rarity alert",
+ "date": "2026-11-20",
+ "species_seen": ["Mallard", "Canada Goose", "Anna's Hummingbird", "Western Gull", "Snowy Egret", "Great Egret",
+                  "Red-tailed Hawk", "Acorn Woodpecker", "Black Phoebe", "California Scrub-Jay", "American Robin",
+                  "White-crowned Sparrow"],
+ "budget_remaining_dollars": 6200, "location": "home",
+ "alerts": [{"species": "Bar-tailed Godwit", "latitude": 37.75, "longitude": -122.20,
+             "first_reported": "2026-11-17", "last_reported": "2026-11-19"}]}

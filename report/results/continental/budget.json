@@ -1,0 +1,296 @@
+{
+ "_about": "expected species by Dec 31 against the annual budget (None: no limit), car and plane, every day free, from Stanford",
+ "_note": "FORECAST: the January 1 plan's own expected numbers (plan_season), not a simulated outcome; the simulated years show how far forecasts overshoot",
+ "model": "data/continental/aba_2016_2025",
+ "year": 2026,
+ "base_profile": "research/profiles/aba_car_plane_30000.json",
+ "rows": [
+  {
+   "settings": {
+    "annual_budget_dollars": 2000
+   },
+   "expected_species": 269.4,
+   "money_planned": 1991.0,
+   "money_by_category": {
+    "fares": 0.0,
+    "gas": 772.0,
+    "lodging": 1219.0,
+    "rental": 0.0,
+    "access": 0.0
+   },
+   "money_at_home": 270.0,
+   "nights_away": 8,
+   "trips": 1,
+   "days_used": 23.0,
+   "stays": 7,
+   "first_stay_week": 3,
+   "legs_by_mode": {
+    "car": 3
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 184.8
+    },
+    {
+     "hub": "id-jerome",
+     "expected_new_species": 51.6
+    },
+    {
+     "hub": "az-flagstaff",
+     "expected_new_species": 33.0
+    }
+   ],
+   "plan_seconds": 28.3
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 4000
+   },
+   "expected_species": 391.5,
+   "money_planned": 3991.0,
+   "money_by_category": {
+    "fares": 916.0,
+    "gas": 1116.0,
+    "lodging": 1637.0,
+    "rental": 322.0,
+    "access": 0.0
+   },
+   "money_at_home": 932.0,
+   "nights_away": 10,
+   "trips": 2,
+   "days_used": 60.0,
+   "stays": 26,
+   "first_stay_week": 0,
+   "legs_by_mode": {
+    "plane": 5,
+    "car": 1
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 212.7
+    },
+    {
+     "hub": "az-chiricahuas",
+     "expected_new_species": 59.7
+    },
+    {
+     "hub": "tx-hidalgo",
+     "expected_new_species": 41.8
+    }
+   ],
+   "plan_seconds": 44.2
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 8000
+   },
+   "expected_species": 459.2,
+   "money_planned": 7991.0,
+   "money_by_category": {
+    "fares": 1897.0,
+    "gas": 1676.0,
+    "lodging": 4000.0,
+    "rental": 419.0,
+    "access": 0.0
+   },
+   "money_at_home": 677.0,
+   "nights_away": 24,
+   "trips": 4,
+   "days_used": 63.0,
+   "stays": 25,
+   "first_stay_week": 2,
+   "legs_by_mode": {
+    "car": 5,
+    "plane": 7
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 195.2
+    },
+    {
+     "hub": "tx-brownsville",
+     "expected_new_species": 59.8
+    },
+    {
+     "hub": "nh-strafford",
+     "expected_new_species": 50.0
+    }
+   ],
+   "plan_seconds": 50.7
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 15000
+   },
+   "expected_species": 529.3,
+   "money_planned": 15000.0,
+   "money_by_category": {
+    "fares": 3558.0,
+    "gas": 1312.0,
+    "lodging": 8731.0,
+    "rental": 1398.0,
+    "access": 0.0
+   },
+   "money_at_home": 444.0,
+   "nights_away": 39,
+   "trips": 4,
+   "days_used": 66.0,
+   "stays": 21,
+   "first_stay_week": 9,
+   "legs_by_mode": {
+    "plane": 10,
+    "car": 4
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 175.4
+    },
+    {
+     "hub": "tx-brownsville",
+     "expected_new_species": 103.2
+    },
+    {
+     "hub": "md-delmarva",
+     "expected_new_species": 44.5
+    }
+   ],
+   "plan_seconds": 65.3
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 30000
+   },
+   "expected_species": 609.1,
+   "money_planned": 29993.0,
+   "money_by_category": {
+    "fares": 6453.0,
+    "gas": 3224.0,
+    "lodging": 17566.0,
+    "rental": 2250.0,
+    "access": 500.0
+   },
+   "money_at_home": 519.0,
+   "nights_away": 89,
+   "trips": 10,
+   "days_used": 126.0,
+   "stays": 41,
+   "first_stay_week": 16,
+   "legs_by_mode": {
+    "plane": 23,
+    "car": 15
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "mn-marshall",
+     "expected_new_species": 179.6
+    },
+    {
+     "hub": "ca-santa-clara",
+     "expected_new_species": 57.4
+    },
+    {
+     "hub": "wa-ellensburg",
+     "expected_new_species": 48.8
+    }
+   ],
+   "plan_seconds": 100.2
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": 60000
+   },
+   "expected_species": 664.6,
+   "money_planned": 60000.0,
+   "money_by_category": {
+    "fares": 10823.0,
+    "gas": 4498.0,
+    "lodging": 36607.0,
+    "rental": 5880.0,
+    "access": 2192.0
+   },
+   "money_at_home": 517.0,
+   "nights_away": 163,
+   "trips": 13,
+   "days_used": 203.0,
+   "stays": 52,
+   "first_stay_week": 0,
+   "legs_by_mode": {
+    "car": 20,
+    "plane": 34
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "ca-monterey",
+     "expected_new_species": 127.8
+    },
+    {
+     "hub": "tx-brownsville",
+     "expected_new_species": 58.9
+    },
+    {
+     "hub": "tx-zapata",
+     "expected_new_species": 44.0
+    }
+   ],
+   "plan_seconds": 162.0
+  },
+  {
+   "settings": {
+    "annual_budget_dollars": null
+   },
+   "expected_species": 694.9,
+   "money_planned": 136763.0,
+   "money_by_category": {
+    "fares": 20757.0,
+    "gas": 7702.0,
+    "lodging": 92905.0,
+    "rental": 13207.0,
+    "access": 2192.0
+   },
+   "money_at_home": 0.0,
+   "nights_away": 360,
+   "trips": 5,
+   "days_used": 365.0,
+   "stays": 53,
+   "first_stay_week": 0,
+   "legs_by_mode": {
+    "plane": 49,
+    "car": 9
+   },
+   "feasible": true,
+   "home_hub": "ca-santa-clara",
+   "top_hubs": [
+    {
+     "hub": "fl-tampa",
+     "expected_new_species": 74.4
+    },
+    {
+     "hub": "tx-zapata",
+     "expected_new_species": 58.4
+    },
+    {
+     "hub": "id-jerome",
+     "expected_new_species": 56.5
+    }
+   ],
+   "plan_seconds": 20.1
+  }
+ ],
+ "peak_memory_gb": 1.31
+}

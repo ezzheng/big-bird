@@ -1,0 +1,28 @@
+[project]
+name = "bigbird"
+version = "1.0.0"
+description = "Big Bird: planning a birding Big Year (CS 238 final project)"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [{ name = "Emmanuel Zheng" }, { name = "Kunal Arora" }, { name = "Lawrence Chen" }]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["bigbird/website/static"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "E731", "B008", "B905", "UP031", "UP032", "UP038"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["bigbird", "pipeline", "experiments", "figures", "tests", "deploy"]
+
+[tool.pytest.ini_options]
+testpaths = ["bigbird/tests", "tests", "deploy"]
+markers = ["slow: needs the eBird-derived tables or a browser; skipped when they are missing"]
+
+[tool.ruff.lint.per-file-ignores]
+# pytest fixtures are imported into a test module and then named as arguments
+"bigbird/tests/*" = ["F811"]
+"tests/*" = ["F811"]

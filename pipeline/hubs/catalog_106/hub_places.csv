@@ -1,0 +1,75 @@
+hub_id,state,city,county
+wa-seattle,WA,Seattle,King
+wa-coast,WA,Westport,Grays Harbor
+wa-okanogan,WA,Omak,Okanogan
+or-portland,OR,Portland,Multnomah
+or-coast,OR,Newport,Lincoln
+or-malheur,OR,Burns,Harney
+or-klamath,OR,Klamath Falls,Klamath
+ca-humboldt,CA,Eureka,Humboldt
+ca-sacramento,CA,Sacramento,Sacramento
+ca-bay-area,CA,San Francisco,San Francisco
+ca-monterey,CA,Monterey,Monterey
+ca-eastern-sierra,CA,Mammoth Lakes,Mono
+ca-kern,CA,Bakersfield,Kern
+ca-ventura,CA,Ventura,Ventura
+ca-los-angeles,CA,Los Angeles,Los Angeles
+ca-san-diego,CA,San Diego,San Diego
+ca-salton-sea,CA,Brawley,Imperial
+nv-las-vegas,NV,Las Vegas,Clark
+az-phoenix,AZ,Phoenix,Maricopa
+az-tucson,AZ,Tucson,Pima
+az-southeast,AZ,Sierra Vista,Cochise
+az-flagstaff,AZ,Flagstaff,Coconino
+ut-salt-lake,UT,Salt Lake City,Salt Lake
+ut-southwest,UT,St. George,Washington
+nm-albuquerque,NM,Albuquerque,Bernalillo
+nm-southwest,NM,Silver City,Grant
+tx-el-paso,TX,El Paso,El Paso
+tx-big-bend,TX,Alpine,Brewster
+tx-hill-country,TX,Kerrville,Kerr
+tx-rio-grande,TX,McAllen,Hidalgo
+tx-brownsville,TX,Brownsville,Cameron
+tx-coastal-bend,TX,Corpus Christi,Nueces
+tx-upper-coast,TX,Galveston,Galveston
+tx-panhandle,TX,Lubbock,Lubbock
+ok-oklahoma-city,OK,Oklahoma City,Oklahoma
+ks-wichita,KS,Wichita,Sedgwick
+ne-platte,NE,Kearney,Buffalo
+co-denver,CO,Denver,Denver
+co-gunnison,CO,Gunnison,Gunnison
+co-northeast,CO,Sterling,Logan
+wy-jackson,WY,Jackson,Teton
+mt-bozeman,MT,Bozeman,Gallatin
+mt-glacier,MT,Kalispell,Flathead
+id-boise,ID,Boise,Ada
+sd-black-hills,SD,Rapid City,Pennington
+nd-prairie-potholes,ND,Jamestown,Stutsman
+mn-minneapolis,MN,Minneapolis,Hennepin
+mn-duluth,MN,Duluth,St. Louis
+il-chicago,IL,Chicago,Cook
+mo-st-louis,MO,St. Louis,St. Louis
+mi-grayling,MI,Grayling,Crawford
+mi-whitefish-point,MI,Sault Ste. Marie,Chippewa
+oh-magee-marsh,OH,Port Clinton,Ottawa
+ny-adirondacks,NY,Lake Placid,Essex
+ny-new-york-city,NY,New York,New York
+nj-cape-may,NJ,Cape May,Cape May
+md-delmarva,MD,Ocean City,Worcester
+ma-boston,MA,Boston,Suffolk
+ma-cape-cod,MA,Hyannis,Barnstable
+nh-white-mountains,NH,North Conway,Carroll
+me-acadia,ME,Bar Harbor,Hancock
+nc-outer-banks,NC,Nags Head,Dare
+nc-asheville,NC,Asheville,Buncombe
+ga-savannah,GA,Savannah,Chatham
+fl-tallahassee,FL,Tallahassee,Leon
+fl-orlando,FL,Orlando,Orange
+fl-tampa,FL,Tampa,Hillsborough
+fl-miami,FL,Miami,Miami-Dade
+fl-everglades,FL,Homestead,Miami-Dade
+fl-key-west,FL,Key West,Monroe
+fl-dry-tortugas,FL,Key West,Monroe
+al-dauphin-island,AL,Mobile,Mobile
+la-new-orleans,LA,New Orleans,Orleans
+la-cameron,LA,Lake Charles,Calcasieu

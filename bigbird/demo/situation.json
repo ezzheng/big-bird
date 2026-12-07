@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-14",
+  "species_seen": ["Anna's Hummingbird", "Black Phoebe", "California Scrub-Jay", "Song Sparrow", "Mallard",
+                   "American Crow", "Red-tailed Hawk", "Snowy Egret", "Great Egret", "Marbled Godwit"],
+  "alerts": [
+    {"species": "Tropical Kingbird", "location": "Fort Mason", "first_reported": "2026-11-02",
+     "last_reported": "2026-11-08", "missed_on": ["2026-11-05"]},
+    {"species": "Harris's Sparrow", "location_name": "My street", "latitude": 37.43, "longitude": -122.17,
+     "first_reported": "2026-11-09"}
+  ]
+}

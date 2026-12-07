@@ -1,0 +1,18 @@
+{#- The home page, shown when the site is opened and from the "Big Bird" wordmark on every page: the
+    photograph beside the words (above them on a phone), what Big Bird does, the 3 steps (each linking to its pages), and
+    one button for the next thing to do: "Set up Big Bird" (and the demo) before a setup is saved, "Open This Week"
+    after. #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% block title %}Welcome{% endblock %}
+{% block main %}
+<div class="welcome">
+<div><h1>Big Bird</h1>
+<p class="lede">{{ w.welcome_lede() }}</p>
+<ol class="steps">{% for title, text, links in w.welcome_steps() %}<li><span><b>{{ title }}</b>{{ text }}<span class="step-links">{% for name, page_name in links %}<a href="{{ url_for(name) }}">{{ page_name }}</a>{% endfor %}</span></span></li>{% endfor %}</ol>
+{% if first_run %}{{ parts.setup_buttons() }}
+{% else %}<div class="btn-row"><a class="btn" href="{{ url_for('year') }}">Open Year</a></div>{% endif %}</div>
+<figure><img src="{{ url_for('static', filename='photo/black-necked-stilt-1120.webp') }}" srcset="{{ url_for('static', filename='photo/black-necked-stilt-640.webp') }} 640w, {{ url_for('static', filename='photo/black-necked-stilt-1120.webp') }} 1120w" sizes="(max-width: 760px) 100vw, 540px" width="1120" height="1391" alt="A Black-necked Stilt standing in still blue water, with its reflection">
+<figcaption class="note">Black-necked Stilt near Corte Madera. Photo: <a href="https://commons.wikimedia.org/wiki/File:Black-necked_Stilt_(Himantopus_mexicanus),_Corte_Madera.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption></figure>
+</div>
+{% endblock %}

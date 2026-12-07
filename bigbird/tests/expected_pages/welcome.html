@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Welcome · Big Bird</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/static/logo/favicon.ico" sizes="32x32">
+<link rel="icon" href="/static/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/static/logo/apple-touch-icon.png">
+<link rel="manifest" href="/static/site.webmanifest">
+
+
+<link rel="preload" href="/static/fonts/atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/national-park-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/theme.js"></script>
+</head><body>
+<header class="band"><div class="band-inner"><a class="wordmark" href="/"><img src="/static/logo/logo-white.svg" width="40" height="40" alt="">Big Bird</a>
+<nav aria-label="Main"><a href="/year">Year</a><a href="/next">Next</a><a href="/alerts">Alerts</a><a href="/setup">My Setup</a></nav>
+<a class="about-link" href="/about">About</a>
+<button class="theme" type="button" onclick="toggleTheme()" aria-label="Switch between light and dark"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.6" y1="4.6" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.4" y2="19.4"/><line x1="4.6" y1="19.4" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.4" y2="4.6"/></g></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button></div></header>
+<main>
+
+
+<div class="welcome">
+<div><h1>Big Bird</h1>
+<p class="lede">Plans your birding outings for a Big Year, week by week, to find the most new birds by Dec 31.</p>
+<ol class="steps"><li><span><b>Set up your year</b>Input where you are located, how you travel, and the birds already on your year list.<span class="step-links"><a href="/setup">My Setup</a></span></span></li><li><span><b>Plan your year</b>See the rest of your year week by week, up to 3 outings a week, and what it costs.<span class="step-links"><a href="/year">Year</a></span></span></li><li><span><b>Re-plan on the day</b>When you’re out birding, adapt your day-of plans based on what you actually see and relevant rare-bird alerts.<span class="step-links"><a href="/next">Next</a><a href="/alerts">Alerts</a></span></span></li></ol>
+<div class="btn-row"><a class="btn" href="/year">Open Year</a></div></div>
+<figure><img src="/static/photo/black-necked-stilt-1120.webp" srcset="/static/photo/black-necked-stilt-640.webp 640w, /static/photo/black-necked-stilt-1120.webp 1120w" sizes="(max-width: 760px) 100vw, 540px" width="1120" height="1391" alt="A Black-necked Stilt standing in still blue water, with its reflection">
+<figcaption class="note">Black-necked Stilt near Corte Madera. Photo: <a href="https://commons.wikimedia.org/wiki/File:Black-necked_Stilt_(Himantopus_mexicanus),_Corte_Madera.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></figcaption></figure>
+</div>
+
+</main>
+<footer><p class="note">Data: eBird Basic Dataset, Cornell Lab of Ornithology · Travel times: openrouteservice.org by HeiGIT · Map: OpenFreeMap, © OpenMapTiles, © OpenStreetMap contributors</p></footer>
+<div class="save-bar" aria-hidden="true" data-unsaved="Unsaved changes"><div class="save-bar-inner"><span>Unsaved changes</span><div class="save-bar-buttons"><button type="button" class="btn quiet" data-discard>Discard</button><button type="button" class="btn" data-save>Save changes</button></div></div></div>
+<script src="/static/forms.js"></script>
+<script src="/static/place.js"></script>
+
+</body></html>

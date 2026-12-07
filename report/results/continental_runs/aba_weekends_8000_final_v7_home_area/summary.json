@@ -1,0 +1,32 @@
+{
+  "receding_horizon": {
+    "years": 8,
+    "species": 397.125,
+    "money": 7733.174731721002,
+    "nights_away": 18.375,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 33.0,
+      "no_stays_or_infeasible": 1.0,
+      "starts_later": 17.0,
+      "went_home": 2.0
+    },
+    "forecast_january_1_species": 425.38300735966163
+  },
+  "ceiling": {
+    "years": 8,
+    "species": 457.0,
+    "money": 7990.76809062812,
+    "nights_away": 20.0,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 44.75,
+      "no_stays_or_infeasible": 1.125,
+      "starts_later": 4.125,
+      "went_home": 2.0
+    },
+    "forecast_january_1_species": 436.0842159564372,
+    "minus_receding_horizon": 59.875,
+    "plus_minus_95": 3.4746044787115182
+  }
+}

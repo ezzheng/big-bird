@@ -1,0 +1,2 @@
+# The staff site's web server, the one package it needs beyond the project's requirements.txt
+waitress==3.0.2

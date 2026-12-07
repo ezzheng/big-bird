@@ -1,0 +1,164 @@
+{#- Year, the first tab: the facts in the top bar (today, where you bird, money, what the plan costs, the
+    year list), the answer (new birds expected by Dec 31, one number), then the rest of the year one row per stretch
+    (bigbird/website/year_rows.py). A trip is one row with its dates, linking to its page; a week at home is one row of
+    its free days that opens on its outings (this week's on its outing cards with their controls, and other outings).
+    Trips already over fold into one line above; the next eight weeks show, then "Show the rest of the year"
+    (parts.long_list). #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% import "changes.html" as changes with context %}
+{% block title %}Year{% endblock %}
+{% block head %}{% if trips and trips.status == "running" %}<meta http-equiv="refresh" content="15">{% endif %}{% endblock %}
+{% block main %}
+{% macro alert_link(species) %}{{ url_for('alerts', alert=species) }}{% endmacro %}
+
+{#- This week opened: its outing cards, each with its own controls (changes.html), a line for each outing
+    skipped or done with the control that undoes it, and other outings. Busy and free days are set in My Setup's
+    calendar. #}
+{% macro this_week(row=none) %}
+{{ parts.warnings(data.warnings) }}
+{% for day, kind, stops in week.gone %}{{ changes.outing_gone(day, kind, stops) }}{% endfor %}
+{% if week.outings %}{% for outing in week.outings %}{{ parts.outing_card(outing, data, alert_link, controls=week.controls[outing.day|string]) }}{% endfor %}
+{#- a week whose days left are all on its trip has no "no outing" line: the trip block under it is what the
+    week holds, and the line would read as if the week were over #}
+{% elif data.kind != "outing" and not (data.kind == "no day" and row and row.trip) %}{% set answer = w.home_outside_reason() if home_outside() else w.no_outing(data, trips is not none) %}<p class="row-answer"><b>{{ answer[0] }}.</b> {{ answer[1] }}</p>
+{% if data.kind == "nothing" %}<p>{{ w.patch_birding(data.alerts_in_range) }}</p>{% endif %}{% endif %}
+{% set others = data.also_good %}
+{% if data.kind == "stay home" and others %}{{ parts.outing_card(others[0], data, alert_link, w.go_anyway_label()) }}{% endif %}
+{% if data.no_second_outing %}<p>{{ w.no_second_outing(data.no_second_outing) }}</p>{% endif %}
+{% endmacro %}
+
+{#- This week's other outings, last in the week: after its outing cards and any part of a trip in it, so the
+    week's plan reads first #}
+{% macro other_outings() %}{% set others = data.also_good %}{% if data.kind == "stay home" and others %}{% set others = others[1:] %}{% endif %}
+{% if others %}<details class="more" id="other-outings"><summary>{{ w.alternative_outings_heading() }}</summary>
+<p class="note">{{ w.other_outings_footer() }}</p>
+<table class="plain-rows">
+{% for option in others %}<tr><td><p>{{ parts.stops_line(option.stops) }}</p><p class="small">{{ w.other_outing_line(option) }}</p></td><td class="num-col">{{ w.about_birds(option.expected_new_species) }}</td></tr>
+{% endfor %}</table>
+</details>{% endif %}
+{% endmacro %}
+
+{#- One week: its dates, what it holds, its new birds and the chevron. Every week opens in place the same
+    way (home, trip, or both), on its items in day order: the home outings (this week's as full cards) and the part of any
+    trip in it, a trip block whose only link away is "Open the trip". The week's map sits at the right on a laptop and
+    above the items on a phone. Today's week is tinted and marked for screen readers (aria-current="date"). #}
+{% macro booked_mark() %}<span class="booked-mark"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ w.booked_mark() }}</span>{% endmacro %}{% macro week_line(row) %}{% set done = week.done if row.now else 0 %}<span class="row-dates">{{ w.week_label(row.first, row.last) }}</span><span class="row-what"><span class="what-long">{{ w.week_what(row["items"], False, done) }}</span><span class="what-short" aria-hidden="true">{{ w.week_what(row["items"], True, done) }}</span>{% set marked = namespace(any=false) %}{% for item in row["items"] if item.kind == "trip" and trip_booked(item.trip) %}{% set marked.any = true %}{% endfor %}{% if marked.any %}{{ booked_mark() }}{% endif %}</span><span class="row-new">{{ w.week_row_birds(row.new, row["items"]) }}</span><span class="sum-chevron" aria-hidden="true"></span>{% endmacro %}
+{% macro trip_block(item) %}<section class="trip-block"><header><p class="kicker">{{ w.trip_block_kicker(item) }}</p>
+<h3>{{ w.trip_block_heading(item) }}{% if trip_booked(item.trip) %} {{ booked_mark() }}{% endif %}</h3></header>
+<p>{{ w.trip_block_dates(item) }}</p>
+<p>{{ w.trip_block_birds(item) }}</p>
+<p class="open-trip"><a href="{{ url_for('trip', number=item.trip.number) }}">{{ w.open_the_trip() }}</a></p></section>{% endmacro %}
+{% macro week_body(row) %}<div class="row-body{% if row.map %} with-map{% endif %}">
+{% if row.map %}<figure class="week-map">{{ parts.map_box("map-" ~ row.id, w.week_map_label(row.first, row.last), True) }}<figcaption class="note">{{ w.week_map_caption(row["items"]) }}</figcaption></figure>{% endif %}
+<div class="week-items">{% if row.now %}{{ this_week(row) }}{% for item in row["items"] if item.kind == "trip" %}{{ trip_block(item) }}{% endfor %}{{ other_outings() }}
+{% elif row["items"] %}{% for item in row["items"] %}{% if item.kind == "trip" %}{{ trip_block(item) }}
+{% else %}<article class="outing outing-light"><p class="kicker">{{ w.week_outing_kicker(loop.index, row["items"]|selectattr("kind", "equalto", "outing")|list|length) }}</p>
+<p>{{ parts.stops_line(item.stops) }}</p><p>{{ w.row_birds(item.new) }}</p></article>{% endif %}{% endfor %}
+{% else %}<p>{{ w.year_week_none(row.none_reason)|links }}</p>{% endif %}</div></div>{% endmacro %}
+{% macro week_row(row) %}<details class="year-row-open week-row{% if row.now %} now{% endif %}{% if row.trip %} has-trip{% endif %}" id="{{ row.id }}"{% if row.map %} data-map="{{ row.map|tojson|forceescape }}"{% endif %}{% if row.id == opened or (row.now and (week.error or week.saved or change_note)) %} open{% endif %}>
+<summary class="year-row"{% if row.now %} aria-current="date"{% endif %}>{{ week_line(row) }}</summary>
+{{ week_body(row) }}
+</details>{% endmacro %}
+
+{{ parts.road_notice() }}{{ parts.outside_notice() }}
+<dl class="context">
+<div><dt>Today</dt><dd>{{ w.day(data.date) }}</dd></div>
+{% set booked = booked_money_now() if trips else none %}<div><dt>{{ w.money_label("trips" if trips else "home") }}</dt><dd>{{ w.money_fact(data.money_left) }}</dd></div>
+{% if booked %}<div><dt>Booked</dt><dd>{{ w.booked_split(booked, data.money_left) }}</dd></div>{% set left_new = w.left_for_new_trips(booked, data.money_left) %}{% if left_new %}<div><dt>Left for new trips</dt><dd>{{ left_new }}</dd></div>{% endif %}{% endif %}
+{% if trips and trips.season %}<div><dt>Plan costs</dt><dd>{{ w.plan_money_fact(trips.season.money_planned) }}</dd></div>
+<div><dt>Nights away</dt><dd>{{ w.plural(trips.season.nights_away, "night") }}</dd></div>
+{% elif data.money_planned is not none %}<div><dt>Plan costs</dt><dd>{{ w.plan_money_fact(data.money_planned) }}</dd></div>{% endif %}
+<div><dt>Year list</dt><dd>{{ w.plural(data.year_list, "species", "species") }}</dd></div>
+{% if trips and trips.updated and trips.away %}<div><dt>Planned</dt><dd>{{ w.planned_before_trip(trips.updated) }}</dd></div>
+{% elif trips and trips.updated %}<div><dt>Updated</dt><dd>{{ w.updated_at(trips.updated) }}</dd></div>{% endif %}
+<div class="context-link"><a href="{{ url_for('setup') }}">{{ w.change_in_setup() }}</a></div>
+</dl>
+{% if trips and trips.season and trips.season.booked_over_money %}{% set over_cost = booked if booked is not none else trips.season.booked_over_money.cost %}{% if over_cost|round > trips.season.booked_over_money.left|round %}<p class="notice" role="status">{{ w.money_under_booked(over_cost, True)|links }}</p>{% endif %}{% endif %}{% if trips and trips.status != "idle" %}<p class="notice" role="status">{{ w.year_plan_status(trips.status, trips.season is not none, trips.away, plan_seconds()) }}</p>{% endif %}
+<section class="hero">
+{% if trips and trips.season %}{% set total = trips.combined if trips.combined is defined else trips.season.expected_by_dec31 %}
+<p class="hero-line"><span class="big">{{ w.headline_number(total) }}</span> new birds expected by Dec 31{{ parts.info("year_total_trips") }}</p>
+{% if not trips.season.trips and not trips.season.nights_away %}<p class="since-line">{{ w.no_trips_planned() }}</p>{% endif %}
+{% if replanned %}<p class="since-line">{{ w.replanned_line(replanned) }}</p>{% endif %}
+{% if since %}<p class="since-line">{{ w.since_line(since, today.isoformat()) }}</p>{% endif %}
+{% if suggestion %}<section class="verdict suggestion"><h2>{{ w.suggestion_heading(suggestion) }}</h2>
+<p>{{ w.suggestion_line(suggestion) }}</p>
+<form method="post" action="{{ url_for('year_plan_choice') }}" class="btn-row">{{ stamp() }}<button class="btn" type="submit" name="action" value="use">{{ w.use_new_plan() }}</button><button class="btn ghost" type="submit" name="action" value="keep">{{ w.keep_my_plan() }}</button></form></section>
+{% elif used_new %}<form method="post" action="{{ url_for('year_plan_choice') }}" class="used-new">{{ stamp() }}<p class="small">{{ w.using_new_plan() }} <button class="btn quiet" type="submit" name="action" value="undo">{{ w.undo() }}</button></p></form>{% endif %}
+{#- While the year plan is made: the loaded page's layout held still, with the headline in its place, a
+    quiet placeholder for the number, the line under it, and quiet week rows of the loaded rows' size below; no shimmer #}
+{% elif trips %}<p class="hero-line"><span class="big placeholder-number" aria-hidden="true">00</span> new birds expected by Dec 31</p>
+<p class="since-line">{{ w.year_plan_first() }}</p>
+{% else %}<p class="hero-line"><span class="big">{{ w.headline_number(data.expected_by_dec31) }}</span> new birds expected by Dec 31{{ parts.info("year_total") }}</p>
+{#- what trips would add, planned in the background on the first visit. A status line of the same height
+    holds its place from the first load, so the line never pushes the page down when it arrives on a later load #}
+{% if preview and preview.working %}<p class="since-line trips-preview" role="status">{{ w.trips_preview_working() }}</p>
+{% elif preview %}<p class="since-line trips-preview">{{ w.trips_would_add(preview, data.expected_by_dec31)|links }}</p>{% endif %}
+{% endif %}
+</section>
+{% if not trips or trips.season %}
+<section class="year-list">
+{% if past %}<details class="past-fold" id="past"><summary class="year-row past-line"><span class="row-what">{{ w.year_past_heading(past) }}</span><span class="sum-chevron" aria-hidden="true"></span></summary>
+<ol class="year-rows">{% for entry in past %}<li><div class="year-row past-row"><span class="row-dates">{{ w.date_range(entry.first, entry.last) }}</span><span class="row-what">{{ w.year_past_row(entry) }}</span></div></li>{% endfor %}</ol>
+</details>{% endif %}
+{% set weeks_line = w.year_weeks_line(data.date) %}{% if weeks_line %}<p class="note">{{ weeks_line }}</p>{% endif %}
+{#- ordinary week rows: the next weeks, then the later ones behind "Show the rest of the year", a <details>
+    that opens in place without a script; open at once when the address asks for a later week #}
+<ol class="year-rows">{% for row in weeks %}<li>{{ week_row(row) }}</li>{% endfor %}</ol>
+{% if later_weeks %}<details class="show-rest year-rest" id="rest-of-year"{% if later_open %} open{% endif %}><summary><span class="show-closed">{{ w.show_rest_of_year() }}</span><span class="show-open">{{ w.show_fewer() }}</span></summary>
+<ol class="year-rows">{% for row in later_weeks %}<li>{{ week_row(row) }}</li>{% endfor %}</ol></details>{% endif %}
+<p class="note">{{ w.year_plan_note(trips.away if trips else None) }}</p>
+</section>
+{% else %}<section class="year-list" aria-hidden="true"><ol class="year-rows">{% for n in range(8) %}<li><div class="year-row placeholder-row"><span class="row-dates"><span class="bar"></span></span><span class="row-what"><span class="bar"></span></span><span class="row-new"><span class="bar"></span></span></div></li>{% endfor %}</ol></section>
+{% endif %}
+{% endblock %}
+{% block scripts %}<script>
+{% if preview and preview.working %}// WHAT TRIPS WOULD ADD, PUT IN PLACE WHEN IT IS READY (home-only Year): while the preview is worked out in the background, this page
+// fetches itself every 15 s and swaps in only the finished line, so an open week, the scroll and the maps stay as they are (a
+// reload of the whole page closed the week being read). It stops once the line is in, or after 40 tries (10 minutes).
+(function () {
+  var line = document.querySelector('.trips-preview[role="status"]');
+  if (!line || !window.fetch || !window.DOMParser) return;
+  var tries = 0;
+  function look() {
+    tries += 1;
+    fetch(location.href, { credentials: "same-origin" }).then(function (response) { return response.text(); }).then(function (html) {
+      var fresh = new DOMParser().parseFromString(html, "text/html").querySelector(".trips-preview");
+      if (fresh && !fresh.hasAttribute("role")) { line.replaceWith(document.importNode(fresh, true)); return; }
+      if (tries < 40) setTimeout(look, 15000);
+    }).catch(function () { if (tries < 40) setTimeout(look, 15000); });
+  }
+  setTimeout(look, 15000);
+})();
+{% endif %}// EACH WEEK'S MAP IS DRAWN WHEN ITS ROW FIRST OPENS (a year of maps at once would load every row's tiles): drawMap once per row,
+// after the deferred map scripts (DOMContentLoaded)
+addEventListener("DOMContentLoaded", function () {
+  // A WEEK'S MAP LIVES ONLY WHILE ITS WEEK IS OPEN AND ON OR NEAR THE SCREEN (map.js releaseMap: a browser keeps about 16 maps
+  // alive and blanks the oldest). Drawn when an open week comes within 600 px of the view, freed when it leaves or closes.
+  var live = {};
+  function draw(row) {
+    if (live[row.id] || !row.open || !row.dataset.map || typeof drawMap !== "function") return;
+    live[row.id] = drawMap("map-" + row.id, JSON.parse(row.dataset.map)) || "none";
+  }
+  function release(row) {
+    if (live[row.id] && live[row.id] !== "none" && typeof releaseMap === "function") releaseMap(live[row.id], "map-" + row.id);
+    delete live[row.id];
+  }
+  var near = {};
+  var watch = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var row = entry.target.closest("details.week-row");
+      near[row.id] = entry.isIntersecting;
+      if (entry.isIntersecting) draw(row); else release(row);
+    });
+  }, { rootMargin: "600px 0px" }) : null;
+  document.querySelectorAll("details.week-row[data-map]").forEach(function (row) {
+    var box = document.getElementById("map-" + row.id);
+    row.addEventListener("toggle", function () {
+      if (!row.open) { release(row); return; }
+      if (!watch || near[row.id]) draw(row);
+    });
+    if (watch && box) watch.observe(box); else draw(row);
+  });
+});
+</script>{% endblock %}

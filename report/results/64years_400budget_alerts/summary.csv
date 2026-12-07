@@ -1,0 +1,4 @@
+planner,mean_species,std_species,standard_error,min_species,max_species,mean_rare_species,mean_trips,mean_hours,mean_money_spent,seconds_per_decision
+Receding horizon (ignores alerts),176.0938,4.6213,0.5777,164.0000,185.0000,1.6406,11.6406,63.3213,397.3775,0.0570
+Receding horizon,176.1250,5.0474,0.6309,161.0000,187.0000,3.0000,11.7188,62.9451,397.8732,0.1868
+Oracle (knows presence),177.5000,5.3065,0.6633,164.0000,190.0000,5.0938,11.3438,61.9065,397.6775,0.1175

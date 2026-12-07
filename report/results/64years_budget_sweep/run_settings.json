@@ -1,0 +1,48 @@
+{
+  "run_on": "2026-11-24T18:49:20",
+  "command": "python -m research.experiments.run budgets --tables data_share/bay_area_2016_2024 --world-tables data_share/bay_area_2025 --alerts --profile research/profiles/stanford_car_budget.json --planners greedy,paced,horizon --years 64 --workers 4 --out data/results/64years_budget_sweep",
+  "code_commit": "7043572e1ceb192cca08771ccd57c7a216331bc7",
+  "uncommitted_changes": true,
+  "python": "3.13.15",
+  "numpy": "2.1.3",
+  "matplotlib": "3.10.0",
+  "road_times": {
+    "car": "2026-11-24"
+  },
+  "experiment": "budgets",
+  "tables": "data_share/bay_area_2016_2024",
+  "world_tables": "data_share/bay_area_2025",
+  "profile_file": "research/profiles/stanford_car_budget.json",
+  "profile": {
+    "name": "Stanford birder (car, $400 a year)",
+    "home_latitude": 37.4275,
+    "home_longitude": -122.1697,
+    "travel_mode": "car",
+    "annual_budget_dollars": 400.0,
+    "outing_hours_limit": 8,
+    "hours_birding_per_visit": 1.5,
+    "max_stops_per_outing": 3,
+    "max_distance_from_home_km": null,
+    "travel_folder": "data/travel",
+    "outings_per_week": 1
+  },
+  "alerts": true,
+  "number_of_years": 64,
+  "seed": 0,
+  "planners": [
+    "greedy",
+    "paced",
+    "horizon"
+  ],
+  "reference": "horizon",
+  "budgets": [
+    100.0,
+    200.0,
+    300.0,
+    400.0,
+    600.0,
+    800.0,
+    1000.0,
+    1500.0
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Stanford birder (car, $800 a year)",
+  "home_latitude": 37.4275,
+  "home_longitude": -122.1697,
+  "travel_mode": "car",
+  "annual_budget_dollars": 800,
+  "outing_hours_limit": 8,
+  "hours_birding_per_visit": 1.5,
+  "max_stops_per_outing": 3,
+  "max_distance_from_home_km": null
+}

@@ -1,0 +1,193 @@
+planner,year,final_species,rare_species,money_spent,number_of_trips,hours,seconds_per_decision
+Receding horizon (ignores alerts),0,173,0,399.96,13,65.17,0.0889
+Receding horizon (ignores alerts),1,172,2,399.58,11,63.17,0.0818
+Receding horizon (ignores alerts),2,175,1,395.12,13,64.21,0.0809
+Receding horizon (ignores alerts),3,182,0,399.13,11,60.62,0.0756
+Receding horizon (ignores alerts),4,181,1,391.58,11,62.61,0.0738
+Receding horizon (ignores alerts),5,178,1,394.59,11,57.68,0.0464
+Receding horizon (ignores alerts),6,178,3,399.52,10,57.89,0.0684
+Receding horizon (ignores alerts),7,170,4,398.61,12,67.80,0.0472
+Receding horizon (ignores alerts),8,175,1,395.62,11,62.72,0.0430
+Receding horizon (ignores alerts),9,172,1,399.88,11,61.52,0.0447
+Receding horizon (ignores alerts),10,170,2,397.73,11,63.43,0.0440
+Receding horizon (ignores alerts),11,170,1,399.27,12,64.35,0.0431
+Receding horizon (ignores alerts),12,175,1,399.40,12,62.47,0.0433
+Receding horizon (ignores alerts),13,179,3,396.74,13,67.66,0.0390
+Receding horizon (ignores alerts),14,175,2,399.38,11,59.49,0.0509
+Receding horizon (ignores alerts),15,171,0,397.67,13,70.51,0.0585
+Receding horizon (ignores alerts),16,176,2,393.27,10,57.40,0.0875
+Receding horizon (ignores alerts),17,182,3,399.53,10,59.95,0.0821
+Receding horizon (ignores alerts),18,164,2,397.70,11,64.84,0.0759
+Receding horizon (ignores alerts),19,176,3,399.84,12,62.36,0.0716
+Receding horizon (ignores alerts),20,176,1,399.26,12,66.30,0.0737
+Receding horizon (ignores alerts),21,175,1,395.88,13,63.46,0.0617
+Receding horizon (ignores alerts),22,177,1,397.82,13,66.86,0.0498
+Receding horizon (ignores alerts),23,170,0,398.47,11,63.29,0.0521
+Receding horizon (ignores alerts),24,174,3,395.21,12,67.56,0.0535
+Receding horizon (ignores alerts),25,171,1,399.03,12,64.00,0.0450
+Receding horizon (ignores alerts),26,179,2,398.68,13,64.08,0.0622
+Receding horizon (ignores alerts),27,175,2,399.92,12,61.20,0.0545
+Receding horizon (ignores alerts),28,178,1,399.66,12,63.02,0.0436
+Receding horizon (ignores alerts),29,171,1,390.94,11,62.55,0.0541
+Receding horizon (ignores alerts),30,185,2,395.16,11,61.04,0.0572
+Receding horizon (ignores alerts),31,180,2,392.14,12,61.76,0.0268
+Receding horizon (ignores alerts),32,178,2,397.16,12,63.87,0.0949
+Receding horizon (ignores alerts),33,178,2,391.64,11,61.32,0.0912
+Receding horizon (ignores alerts),34,177,4,399.48,11,63.00,0.0751
+Receding horizon (ignores alerts),35,175,0,399.08,10,61.85,0.0662
+Receding horizon (ignores alerts),36,182,5,399.66,12,63.87,0.0650
+Receding horizon (ignores alerts),37,183,3,398.43,9,56.96,0.0644
+Receding horizon (ignores alerts),38,180,0,393.68,13,67.29,0.0603
+Receding horizon (ignores alerts),39,176,0,396.23,10,62.22,0.0466
+Receding horizon (ignores alerts),40,175,1,396.67,12,66.10,0.0395
+Receding horizon (ignores alerts),41,177,0,394.56,11,59.98,0.0417
+Receding horizon (ignores alerts),42,180,2,399.19,11,63.14,0.0351
+Receding horizon (ignores alerts),43,170,3,398.56,12,64.62,0.0596
+Receding horizon (ignores alerts),44,178,2,398.20,12,62.53,0.0526
+Receding horizon (ignores alerts),45,182,3,399.58,13,69.08,0.0498
+Receding horizon (ignores alerts),46,176,1,399.56,10,60.13,0.0463
+Receding horizon (ignores alerts),47,171,2,399.24,12,60.50,0.0418
+Receding horizon (ignores alerts),48,175,0,396.80,13,67.20,0.0898
+Receding horizon (ignores alerts),49,172,0,399.04,11,64.58,0.0757
+Receding horizon (ignores alerts),50,178,3,395.33,11,62.45,0.0628
+Receding horizon (ignores alerts),51,166,0,394.93,12,63.78,0.0544
+Receding horizon (ignores alerts),52,174,1,395.12,14,68.38,0.0379
+Receding horizon (ignores alerts),53,174,2,398.40,12,62.88,0.0389
+Receding horizon (ignores alerts),54,172,1,397.52,13,66.69,0.0363
+Receding horizon (ignores alerts),55,185,0,395.56,11,62.52,0.0513
+Receding horizon (ignores alerts),56,184,1,398.60,12,66.12,0.0505
+Receding horizon (ignores alerts),57,183,4,396.79,11,62.96,0.0518
+Receding horizon (ignores alerts),58,170,1,399.28,12,65.80,0.0451
+Receding horizon (ignores alerts),59,178,3,392.88,12,63.51,0.0422
+Receding horizon (ignores alerts),60,178,4,398.77,11,60.99,0.0517
+Receding horizon (ignores alerts),61,173,1,398.92,12,64.39,0.0469
+Receding horizon (ignores alerts),62,183,3,399.76,11,61.06,0.0519
+Receding horizon (ignores alerts),63,182,1,397.26,13,61.82,0.0469
+Receding horizon,0,187,8,399.99,9,55.27,0.1674
+Receding horizon,1,177,4,398.22,12,63.93,0.1703
+Receding horizon,2,179,4,398.61,12,60.13,0.2710
+Receding horizon,3,180,2,399.74,12,65.64,0.2166
+Receding horizon,4,178,4,398.53,11,59.31,0.1551
+Receding horizon,5,175,4,393.92,10,55.09,0.2017
+Receding horizon,6,176,2,399.42,10,59.90,0.2012
+Receding horizon,7,175,1,399.43,13,67.64,0.1718
+Receding horizon,8,180,4,398.48,11,61.35,0.1984
+Receding horizon,9,177,4,398.32,13,64.29,0.1665
+Receding horizon,10,178,4,395.54,11,59.57,0.2344
+Receding horizon,11,171,3,398.60,11,57.53,0.1694
+Receding horizon,12,168,7,395.60,15,66.28,0.1595
+Receding horizon,13,178,6,393.68,13,66.67,0.1624
+Receding horizon,14,166,3,398.70,12,59.75,0.1686
+Receding horizon,15,176,3,390.63,13,70.22,0.1585
+Receding horizon,16,175,2,399.28,10,58.01,0.1845
+Receding horizon,17,177,5,398.96,11,60.90,0.1872
+Receding horizon,18,171,4,399.29,10,55.86,0.2428
+Receding horizon,19,178,5,398.01,11,60.82,0.2245
+Receding horizon,20,181,1,395.02,12,67.37,0.2113
+Receding horizon,21,174,1,397.76,13,63.85,0.1832
+Receding horizon,22,172,4,399.56,11,64.60,0.2450
+Receding horizon,23,173,5,393.70,12,63.97,0.1848
+Receding horizon,24,170,3,398.86,10,60.20,0.2093
+Receding horizon,25,174,2,398.79,11,62.94,0.2043
+Receding horizon,26,184,6,398.02,14,67.90,0.1595
+Receding horizon,27,172,1,399.40,13,65.65,0.1951
+Receding horizon,28,180,2,399.19,12,63.10,0.1970
+Receding horizon,29,175,2,397.93,12,62.16,0.1818
+Receding horizon,30,170,4,397.11,15,66.49,0.1616
+Receding horizon,31,168,2,399.68,12,60.77,0.1317
+Receding horizon,32,180,4,396.50,13,65.36,0.1567
+Receding horizon,33,182,2,399.51,13,67.24,0.1832
+Receding horizon,34,186,5,398.96,12,64.22,0.2618
+Receding horizon,35,175,0,398.20,10,59.94,0.1815
+Receding horizon,36,178,5,399.77,11,63.33,0.2172
+Receding horizon,37,178,3,398.85,9,56.99,0.1483
+Receding horizon,38,163,1,399.19,12,65.85,0.1584
+Receding horizon,39,174,2,399.60,10,60.47,0.2138
+Receding horizon,40,172,0,397.70,13,68.58,0.1676
+Receding horizon,41,180,4,396.58,12,65.62,0.1848
+Receding horizon,42,176,2,398.13,13,69.43,0.1621
+Receding horizon,43,177,5,399.24,10,60.72,0.1349
+Receding horizon,44,176,2,399.48,11,61.08,0.1686
+Receding horizon,45,183,1,396.16,11,60.96,0.2084
+Receding horizon,46,175,3,399.35,13,66.72,0.1857
+Receding horizon,47,178,1,399.57,11,62.85,0.1901
+Receding horizon,48,180,0,396.80,13,67.20,0.1623
+Receding horizon,49,179,2,398.91,11,59.24,0.1755
+Receding horizon,50,187,3,399.96,13,63.81,0.1877
+Receding horizon,51,170,2,395.43,10,59.70,0.1819
+Receding horizon,52,174,3,394.87,12,63.98,0.1694
+Receding horizon,53,177,2,397.52,11,59.62,0.2037
+Receding horizon,54,174,3,396.05,13,68.99,0.1631
+Receding horizon,55,180,4,399.49,11,62.46,0.2225
+Receding horizon,56,173,2,398.62,13,68.86,0.1704
+Receding horizon,57,176,3,398.40,10,59.52,0.1630
+Receding horizon,58,178,3,398.54,12,66.99,0.2260
+Receding horizon,59,161,2,394.12,11,55.96,0.1585
+Receding horizon,60,176,6,397.00,11,60.80,0.1891
+Receding horizon,61,181,3,399.13,11,61.53,0.1891
+Receding horizon,62,177,1,398.75,13,67.39,0.2090
+Receding horizon,63,181,1,395.52,14,65.94,0.1840
+Oracle (knows presence),0,183,10,398.52,11,61.41,0.1083
+Oracle (knows presence),1,185,7,397.97,14,69.38,0.1209
+Oracle (knows presence),2,183,6,399.16,13,69.24,0.1628
+Oracle (knows presence),3,175,1,399.30,12,64.37,0.1336
+Oracle (knows presence),4,172,3,398.48,10,58.98,0.1065
+Oracle (knows presence),5,171,5,398.78,12,60.96,0.1097
+Oracle (knows presence),6,177,6,396.16,10,59.84,0.1087
+Oracle (knows presence),7,172,4,397.68,13,68.83,0.1038
+Oracle (knows presence),8,184,5,399.73,12,65.66,0.1143
+Oracle (knows presence),9,177,4,399.77,12,67.87,0.1118
+Oracle (knows presence),10,175,8,399.00,11,63.65,0.1067
+Oracle (knows presence),11,172,2,399.98,12,62.37,0.1063
+Oracle (knows presence),12,164,6,394.89,13,61.65,0.1126
+Oracle (knows presence),13,182,5,399.31,13,67.06,0.1345
+Oracle (knows presence),14,174,7,398.68,12,62.72,0.1178
+Oracle (knows presence),15,182,5,393.76,11,62.16,0.0902
+Oracle (knows presence),16,181,8,396.40,11,59.03,0.1185
+Oracle (knows presence),17,175,9,398.49,10,58.53,0.1124
+Oracle (knows presence),18,179,8,399.69,12,62.09,0.1635
+Oracle (knows presence),19,176,3,399.36,11,63.21,0.1171
+Oracle (knows presence),20,175,4,396.76,10,56.23,0.1196
+Oracle (knows presence),21,178,3,398.58,13,65.43,0.1360
+Oracle (knows presence),22,178,7,396.88,11,62.90,0.1502
+Oracle (knows presence),23,185,4,393.74,11,62.46,0.1211
+Oracle (knows presence),24,172,4,399.64,11,59.84,0.1118
+Oracle (knows presence),25,173,7,397.89,12,61.23,0.1199
+Oracle (knows presence),26,182,6,390.03,11,59.25,0.0957
+Oracle (knows presence),27,184,5,398.16,12,58.60,0.1357
+Oracle (knows presence),28,182,8,399.10,12,63.96,0.1377
+Oracle (knows presence),29,177,3,397.23,11,61.10,0.1258
+Oracle (knows presence),30,186,5,399.67,11,61.61,0.0950
+Oracle (knows presence),31,177,4,396.78,11,57.29,0.0767
+Oracle (knows presence),32,178,5,398.13,13,66.65,0.1219
+Oracle (knows presence),33,190,7,398.36,14,70.10,0.1272
+Oracle (knows presence),34,185,6,393.40,11,62.91,0.1731
+Oracle (knows presence),35,175,5,392.37,10,58.95,0.1253
+Oracle (knows presence),36,170,8,395.55,9,55.34,0.1195
+Oracle (knows presence),37,176,3,398.27,11,61.28,0.0906
+Oracle (knows presence),38,172,6,396.36,12,63.92,0.0793
+Oracle (knows presence),39,172,2,399.98,11,58.39,0.0969
+Oracle (knows presence),40,175,2,399.88,12,62.21,0.1208
+Oracle (knows presence),41,177,2,393.68,10,59.86,0.1163
+Oracle (knows presence),42,175,5,399.51,12,65.68,0.1145
+Oracle (knows presence),43,176,9,396.79,11,62.95,0.1010
+Oracle (knows presence),44,180,5,397.86,11,60.86,0.1090
+Oracle (knows presence),45,182,8,399.80,12,67.74,0.1584
+Oracle (knows presence),46,175,4,392.35,11,64.09,0.1175
+Oracle (knows presence),47,173,5,398.17,11,57.57,0.1062
+Oracle (knows presence),48,171,3,399.72,12,62.47,0.1094
+Oracle (knows presence),49,173,1,399.33,10,59.95,0.1118
+Oracle (knows presence),50,179,6,397.60,9,55.12,0.1925
+Oracle (knows presence),51,177,4,399.29,10,59.66,0.0992
+Oracle (knows presence),52,179,5,397.37,12,63.78,0.1113
+Oracle (knows presence),53,173,6,394.91,12,60.90,0.1137
+Oracle (knows presence),54,181,5,396.88,9,55.33,0.0977
+Oracle (knows presence),55,189,6,398.10,11,61.50,0.1264
+Oracle (knows presence),56,186,4,399.81,12,63.66,0.1296
+Oracle (knows presence),57,178,6,398.90,10,56.56,0.0883
+Oracle (knows presence),58,174,2,398.24,11,62.86,0.1235
+Oracle (knows presence),59,170,6,399.72,11,60.97,0.1014
+Oracle (knows presence),60,167,6,399.51,9,55.61,0.1211
+Oracle (knows presence),61,179,7,396.24,11,58.99,0.1095
+Oracle (knows presence),62,182,4,397.41,11,61.20,0.1123
+Oracle (knows presence),63,183,1,398.29,14,66.08,0.1124

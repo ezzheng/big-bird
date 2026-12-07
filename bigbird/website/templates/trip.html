@@ -1,0 +1,106 @@
+{#- A trip (/trip/N, bigbird/website/trip_page.py; also Next on a trip, today_page.py), shown by Next and
+    linked from Year, on the layout Next uses for an outing day: 1. the kind tag ("Day 3 of 7 · your Brownsville trip",
+    "In 2 days · your Brownsville trip"); 2. the summary line; 3. the map (beside the days on a laptop, staying in view;
+    above them on a phone); 4. the day's cards; 5. the actions; 6. "After that".
+    live (a day of the trip): today first and open (its travel and its outing card, with its Done tick), then every day of
+    the trip folded to one line (date, place, new birds, a tick when done; a flight opens to its card), the outing days
+    from today on as last planned again. Not begun: every day open, with the trip's own controls ("I've booked this",
+    "Skip this trip"). printing: the print view the PDF is made from (no band, no map, every day and More open, no ticks).
+    next_mode: shown by Next (no "‹ Year"; "Plan an outing today" when the trip comes next). #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% import "changes.html" as changes with context %}
+{% block title %}{% if next_mode %}Next{% elif trip %}{{ w.trip_title(trip.number) }}{% else %}Trip{% endif %}{% endblock %}
+{% block main %}
+{#- Update the rest of this trip (a day of the trip): every outing day left is planned again
+    (trip_day.plan_rest_of_trip) from the Done ticks, the birds seen today, the hotspots done earlier today and today's
+    times. On a day of travel that reaches the next place they sleep (arriving), or on the way home day (leaving: the place
+    they slept last), the same form also plans an outing there today #}
+{% macro update_rest() %}{% set today_done = card and outing_done(card.outing, trip.done.get(card.date, [])) %}<form method="post" action="{{ url_for('next') }}" class="saving">{{ stamp() }}
+<details class="change" id="today-change">{{ parts.change_summary(w.update_trip_heading(), w.trip_update_values(none if today_done else clock.leaving, clock.back_by, (inputs.seen or [])|length, (inputs.done or [])|length)) }}<div class="panel">
+<p class="hint">{{ w.arrival_day_hint(arriving) if arriving else (w.leaving_day_hint(leaving) if leaving else w.update_trip_hint()) }}</p>
+{#- today's outing ticked Done: the times were today's outing's, so they are not asked #}
+{% if today_done %}<p class="hint">{{ w.today_done_update_hint() }}</p>{% else %}<div class="field-row"><div class="field"><label for="leaving">Leaving at</label>{{ parts.select("leaving", times, clock.leaving.strftime("%H:%M")) }}</div>
+<div class="field"><label for="back_by">Back by</label>{{ parts.select("back_by", times, clock.back_by.strftime("%H:%M")) }}</div></div>
+{% if card or arriving or leaving %}<p class="hint">{{ w.back_by_hint(card.outing.place if card else (arriving or leaving), leaving) }}</p>{% endif %}{% endif %}
+<div class="field"><span class="label">Seen today{{ parts.info("", w.trip_seen_tip()) }}</span>{{ parts.picker("seen", "checkbox", [(none, species)], inputs.seen or [], "species", "Seen today", "ticked") }}</div>
+<div class="field"><span class="label">Done earlier today</span><p class="hint">{{ w.trip_done_hint() }}</p>{{ parts.picker("done", "checkbox", [(none, places)], inputs.done or [], "hotspots", "Done earlier today") }}</div>
+<div class="save-row"><button class="btn" type="submit" name="action" value="replan">{{ w.update_trip_button() }}</button>{% if inputs %}<button class="btn quiet" type="submit" name="action" value="clear">Clear today</button>{% endif %}<span class="save-state" aria-live="polite"></span></div>
+</div></details>
+</form>{% if year_now is not none %}<p class="small year-line">{{ w.trip_year_line(year_now, year_was) }}</p>{% endif %}{% endmacro %}
+{#- The trip's own controls: before it starts, changes.html trip_controls ("I've booked this", a toggle,
+    after which the trip never moves; "Skip this trip" only while it is not booked); once it has begun, "I didn't go on
+    this trip" #}
+{% macro trip_controls() %}{% if trip.under_way %}<div class="trip-controls no-print">
+<form method="post" action="{{ url_for('next') }}" class="skip-trip">{{ stamp() }}<button class="btn ghost" type="submit" name="action" value="skip_trip">{{ w.skip_trip_button() }}</button><p class="hint">{{ w.skip_trip_hint() }}</p></form></div>
+{% else %}{{ changes.trip_controls(trip) }}{% endif %}{% endmacro %}
+{#- The PDF for the field #}
+{% macro pdf_row() %}<p class="pdf-row no-print"><a href="{{ url_for('trip_pdf', number=trip.number) }}">{{ w.pdf_link() }}</a>{{ parts.info("trip_pdf") }}</p>{% endmacro %}
+{#- One day of a live trip folded to one line: an outing day's date, place and new birds, with a tick when
+    done, opening to its travel and its card; a flight one line opening to its card; a drive with no outing a plain line #}
+{% macro folded_day(day) %}{% for leg in day.travel if leg.mode == "plane" %}<li><details class="day-fold flight-fold"><summary class="day-row"><span class="row-dates">{{ w.day(day.date) }}</span><span class="row-what">{{ w.flight_line(leg) }}</span><span class="row-new"></span><span class="sum-chevron" aria-hidden="true"></span></summary><div class="fold-body">{{ parts.flight_card(leg, day.date) }}</div></details></li>{% endfor %}
+{% set drives = day.travel|rejectattr("mode", "equalto", "plane")|list %}
+{% if day.outing %}{% set done = outing_done(day.outing, trip.done.get(day.date, [])) %}{% set later = day.date > today.isoformat() %}<li><details class="day-fold{% if done %} done{% endif %}"><summary class="day-row"><span class="row-dates">{% if done %}<span class="tick-box on" role="img" aria-label="{{ w.done_tick() }}"></span>{% endif %}{{ w.day(day.date) }}</span><span class="row-what">{{ day.outing.place }}</span><span class="row-new">{{ w.about_birds(day.outing.new) }}</span><span class="sum-chevron" aria-hidden="true"></span></summary><div class="fold-body">{% for leg in drives %}<p class="small travel-line">{{ w.travel_title(leg) }}. {{ w.travel_facts([leg]) }}</p>{% endfor %}{% if later %}{{ parts.trip_outing(day, False, none, none, {"where": "trip", "busy_ok": False, "done_form": False, "hint": day.date == trip.rest_hint_day}) }}{% else %}{{ parts.trip_outing(day, False, none, {"done": done, "not_done": True}) }}{% endif %}</div></details></li>
+{% elif day.not_done %}<li><details class="day-fold"><summary class="day-row"><span class="row-dates">{{ w.day(day.date) }}</span><span class="row-what">{{ w.not_done_row() }}</span><span class="row-new"></span><span class="sum-chevron" aria-hidden="true"></span></summary><div class="fold-body">{% for leg in drives %}<p class="small travel-line">{{ w.travel_title(leg) }}. {{ w.travel_facts([leg]) }}</p>{% endfor %}<div class="outing-gone"><p>{{ w.outing_gone_line("not_done", day.date) }}</p>
+<form method="post" action="{{ url_for('next') }}">{{ stamp() }}<input type="hidden" name="day" value="{{ day.date }}">{% for stop in day.missed.stops %}<input type="hidden" name="stop" value="{{ stop }}">{% endfor %}<button class="btn quiet" type="submit" name="action" value="did">{{ w.did_after_all() }}</button></form></div></div></details></li>
+{% elif day.rest %}<li><details class="day-fold"><summary class="day-row"><span class="row-dates">{{ w.day(day.date) }}</span><span class="row-what">{{ w.rest_day_row() }}</span><span class="row-new"></span><span class="sum-chevron" aria-hidden="true"></span></summary><div class="fold-body">{% for leg in drives %}<p class="small travel-line">{{ w.travel_title(leg) }}. {{ w.travel_facts([leg]) }}</p>{% endfor %}{{ changes.outing_gone(day.date, "rest") }}</div></details></li>
+{% else %}{% for leg in drives %}<li class="day-line"><span class="row-dates">{{ w.day(day.date) }}</span><span class="row-what">{{ w.travel_title(leg) }}. {{ w.travel_facts([leg]) }}</span></li>{% endfor %}{% endif %}{% endmacro %}
+{% if not trip %}
+<p class="back"><a href="{{ url_for('year') }}">{{ w.back_to_year() }}</a></p>
+<section class="hero"><p>{{ message }}</p></section>
+{% else %}
+{% if not next_mode %}<p class="back no-print"><a href="{{ url_for('year') }}">{{ w.back_to_year() }}</a></p>{% endif %}
+{% if pdf_failed %}<p class="notice no-print" role="status">{{ w.pdf_fallback() }}</p>{% endif %}
+{#- 1. The kind tag #}
+{% if printing %}{% set kind = w.kind_printed(trip.when_printed[1], trip.places) %}{% endif %}{#- paper: no "Day 3 of 7" or "Today" that goes stale #}
+<h1 class="kind-tag"><b>{{ kind[0] }}</b> · {{ kind[1] }}</h1>
+{% if printing %}<p>{{ w.trip_line(trip.number, trip.places, trip.modes) }}</p>{% endif %}
+{#- 2. The summary line #}
+<dl class="context summary">
+{% if live and not printing %}{% for label, value in summary %}<div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endfor %}
+{% else %}<div><dt>Dates</dt><dd>{{ w.date_range(trip.first, trip.last) }}</dd></div>
+{#- how far off it is: the kind tag says it on the screen ("Sat May 1, in 16 weeks"); on paper, which has no "in", the kind tag
+    says the day it was printed ("Printed Thu Apr 22") #}
+<div><dt>New birds</dt><dd>{{ w.about(trip.new) }}</dd></div>
+{% if trip.nights is not none %}<div><dt>Nights</dt><dd>{{ w.trip_nights(trip.nights) }}</dd></div>{% endif %}
+{% if trip.cost is not none %}<div><dt>Cost</dt><dd>{{ w.money(trip.cost) }}</dd></div>{% endif %}
+<div><dt>Outings</dt><dd>{{ w.trip_outings(trip.outings, trip.outing_hours, trip.outing_stops) }}</dd></div>{% endif %}
+</dl>
+{#- the trip's own controls before it starts, under its facts, where a birder who booked it or won't go
+    looks first #}
+{% if not printing and not trip.under_way %}{{ trip_controls() }}{% endif %}
+<div class="trip-layout{% if trip.map and not printing %} with-map{% endif %}">
+{#- 3. The map (first in the page's order, so a phone shows it near the top; a laptop shows it beside the
+    days) #}
+{% if trip.map and not printing %}<div class="trip-map">{{ parts.map_box("map", trip.map_label or "Map: home and where you sleep for each outing") }}<p class="note">{{ trip.map_note or w.trip_map_note(trip.modes) }}</p></div>{% endif %}
+<div class="trip-days">
+{#- 4. The day's cards (on a trip day the flights are lines of the trip's days, so the "You fly on" line is
+    left out) #}
+{% if live and not printing %}
+<section class="trip-today">{% for day in todays %}{% if not day.leaving %}{{ parts.travel_lines(day) }}{% endif %}{% if day.outing %}{% set done = outing_done(day.outing, trip.done.get(day.date, [])) %}{{ parts.trip_outing(day, False, none, {"done": done}) }}{% endif %}{% if day.leaving %}{{ parts.travel_lines(day) }}{% endif %}{% endfor %}
+{% if not card %}<p>{{ w.no_outing_today_trip() }}</p>{% endif %}</section>
+<section class="trip-all"><h2>{{ w.trip_days_heading() }}</h2>
+<ol class="day-rows">{% for day in trip.days %}{% if day.date == today.isoformat() %}<li class="day-line now" aria-current="date"><span class="row-dates">{{ w.day(day.date) }}</span><span class="row-what">{{ w.today_row_note() }}</span></li>{% else %}{{ folded_day(day) }}{% endif %}{% endfor %}</ol></section>
+{% else %}
+{% set flying = w.flying_note(trip.flying_days) %}{% if flying %}<p class="note">{{ flying }}</p>{% endif %}
+{{ parts.trip_days(trip, printing) }}
+{% endif %}
+{#- The alerts judged with this trip (on its page and in its PDF), each with the day its chase card names #}
+{% if trip_alerts %}<section class="trip-alerts"><h2>{{ w.trip_alerts_heading() }}</h2>
+<ul>{% for alert in trip_alerts %}<li><a href="{{ url_for('alerts', alert=alert.species) }}">{{ w.trip_alert_line(alert) }}</a></li>{% endfor %}</ul></section>{% endif %}
+{#- 5. The actions #}
+{% if not printing %}<div class="trip-actions">
+{% if live %}{{ update_rest() }}{% endif %}
+{{ pdf_row() }}
+{% if trip.under_way %}{{ trip_controls() }}{% endif %}
+{% if next_mode and not trip.under_way %}{{ parts.plan_today_form(plan_error) }}{% endif %}
+</div>
+{#- 6. After that #}
+{{ parts.after_line(after) }}{% endif %}
+</div>
+</div>
+{% endif %}
+{% endblock %}
+{% block scripts %}{% if trip and trip.map and not printing %}
+<script>addEventListener("DOMContentLoaded", function () { drawMap("map", {{ trip.map|tojson }}); });</script>   {#- after the deferred map scripts #}
+{% endif %}{% endblock %}

@@ -1,0 +1,76 @@
+hub_id,area,location,note
+ab-calgary,CANADA,CALGARY,the town's own locality
+ab-canmore,CANADA,[OTHER],not listed; the area's [OTHER] rate
+ab-edmonton,CANADA,EDMONTON,the town's own locality
+ab-lethbridge,CANADA,[OTHER],not listed; the area's [OTHER] rate
+ab-medicine-hat,CANADA,[OTHER],not listed; the area's [OTHER] rate
+ab-red-deer,CANADA,[OTHER],not listed; the area's [OTHER] rate
+bc-abbotsford,CANADA,VANCOUVER,as bc-vancouver (87 km)
+bc-courtenay,CANADA,[OTHER],not listed; the area's [OTHER] rate
+bc-creston,CANADA,[OTHER],not listed; the area's [OTHER] rate
+bc-kamloops,CANADA,[OTHER],not listed; the area's [OTHER] rate
+bc-okanagan,CANADA,KELOWNA,the town's own locality
+bc-prince-george,CANADA,[OTHER],not listed; the area's [OTHER] rate
+bc-revelstoke,CANADA,[OTHER],not listed; the area's [OTHER] rate
+bc-vancouver,CANADA,VANCOUVER,the town's own locality
+bc-victoria,CANADA,VICTORIA,the town's own locality
+bc-williams-lake,CANADA,[OTHER],not listed; the area's [OTHER] rate
+mb-churchill,CANADA,[OTHER],not listed
+mb-winnipeg,CANADA,WINNIPEG,the town's own locality
+nb-eastern-charlotte,CANADA,[OTHER],not listed; the area's [OTHER] rate
+nb-moncton,CANADA,MONCTON,the town's own locality
+nl-st-johns,CANADA,"ST. JOHN'S, NEWFOUNDLAND",
+nl-stephenville,CANADA,[OTHER],not listed; the area's [OTHER] rate
+nl-strait-of-belle-isle,CANADA,[OTHER],not listed; the area's [OTHER] rate
+ns-halifax,CANADA,HALIFAX,the town's own locality
+ns-new-glasgow,CANADA,[OTHER],not listed; the area's [OTHER] rate
+ns-sydney,CANADA,[OTHER],not listed; the area's [OTHER] rate
+ns-yarmouth,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-algonquin,CANADA,[OTHER],as on-algonquin (29 km)
+on-hamilton,CANADA,TORONTO,as on-toronto (55 km)
+on-kingston,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-kitchener,CANADA,TORONTO,as on-toronto (86 km)
+on-london,CANADA,"LONDON, ONTARIO",the town's own locality
+on-long-point,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-markham,CANADA,TORONTO,as on-toronto (40 km)
+on-orillia,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-ottawa,CANADA,OTTAWA,the town's own locality (by hand)
+on-owen-sound,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-peterborough,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-point-pelee,CANADA,[OTHER],as on-point-pelee (9 km)
+on-sudbury,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-thunder-bay,CANADA,[OTHER],not listed; the area's [OTHER] rate
+on-toronto,CANADA,TORONTO,the town's own locality
+qc-chandler,CANADA,[OTHER],not listed; the area's [OTHER] rate
+qc-coaticook,CANADA,[OTHER],not listed; the area's [OTHER] rate
+qc-mont-tremblant,CANADA,[OTHER],not listed; the area's [OTHER] rate
+qc-montreal,CANADA,MONTREAL,the town's own locality
+qc-quebec,CANADA,QUEBEC,the town's own locality
+qc-rimouski,CANADA,[OTHER],not listed; the area's [OTHER] rate
+qc-rouyn-noranda,CANADA,[OTHER],not listed; the area's [OTHER] rate
+qc-saguenay,CANADA,[OTHER],not listed; the area's [OTHER] rate
+qc-saint-jean-sur-richelieu,CANADA,MONTREAL,as qc-montreal (52 km)
+qc-tadoussac,CANADA,[OTHER],as qc-tadoussac (0 km)
+qc-trois-rivieres,CANADA,[OTHER],not listed; the area's [OTHER] rate
+sk-regina,CANADA,"REGINA, SASKATCHEWAN",the town's own locality
+sk-saskatoon,CANADA,"SASKATOON, SASKATCHEWAN",the town's own locality
+yt-whitehorse,CANADA,"WHITEHORSE, YUKON",the town's own locality
+pm-saint-pierre,CANADA,[OTHER],not in the DTMO files; the remote-Canada rate (its gas uses Newfoundland)
+ak-adak,ALASKA,ADAK,
+ak-anchorage,ALASKA,ANCHORAGE,
+ak-denali,ALASKA,DENALI NATIONAL PARK,
+ak-fairbanks,ALASKA,FAIRBANKS,
+ak-gambell,ALASKA,GAMBELL,
+ak-homer,ALASKA,HOMER,
+ak-juneau,ALASKA,JUNEAU,
+ak-kenai,ALASKA,SEWARD,the hub's base is Seward
+ak-kodiak,ALASKA,KODIAK,the town's own locality (by hand)
+ak-nome,ALASKA,NOME,
+ak-st-paul,ALASKA,[OTHER],St. Paul is not listed (St. George has the same rate)
+ak-unalaska,ALASKA,DUTCH HARBOR-UNALASKA,
+ak-utqiagvik,ALASKA,BARROW,
+hi-hawaii,HAWAII,ISLE OF HAWAII: HILO,
+hi-kauai,HAWAII,ISLE OF KAUAI,
+hi-kona,HAWAII,KONA,
+hi-maui,HAWAII,ISLE OF MAUI,the base is upcountry; Kahului by the airport is less
+hi-oahu,HAWAII,HONOLULU,

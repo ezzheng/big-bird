@@ -1,0 +1,208 @@
+{
+ "seed": 0,
+ "species": 563,
+ "nights_away": 86,
+ "money": 29935.82,
+ "legs": [
+  [
+   "home",
+   "ca-san-diego",
+   "plane",
+   17
+  ],
+  [
+   "ca-san-diego",
+   "hi-kauai",
+   "plane",
+   18
+  ],
+  [
+   "home",
+   "ca-san-joaquin",
+   "car",
+   18
+  ],
+  [
+   "home",
+   "ca-humboldt",
+   "car",
+   19
+  ],
+  [
+   "home",
+   "ca-orange",
+   "car",
+   20
+  ],
+  [
+   "home",
+   "ny-new-york-city",
+   "plane",
+   21
+  ],
+  [
+   "home",
+   "ct-new-haven",
+   "plane",
+   22
+  ],
+  [
+   "home",
+   "wa-ellensburg",
+   "car",
+   25
+  ],
+  [
+   "home",
+   "ut-wayne",
+   "car",
+   27
+  ],
+  [
+   "home",
+   "wi-florence",
+   "plane",
+   28
+  ],
+  [
+   "wi-florence",
+   "al-pickens",
+   "car",
+   29
+  ],
+  [
+   "al-pickens",
+   "tx-hidalgo",
+   "car",
+   29
+  ],
+  [
+   "home",
+   "az-southeast",
+   "plane",
+   31
+  ],
+  [
+   "az-southeast",
+   "az-santa-cruz",
+   "car",
+   31
+  ],
+  [
+   "home",
+   "az-chiricahuas",
+   "plane",
+   32
+  ],
+  [
+   "home",
+   "fl-indian-river",
+   "plane",
+   37
+  ],
+  [
+   "fl-indian-river",
+   "ak-gambell",
+   "plane",
+   38
+  ],
+  [
+   "home",
+   "az-flagstaff",
+   "car",
+   39
+  ],
+  [
+   "home",
+   "ks-barton",
+   "plane",
+   47
+  ],
+  [
+   "home",
+   "ab-canmore",
+   "plane",
+   48
+  ],
+  [
+   "ab-canmore",
+   "id-bingham",
+   "car",
+   49
+  ],
+  [
+   "home",
+   "ca-butte",
+   "car",
+   49
+  ],
+  [
+   "home",
+   "nh-strafford",
+   "plane",
+   50
+  ],
+  [
+   "home",
+   "ca-monterey",
+   "car",
+   50
+  ],
+  [
+   "home",
+   "hi-oahu",
+   "plane",
+   51
+  ],
+  [
+   "hi-oahu",
+   "home",
+   "plane",
+   51
+  ]
+ ],
+ "days_by_hub": {
+  "ca-san-diego": 2,
+  "hi-kauai": 2,
+  "ca-san-joaquin": 1,
+  "ca-humboldt": 4,
+  "ca-orange": 4,
+  "ny-new-york-city": 3,
+  "ct-new-haven": 2,
+  "wa-ellensburg": 2,
+  "ut-wayne": 1,
+  "wi-florence": 2,
+  "al-pickens": 1,
+  "tx-hidalgo": 3,
+  "az-southeast": 1,
+  "az-santa-cruz": 1,
+  "az-chiricahuas": 2,
+  "fl-indian-river": 4,
+  "ak-gambell": 1,
+  "az-flagstaff": 1,
+  "ks-barton": 2,
+  "ab-canmore": 2,
+  "id-bingham": 1,
+  "ca-butte": 1,
+  "nh-strafford": 3,
+  "ca-monterey": 1,
+  "hi-oahu": 2
+ },
+ "labelled": [
+  {
+   "week": 18,
+   "hub": "hi-kauai",
+   "gain": 32
+  },
+  {
+   "week": 21,
+   "hub": "ny-new-york-city",
+   "gain": 57
+  },
+  {
+   "week": 30,
+   "hub": "tx-hidalgo",
+   "gain": 46
+  }
+ ]
+}

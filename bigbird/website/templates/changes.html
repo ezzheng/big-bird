@@ -1,0 +1,65 @@
+{#- The controls that change the plan (bigbird/website/changes.py): an outing's (on its card, wherever it
+    shows), a trip's (on its page), My Setup's calendar, and the line after a change. Every label names what it acts on
+    ("this outing", "this trip", "this day"), and the same action reads the same everywhere. The words come from
+    bigbird/wording/changes.py (w). #}
+
+{#- An outing's controls, at the foot of its card. o: {"day" (ISO), "where": "home" | "trip", "skip"
+    (False: no Rest this day), "tick" (a trip outing before today: "not_done" or "done", posted to Next), "hint" (False:
+    no line under them)}.
+    A home outing has no buttons: a planned outing counts as done once its day has passed (my_setup.as_of), and days are
+    changed only in My Setup's calendar, so the card links there. A trip's day keeps "Rest this day", since a booked trip's
+    days can't be marked busy, and a trip day before today keeps "I didn't do this outing", so the trip's count leaves it
+    out. #}
+{% macro outing_controls(o) %}{% set back = request.full_path.rstrip("?") %}{% if o.where == "home" %}<p class="hint outing-calendar no-print">{{ w.outing_calendar_line(o.day)|links }}</p>
+{% elif (o.tick and o.tick.not_done and not o.tick.done) or o.skip != false %}{% set keys = [] %}<div class="outing-controls no-print">
+<div class="outing-buttons">
+{% if o.tick and o.tick.not_done and not o.tick.done %}<form method="post" action="{{ url_for('next') }}">{{ stamp() }}<input type="hidden" name="day" value="{{ o.day }}"><button class="btn ghost" type="submit" name="action" value="not_done">{{ w.didnt_do_outing() }}</button></form>{% set _ = keys.append("not_done") %}{% endif %}
+{% if o.skip != false %}<form method="post" action="{{ url_for('outing', day=o.day) }}">{{ stamp() }}<input type="hidden" name="back" value="{{ back }}"><button class="btn ghost" type="submit" name="action" value="skip">{{ w.rest_this_day() }}</button></form>{% set _ = keys.append("rest") %}{% endif %}
+</div>
+{% set hint = w.outing_controls_hint(keys) %}{% if o.hint != false and hint %}<p class="hint">{{ hint|links }}</p>{% endif %}</div>{% endif %}{% endmacro %}
+
+{#- An outing skipped, done or a rest day: one line in its place, and the control that undoes it.
+    kind: "skipped" | "done" | "rest"; stops: a done outing's stops #}
+{% macro outing_gone(day, kind, stops=()) %}{% set back = request.full_path.rstrip("?") %}<div class="outing-gone"><p>{{ w.outing_gone_line(kind, day, stops) }}</p>
+{% if kind != "done" %}<form method="post" action="{{ url_for('outing', day=day) }}">{{ stamp() }}<input type="hidden" name="back" value="{{ back }}"><button class="btn quiet" type="submit" name="action" value="unskip">{{ w.outing_back(kind) }}</button></form>{% endif %}</div>{% endmacro %}
+
+{#- A trip's own controls on its page before it starts: "I've booked this" (a toggle, saved at once)
+    and "Skip this trip". On a booked trip, Skip asks once on the page ("You booked this trip. Skip it anyway?") with Skip
+    it and Keep it (the page opened with ?confirm_skip=1). Once the trip has begun, Next shows "I didn't go on this trip"
+    instead. trip: trip_page.trip_view with trip_page.trip_state #}
+{#- an i beside a control (parts.html's info, written here: changes.html is imported by parts.html) #}
+{% macro tip(text) %}<span class="info"><button type="button" class="info-btn" aria-label="{{ text[0] }}" aria-expanded="false"><span aria-hidden="true">i</span></button><span class="info-tip" role="tooltip">{{ text[1] }}</span></span>{% endmacro %}
+{#- "I've booked this" and "Skip this trip" on one line, each with its i #}
+{% macro trip_controls(trip) %}{% if not trip.under_way %}<section class="trip-controls no-print" aria-label="{{ w.trip_controls_label() }}">
+{% set confirming = trip.booked and request.args.get("confirm_skip") == "1" %}<div class="trip-book-skip">
+<form method="post" action="{{ url_for('trip_booked', number=trip.number) }}">{{ stamp() }}<input type="hidden" name="booked" value="{{ 'no' if trip.booked else 'yes' }}">
+<button type="submit" class="tick-btn" aria-pressed="{{ 'true' if trip.booked else 'false' }}"><span class="tick-box" aria-hidden="true"></span>{{ w.booked_button() }}</button>{{ tip(w.booked_tip()) }}</form>
+{% if not confirming %}<form method="post" action="{{ url_for('trip_skip', number=trip.number) }}" class="skip-trip" id="skip-trip">{{ stamp() }}<button class="btn ghost" type="submit">{{ w.skip_this_trip() }}</button>{{ tip(w.skip_trip_tip()) }}</form>{% endif %}</div>
+{% if confirming %}<form method="post" action="{{ url_for('trip_skip', number=trip.number) }}" class="skip-trip confirm-skip" id="skip-trip">{{ stamp() }}<input type="hidden" name="confirm" value="yes"><p role="alert">{{ w.skip_booked_question() }}</p><p class="hint">{{ w.skip_booked_hint() }}</p>
+<div class="outing-actions"><button class="btn ghost" type="submit">{{ w.skip_it() }}</button><a class="btn" href="{{ url_for('trip', number=trip.number) }}">{{ w.keep_it() }}</a></div></form>
+{% endif %}
+</section>{% endif %}{% endmacro %}
+
+{#- The line after a change (a bar over the foot of the window, opened by base.html): what happened and
+    where it shows #}
+{% macro change_line(note) %}{% if note %}{% set line = w.change_line(note, page == "year", plan_seconds()) %}{% if line %}<div class="change-bar" role="status"><div class="change-bar-inner"><p class="{{ 'error' if note.note in ('refused', 'stale') else 'changed' }}">{{ line|links }}</p><button type="button" class="btn quiet js-only" data-close-change>{{ w.close_change() }}</button></div></div>{% endif %}{% endif %}{% endmacro %}
+
+{#- My Setup's calendar: a month at a time (two side by side from 1024 px), each day a button that marks
+    it Busy, Free or As usual. A tap marks one day and a drag marks a run. Planned trips are shaded and named under the
+    month. When a busy day falls in a booked trip, a line under the months names the trip the next Save unbooks, and the
+    hidden calendar_unbook field lists those trips so Save confirms them (setup_page.py). The marks are kept in two hidden
+    fields of the form and saved with it. Without scripts the calendar shows the saved marks. #}
+{% macro calendar(cal, info="") %}{% set months = cal.months %}<div class="calendar">
+<input type="hidden" name="calendar_busy" value="{{ cal.busy|join(',') }}">
+<input type="hidden" name="calendar_free" value="{{ cal.free|join(',') }}">
+<input type="hidden" name="calendar_unbook" value="{{ cal.unbooks|join(',') }}">
+<div class="cal-tools js-only"><fieldset class="cal-marks"><legend class="label">{{ w.calendar_mark_label() }}{{ info }}</legend><div class="choice-row">{% for value in ["busy", "free", "usual"] %}<label class="choice"><input type="radio" name="calendar_mark" value="{{ value }}"{% if loop.first %} checked{% endif %} form="calendar-marks-only"> {{ w.calendar_state(value) }}</label>{% endfor %}</div></fieldset></div>
+{% if cal.refused %}<p class="error" role="alert" id="calendar-error">{{ w.calendar_refused(cal.refused) }}</p>{% endif %}
+<div class="cal-nav js-only"><button type="button" class="btn quiet cal-prev" aria-label="{{ w.calendar_earlier() }}">‹ {{ w.calendar_earlier() }}</button><button type="button" class="btn quiet cal-next" aria-label="{{ w.calendar_later() }}">{{ w.calendar_later() }} ›</button></div>
+<div class="cal-months">{% for month in months %}<section class="cal-month" data-month="{{ loop.index0 }}"><h3>{{ w.month_name(month.first) }}</h3>
+<div class="cal-grid" role="grid" aria-label="{{ w.month_name(month.first) }}"><div class="cal-head" role="row">{% for name in w.weekday_letters() %}<span role="columnheader" aria-label="{{ name[1] }}">{{ name[0] }}</span>{% endfor %}</div>
+<div class="cal-days" role="row">{% for day in month.days %}{% if day is none %}<span class="cal-blank" aria-hidden="true"></span>{% else %}<button type="button" class="cal-day {{ day.state }}{% if day.trip %} on-trip{% if day.trip.booked %} booked{% endif %}{% endif %}" data-day="{{ day.day }}" data-state="{{ day.state }}"{% if day.trip %} data-trip-short="{{ w.calendar_trip_short(day.trip) }}"{% endif %}{% if day.trip and day.trip.booked %} data-booked="{{ day.trip.first }}"{% endif %}{% if day.past %} disabled{% endif %} aria-label="{{ w.calendar_day_label(day) }}"><b>{{ day.day[8:]|int }}</b><span class="cal-state">{{ w.calendar_trip_short(day.trip) if day.trip and day.state == "usual" else w.calendar_short(day.state) }}</span></button>{% endif %}{% endfor %}</div></div>
+{% if month.trips %}<ul class="cal-trips">{% for trip in month.trips %}<li><span class="cal-swatch{% if trip.booked %} booked{% endif %}" aria-hidden="true"></span>{{ w.calendar_trip_line(trip) }}</li>{% endfor %}</ul>{% endif %}
+</section>{% endfor %}</div>
+{% set booked = cal.trips|selectattr("booked")|list %}{% if booked %}<div class="cal-unbooks" aria-live="polite">{% for trip in booked %}<p class="warn cal-unbook" data-trip="{{ trip.first }}"{% if trip.first not in cal.unbooks %} hidden{% endif %}>{{ w.calendar_unbooks(trip) }}</p>{% endfor %}</div>{% endif %}
+<noscript><p class="hint">{{ w.calendar_noscript() }}</p></noscript></div>{% endmacro %}

@@ -1,0 +1,170 @@
+{
+ "$30,000, car and plane": [
+  {
+   "seed": 2,
+   "forecast": 614.499301447758,
+   "reached": 567
+  },
+  {
+   "seed": 1,
+   "forecast": 614.499301447758,
+   "reached": 587
+  },
+  {
+   "seed": 3,
+   "forecast": 614.499301447758,
+   "reached": 587
+  },
+  {
+   "seed": 0,
+   "forecast": 614.499301447758,
+   "reached": 564
+  },
+  {
+   "seed": 4,
+   "forecast": 614.499301447758,
+   "reached": 589
+  },
+  {
+   "seed": 5,
+   "forecast": 614.499301447758,
+   "reached": 580
+  },
+  {
+   "seed": 6,
+   "forecast": 614.499301447758,
+   "reached": 593
+  },
+  {
+   "seed": 7,
+   "forecast": 614.499301447758,
+   "reached": 569
+  }
+ ],
+ "$30,000, car and plane, ceiling": [
+  {
+   "seed": 2,
+   "forecast": 609.5234804239211,
+   "reached": 636
+  },
+  {
+   "seed": 0,
+   "forecast": 609.5234804239211,
+   "reached": 615
+  },
+  {
+   "seed": 3,
+   "forecast": 609.5234804239211,
+   "reached": 609
+  },
+  {
+   "seed": 1,
+   "forecast": 609.5234804239211,
+   "reached": 607
+  },
+  {
+   "seed": 5,
+   "forecast": 609.5234804239211,
+   "reached": 629
+  },
+  {
+   "seed": 4,
+   "forecast": 609.5234804239211,
+   "reached": 606
+  },
+  {
+   "seed": 6,
+   "forecast": 609.5234804239211,
+   "reached": 602
+  },
+  {
+   "seed": 7,
+   "forecast": 609.5234804239211,
+   "reached": 620
+  }
+ ],
+ "$8,000, weekends": [
+  {
+   "seed": 0,
+   "forecast": 425.38300735966163,
+   "reached": 390
+  },
+  {
+   "seed": 1,
+   "forecast": 425.38300735966163,
+   "reached": 399
+  },
+  {
+   "seed": 2,
+   "forecast": 425.38300735966163,
+   "reached": 394
+  },
+  {
+   "seed": 3,
+   "forecast": 425.38300735966163,
+   "reached": 412
+  },
+  {
+   "seed": 4,
+   "forecast": 425.38300735966163,
+   "reached": 404
+  },
+  {
+   "seed": 5,
+   "forecast": 425.38300735966163,
+   "reached": 397
+  },
+  {
+   "seed": 6,
+   "forecast": 425.38300735966163,
+   "reached": 393
+  },
+  {
+   "seed": 7,
+   "forecast": 425.38300735966163,
+   "reached": 388
+  }
+ ],
+ "$8,000, weekends, ceiling": [
+  {
+   "seed": 0,
+   "forecast": 436.0842159564372,
+   "reached": 454
+  },
+  {
+   "seed": 1,
+   "forecast": 436.0842159564372,
+   "reached": 457
+  },
+  {
+   "seed": 2,
+   "forecast": 436.0842159564372,
+   "reached": 455
+  },
+  {
+   "seed": 3,
+   "forecast": 436.0842159564372,
+   "reached": 464
+  },
+  {
+   "seed": 4,
+   "forecast": 436.0842159564372,
+   "reached": 461
+  },
+  {
+   "seed": 5,
+   "forecast": 436.0842159564372,
+   "reached": 458
+  },
+  {
+   "seed": 6,
+   "forecast": 436.0842159564372,
+   "reached": 454
+  },
+  {
+   "seed": 7,
+   "forecast": 436.0842159564372,
+   "reached": 453
+  }
+ ]
+}

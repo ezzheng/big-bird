@@ -1,0 +1,179 @@
+{#- Small parts shared by the pages: a hotspot name, a species name, the season strip, a target table,
+    an outing card, the chase card's row of days, the map box, the warnings, and the form parts (a picker, a select, the
+    Save row). Every sentence comes from bigbird/wording/ (w). #}
+
+{% import "changes.html" as changes with context %}
+{#- `controls` on an outing card: that outing's own controls (changes.html outing_controls) #}
+
+{# A hotspot name for display: eBird's "--" as "—", an all-caps note as a small tag #}
+{% macro hotspot(name) %}{% set shown = w.hotspot(name) %}{{ shown[0] }}{% if shown[1] %} <span class="tag">{{ shown[1] }}</span>{% endif %}{% endmacro %}
+
+{# The stops of an outing in order: "Presidio—Battery Godfrey → Fort Mason" #}
+{% macro stops_line(stops) %}{% for stop in stops %}{{ hotspot(stop) }}{% if not loop.last %} → {% endif %}{% endfor %}{% endmacro %}
+
+{# The stops as a numbered list, each number matching its pin on the map ("1.2" is outing 1, stop 2,
+   when there are two outings: `prefix`). map.js links each row (data-stop) to its pin. `lead`: the answer of Today's
+   card, at heading size #}
+{% macro numbered_stops(stops, prefix=none, lead=False) %}<ol class="stops{% if lead %} lead{% endif %}">{% for stop in stops %}{% set label = (prefix ~ "." ~ loop.index) if prefix else loop.index %}<li data-stop="{{ label }}"><span class="num">{{ label }}</span><span>{{ hotspot(stop) }}</span></li>{% endfor %}</ol>{% endmacro %}
+
+{# The round trip in Google Maps (a new tab): from `start` through the places and back home #}
+{% macro maps_link(start, places, home, mode) %}<p class="maps-link"><a href="{{ google_maps(start, places, home, mode) }}" target="_blank" rel="noopener">{{ w.google_maps_link() }}</a></p>{% endmacro %}
+
+{# The summary of a form that changes the plan (details.change: Change this week, Update today, Add an
+   alert): a heading, one line of what it is set to now (shown when open too, so the row doesn't jump), and a round
+   chevron at the right. A disclosure that only shows more stays a blue link (details.more). #}
+{% macro change_summary(title, values) %}<summary><span class="sum-text"><span class="sum-title">{{ title }}</span>{% if values %}<span class="sum-values">{{ values }}</span>{% endif %}</span><span class="sum-chevron" aria-hidden="true"></span></summary>{% endmacro %}
+
+{# An "i" button: its explanation shows on hover, keyboard focus or a tap (forms.js; a phone has no
+   hover). It sits over the page, so showing it moves nothing. `key`: a wording.info entry; `given`: (question, text)
+   made from the page's own values instead (My Setup's money: what an outing costs) #}
+{% macro info(key, given=none) %}{% set text = given or w.info(key) %}<span class="info"><button type="button" class="info-btn" aria-label="{{ text[0] }}" aria-expanded="false"><span aria-hidden="true">i</span></button><span class="info-tip" role="tooltip">{{ text[1] }}</span></span>{% endmacro %}
+
+{# The "i" on travel (estimated). While a new home's road times are still downloading, it also says
+   the page refreshes when they arrive. #}
+{% macro estimated_info() %}{{ info("estimated_waiting" if road_fetch and road_fetch.state == "working" else "estimated") }}{% endmacro %}
+
+{# No line while road times are on the way (the "i" says it). The hidden mark lets the page reload
+   when they arrive. A fetch that failed is still one quiet line. #}
+{% macro road_notice() %}{% if road_fetch and road_fetch.state == "working" %}<p class="road-times" data-road-times="working" hidden data-failed="{{ w.road_times_failed() }}"></p>{% elif road_fetch and road_fetch.state == "failed" %}<p class="small road-times" aria-live="polite">{{ road_fetch.line }}</p>{% endif %}{% endmacro %}
+
+{# A home outside every supported area: the one line that says so, on Year and Next #}
+{% macro outside_notice() %}{% if home_outside() %}<p class="notice" role="status">{{ w.home_outside_line(home_area_names(), link=True)|links }}</p>{% endif %}{% endmacro %}
+
+{# A species: common name in bold, scientific name in italic (left out when unknown) #}
+{% macro species(name, scientific) %}<span class="cn">{{ name }}</span>{% if scientific %} <span class="sci">{{ scientific }}</span>{% endif %}{% endmacro %}
+
+{# The season strip: the chance in each of the 52 weeks in eBird's 9 bar heights, with a full-height
+   tick at this week #}
+{% macro strip(chances, week) %}{% set heights = [0, 3, 4, 5, 7, 9, 11, 12, 14, 16] %}<svg class="strip" viewBox="0 0 208 20" width="208" height="20" preserveAspectRatio="none" role="img" aria-label="{{ w.strip_label(chances[week - 1]) }}">{% for level in strip_heights(chances) %}{% if level == 0 %}<rect class="empty" x="{{ loop.index0 * 4 }}" y="14" width="3" height="2"/>{% else %}<rect class="bar" x="{{ loop.index0 * 4 }}" y="{{ 16 - heights[level] }}" width="3" height="{{ heights[level] }}"/>{% endif %}{% endfor %}<rect class="now" x="{{ (week - 1) * 4 + 0.5 }}" y="0" width="2" height="20"/></svg>{% endmacro %}
+
+{# A table of targets, with the season strip when the data has it. `continued`: the rows after the
+   first four, in More, as the same table without its header. Common names only, one line a row; the scientific name is
+   the name's title #}
+{% macro target_table(targets, week, continued=False) %}<table class="targets{% if continued %} continued{% endif %}"><colgroup><col><col class="num-w">{% if week %}<col class="season-w">{% endif %}</colgroup>{% if not continued %}<thead><tr><th>Target</th><th class="num-col">Chance<span class="th-sub">per visit</span></th>{% if week %}<th class="season">Season</th>{% endif %}</tr></thead>{% endif %}<tbody>
+{% for target in targets %}<tr><td class="sp"><span class="cn"{% if target.scientific_name %} title="{{ target.scientific_name }}"{% endif %}>{{ target.species }}</span></td><td class="num-col">{{ w.pct(target.chance) }}</td>{% if week %}<td class="season">{{ strip(target.chance_by_week, week) }}</td>{% endif %}</tr>
+{% endfor %}</tbody></table>{% endmacro %}
+
+{# The rest of an outing's targets, in its More: every target after the first four (the same table
+   without its header), and what the species under 15% add together #}
+{% macro all_targets(option, week) %}{% set rest = (option.targets + option.more_targets)[4:] %}{% if rest %}{{ target_table(rest, week, True) }}{% endif %}{% if option.targets %}<p class="small below-targets">{{ w.below_targets_line(option.expected_below_targets) }}</p>{% endif %}{% endmacro %}
+
+{# One outing card: the day, the facts, the stops, the first targets, and More. `label` replaces the
+   kicker (the stay-home week's "If you go anyway" card). #}
+{% macro outing_card(outing, data, alerts_link, label=none, controls=none) %}{% set is_today = outing.day == data.date and not label %}<article class="outing">
+<header><p class="kicker">{% if label %}{{ label }}{% elif data.outings_this_week > 1 %}Outing {{ outing.number }}{% else %}This week’s outing{% endif %}{% if not label %}{% if outing.day == data.date %} · Today{% endif %}{% endif %}</p><h2>{{ w.day(outing.day) }}</h2>{% if is_today %}<p class="start"><a class="btn" href="{{ url_for('next') }}">{{ w.todays_outing_on_next() }}</a></p>{% if today_updated %}<p class="small today-updated">{{ w.today_updated_note()|links }}</p>{% endif %}{% endif %}</header>
+<dl class="facts top"><div><dt>New birds</dt><dd>{{ w.about_birds(outing.expected_new_species) }}{% if outing.number and outing.number > 1 %} beyond outing 1{% endif %}</dd></div><div><dt>Time</dt><dd>{{ w.duration(outing.hours) }} door to door</dd></div>{% if outing.money is not none %}<div><dt>Cost</dt><dd>{{ w.money(outing.money) }}</dd></div>{% endif %}{% if outing.alerts_here %}<div><dt>Alerts</dt><dd>{% for alert in outing.alerts_here %}<a href="{{ alerts_link(alert.species) }}">{{ alert.species }}</a> {{ w.pct(alert.chance, False) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}</dl>
+{{ numbered_stops(outing.stops, outing.number if data.outings_this_week > 1 and outing.number else none) }}
+{{ maps_link(data.home, outing.places, data.home, data.travel_mode) }}
+{% if outing.targets %}{{ target_table(outing.targets[:4], data.week) }}{% else %}<p>{{ w.no_targets() }}</p>{% endif %}
+<details class="more"><summary>More</summary>
+<dl class="facts rows">
+<div><dt>{{ w.travel_label_of(outing) }}{% if outing.estimated %}{{ estimated_info() }}{% endif %}</dt><dd>{{ w.travel_line(outing) }}</dd></div>
+<div><dt>{{ w.checklists_label() }}</dt><dd>{{ w.checklists_line(outing.data) }}{% set note = w.data_note(outing.data) %}{% if note %}<p class="note">{{ note }}</p>{% endif %}</dd></div>
+{% if outing.reason %}{% set reason = w.outing_reason(outing.reason) %}<div><dt>{{ reason[0] }}</dt><dd>{{ reason[1] }}</dd></div>{% endif %}
+</dl>
+{{ all_targets(outing, data.week) }}</details>
+{% if controls %}{{ changes.outing_controls(controls) }}{% endif %}
+</article>{% endmacro %}
+
+{# The map box: a fixed, reserved place that map.js draws in #}
+{% macro map_box(id, label, small=False) %}<div id="{{ id }}" class="map{% if small %} small-map{% endif %}" role="img" aria-label="{{ label }}" data-offline="{{ w.map_offline() }}"></div>{% endmacro %}
+
+{# The warnings at the top of a page. "A regular species has an alert" is not one: it is about one
+   alert, so only that bird's chase card says it #}
+{% macro warnings(items) %}{% set items = items|rejectattr("code", "equalto", "alert_species_in_tables")|list %}{% if items %}<ul class="warnings">{% for item in items %}<li>{{ w.warning(item) }}</li>{% endfor %}</ul>{% endif %}{% endmacro %}
+
+{# The chase card's row of days: each day's chance on one shared 0-100% scale; a day links to its own
+   verdict #}
+{% macro day_row(card, chosen_day, link) %}<ol class="days">{% for entry in card.success_by_day[:7] %}<li><a class="swap" href="{{ link(entry.date) }}"{% if entry.date == chosen_day %} aria-current="true"{% endif %} aria-label="{{ w.day(entry.date) }}, chance {{ w.pct(entry.chance, False) }}"><span class="pct">{{ w.pct(entry.chance) }}</span><span class="col"><span class="fill" style="height:{{ (100 * w.rounded(entry.chance))|round|int }}%"></span></span><span class="day">{{ w.weekday(entry.date) }}</span><span class="daynote">{% if entry.date == card.today %}Today{% elif entry.date == card.planned_day %}Planned{% endif %}</span></a></li>{% endfor %}</ol>{% endmacro %}
+
+{# The way in before a setup is saved (the home page, and every page's calm state) #}
+{% macro setup_buttons() %}<div class="btn-row"><a class="btn" href="{{ url_for('setup') }}">Set up Big Bird</a><a class="btn ghost" href="{{ url_for('setup', demo=1) }}">Try it with the demo birder</a></div>{% endmacro %}
+
+{# Form parts #}
+
+{# A select in the site's style: options as (value, text); `wide` for a long one #}
+{% macro select(name, options, chosen, label_id=none, wide=False) %}<span class="select{% if wide %} wide{% endif %}"><select name="{{ name }}" id="{{ label_id or name }}">{% for value, text in options %}<option value="{{ value }}"{% if value == chosen or value|string == chosen|string %} selected{% endif %}>{{ text }}</option>{% endfor %}</select></span>{% endmacro %}
+
+{# The picker: a filter box (with scripts) over a fixed-height list of checkboxes (many) or radios (one).
+   groups: [(heading or none, [(value, km or none)])]; chosen: the values ticked;
+   source: "species", "year_list" (My Setup's checklist of the ABA Area) or "hotspots" (the /find list);
+   count: "species" to show "N species" ticked;
+   on_list: names tagged "On your list" (on the alert form: an alert for one is not planned) #}
+{% macro picker(name, kind, groups, chosen, source, label, count=none, wide=False, on_list=()) %}<div class="picker{% if wide %} wide{% endif %}" data-source="{{ source }}" data-none="{{ w.no_match(source) }}" data-suggest="{{ w.did_you_mean() }}"{% if count %} data-one="{{ w.plural(1, count, count) }}" data-many="{{ w.plural('{n}', count, count) }}"{% endif %}>
+<div class="pick-top js-only"><input class="pick-filter" type="search" aria-label="{{ label }}" placeholder="{{ w.filter_hint(source) }}" autocomplete="off" spellcheck="false">{% if count %}<span class="pick-count" aria-live="polite">{{ w.plural(chosen|length, count, count) }}</span>{% endif %}</div>
+<div class="pick-list" role="group" aria-label="{{ label }}">{% for heading, items in groups %}<div class="pick-group">{% if heading %}<h4>{{ heading }}</h4>{% endif %}{% for value, km in items %}<label class="pick" data-name="{{ value }}"><input type="{{ kind }}" name="{{ name }}" value="{{ value }}"{% if value in chosen %} checked{% endif %}><span class="cn">{{ hotspot(value) if source == "hotspots" else value }}</span>{% if km is not none %}<span class="dist">{{ w.km(km) }}</span>{% elif value in on_list %}<span class="dist">{{ w.on_list_tag() }}</span>{% endif %}</label>{% endfor %}</div>{% endfor %}
+<p class="pick-none" hidden></p></div></div>{% endmacro %}
+
+{# Save: the button, and a quiet state in a slot reserved for it ("Unsaved changes", or "Saved" after a
+   save) #}
+{% macro save_row(button, saved=False, dirty=False) %}<div class="save-row"><button class="btn" type="submit" name="action" value="save">{{ button }}</button><span class="save-state" aria-live="polite" data-saved="{{ 'Saved' if saved else '' }}">{% if dirty %}{{ w.unsaved_changes() }}{% elif saved %}Saved{% endif %}</span></div>{% endmacro %}
+
+{# A trip day by day (the trip page and This Week): days of travel as plain rows, each outing as its own
+   card. week_last: on This Week, the week's last day ("Continues next week" goes before the days after it); printing:
+   every More open #}
+{% macro trip_outing(day, printing=False, trip_number=none, tick=none, controls=none) %}{% set outing = day.outing %}<article class="outing">
+<header><p class="kicker">{{ w.outing_kicker(day.number) }}{% if day.arrival %} · {{ w.arrival_kicker() }}{% elif day.leaving %} · {{ w.leaving_kicker() }}{% endif %}{% if trip_number %} · {{ w.trip_title(trip_number) }}{% endif %}</p><h2>{{ w.day(day.date) }}</h2>{% if day.printed_done %}<p class="printed-done"><b>{{ w.printed_done_line() }}</b></p>{% endif %}</header>
+<dl class="facts top"><div><dt>New birds</dt><dd>{{ w.outing_new(outing.new, day.number, outing.since if outing.replanned else 1, outing.replanned) }}</dd></div><div><dt>Time</dt><dd>{{ w.duration(outing.hours) }} door to door</dd></div><div><dt>From</dt><dd>{{ outing.place }}</dd></div></dl>
+{{ numbered_stops(outing.stops, day.number) }}{% if outing.thin %}<p class="note thin-note">{{ w.thin_stops_line(outing.thin, day.number) }} {{ info("thin_stops") }}</p>{% endif %}{% if outing.places and outing.base %}{{ maps_link(outing.base, outing.places, outing.base, "car") }}{% endif %}
+{% if outing.targets %}{{ target_table(outing.targets[:4], none) }}{% else %}<p>{{ w.no_targets() }}</p>{% endif %}
+{% if printing %}{% set rest = (outing.targets|length - 7 if outing.targets|length > 7 else 0) + outing.targets_more %}
+{% if outing.targets|length > 4 %}{{ target_table(outing.targets[4:7], none, True) }}{% endif %}{% if rest %}<p class="small below-targets">{{ w.more_targets(rest) }}</p>{% endif %}
+{% elif outing.targets|length > 4 or outing.targets_more %}<details class="more"><summary>More</summary>
+{% if outing.targets|length > 4 %}{{ target_table(outing.targets[4:], none, True) }}{% endif %}
+{% if outing.targets_more %}<p class="small below-targets">{{ w.more_targets(outing.targets_more) }}</p>{% endif %}</details>{% endif %}
+{#- its controls in one row at the card's foot, with the Done tick of a trip's outing #}
+{% if (controls or tick) and not printing %}{{ changes.outing_controls(dict(controls or {"where": "trip", "skip": False}, day=day.date, stops=outing.stops, tick=tick)) }}{% endif %}
+</article>{% endmacro %}
+
+{#- A flight: its own card with the airports, the day and the planner's estimate, then Find flights
+    (Google Flights, a new tab) a word's space after the estimate #}
+{% macro flight_card(leg, date) %}<article class="flight-card"><header><p class="kicker">{{ w.flight_kicker() }}</p><h3>{{ w.flight_route(leg) }}</h3></header>
+<div class="flight-facts"><p>{{ w.day(date) }}{% set facts = w.travel_facts([leg]) %}{% if facts %}. {{ facts }}{% endif %}
+{#- Find flights only while the trip may still be booked, not on a trip booked or under way #}
+{%- if not (trip is defined and trip and (trip.booked or trip.under_way)) %} <a class="no-print find-flights" href="{{ google_flights(leg, date) }}" target="_blank" rel="noopener">{{ w.find_flights() }}</a>{% endif %}</p></div></article>{% endmacro %}
+
+{#- A drive on a day of its own: the flight card's box with "Drive", where to, the day and the estimate #}
+{% macro drive_card(leg, date) %}<article class="flight-card"><header><p class="kicker">{{ w.drive_kicker() }}</p><h3>{{ w.travel_title(leg) }}</h3></header>
+<div class="flight-facts"><p>{{ w.day(date) }}{% set facts = w.travel_facts([leg]) %}{% if facts %}. {{ facts }}{% endif %}</p></div></article>{% endmacro %}
+{#- A day's travel: a flight is a card; a drive is a card on a day of travel (cards) and a small line
+    beside an outing's day otherwise #}
+{% macro travel_lines(day, cards=False) %}{% for leg in day.travel %}{% if leg.mode == "plane" %}{{ flight_card(leg, day.date) }}{% elif cards %}{{ drive_card(leg, day.date) }}{% else %}<p class="small travel-line">{{ w.travel_title(leg) }}. {{ w.travel_facts([leg]) }}</p>{% endif %}{% endfor %}{% endmacro %}
+
+{#- live (Next on a trip): {"card": today's outing planned again or none, "today", "done": {day: the
+    hotspots ticked Done that day}}. Each outing has a Done tick, and a done one folds to one line that opens to its card.
+    Printing with live (the PDF of a trip under way): today is its card planned again, with no tick or fold. A day of
+    travel planned again shows its card after the day's travel (arriving), or before it on the way home (leaving) #}
+{#- each outing card carries its own controls (changes.html outing_controls): Skip this outing, a rest
+    day at the trip's base, and Can't go this day except on a trip booked or under way, whose days can't be busy. A rest
+    day is one line in its card's place, with the control that brings the outing back #}
+{% macro trip_days(trip, printing=False, week_last=none, live=none) %}{% set state = namespace(continued=False, hinted=False) %}{% set trip_controls = {"where": "trip", "busy_ok": not trip.booked and not trip.under_way, "done_form": False} if trip.number and not printing else none %}{% for day in trip.days %}
+{#- the controls' hint ("Rest this day means ...") once, on the first outing card, not under every card #}
+{% set controls = dict(trip_controls, hint=not state.hinted) if trip_controls else none %}{% if trip_controls and day.outing and day.date not in (trip.rests or []) %}{% set state.hinted = True %}{% endif %}
+{% if week_last and day.date > week_last and not state.continued %}{% set state.continued = True %}<p class="continues"><b>{{ w.continues_next_week(day.date) }}</b></p>{% endif %}
+{% if day.outing and day.date in (trip.rests or []) and not printing %}{{ travel_lines(day) }}{{ changes.outing_gone(day.date, "rest") }}
+{% elif day.outing %}{% if not day.leaving %}{{ travel_lines(day) }}{% endif %}{% set shown = live.card if live and live.card and day.date == live.today else day %}
+{% if live and not printing %}{% set done = outing_done(shown.outing, live.done.get(day.date, [])) %}{% if done %}<details class="done-card"><summary><span class="tick-box on" aria-hidden="true"></span><span>{{ w.done_line(day.number, day.date) }}</span></summary>{{ trip_outing(shown, printing, none, {"done": True}) }}</details>
+{% else %}{{ trip_outing(shown, printing, none, {"done": False}, controls) }}{% endif %}
+{% else %}{% if printing and trip.done and outing_done(shown.outing, trip.done.get(day.date, [])) %}{% set shown = dict(shown, printed_done=True) %}{% endif %}{{ trip_outing(shown, printing, none, none, controls) }}{% endif %}{% if day.leaving %}{{ travel_lines(day) }}{% endif %}
+{% else %}{% if day.rest %}<p class="travel-line">{{ w.outing_gone_line("rest", day.date) }}</p>{% elif day.not_done %}<p class="travel-line">{{ w.outing_gone_line("not_done", day.date) }}</p>{% endif %}{{ travel_lines(day, True) }}
+{% if live and live.card and day.date == live.today %}{{ trip_outing(live.card, printing, none, none if printing else {"done": outing_done(live.card.outing, live.done.get(live.today, []))}) }}{% endif %}
+{% endif %}{% endfor %}{% endmacro %}
+
+{#- The long-list pattern: a long list shows its first few items, then "Show all N"; the rest open in
+    place under that line (nothing above it moves), which then says "Show fewer". caller(item) draws one item; cls: the
+    lists' class (the two parts look like one list); opened: the rest start open (an item the address asks for is among
+    them). A list that would hide only one or two shows them all. #}
+{% macro long_list(items, first, cls, opened=False) %}{% set first = first if items|length > first + 2 else items|length %}<ol class="{{ cls }}">{% for item in items[:first] %}<li>{{ caller(item) }}</li>{% endfor %}</ol>{% if items|length > first %}<details class="show-rest"{% if opened %} open{% endif %}><summary><span class="show-closed">{{ w.show_all(items|length) }}</span><span class="show-open">{{ w.show_fewer() }}</span></summary><ol class="{{ cls }}">{% for item in items[first:] %}<li>{{ caller(item) }}</li>{% endfor %}</ol></details>{% endif %}{% endmacro %}
+
+{#- After that (Next): Year's row after what the page shows, one line linking to that row on Year #}
+{% macro after_line(after) %}{% if after %}<p class="after-that"><span class="label">{{ w.after_that_label() }}</span> {{ w.after_that_line(after, today, url_for('year', open=after.id) ~ '#' ~ after.id)|links }}</p>{% endif %}{% endmacro %}
+
+{#- Plan an outing today (Next on a day with no outing): a ghost button with its hint; a refusal says
+    why. With today's outing ticked done (done_today: its day) no other outing can go today, so a line says so in place of
+    the button, with "Not done yet" #}
+{% macro plan_today_form(plan_error) %}{% if done_today is defined and done_today %}<div class="plan-today"><p class="hint">{{ w.done_today_line() }}</p>
+<form method="post" action="{{ url_for('outing', day=done_today) }}">{{ stamp() }}<input type="hidden" name="back" value="{{ url_for('next') }}"><button class="btn quiet" type="submit" name="action" value="undone">{{ w.outing_back("done") }}</button></form></div>{% else %}<form method="post" action="{{ url_for('next') }}" class="plan-today saving">{{ stamp() }}
+{% if plan_error %}<p class="error" role="alert">{{ w.plan_today_error(plan_error)|links }}</p>{% endif %}
+<button class="btn ghost" type="submit" name="action" value="plan_today">{{ w.plan_today_button() }}</button>
+<p class="hint">{{ w.plan_today_hint()|links }}</p></form>{% endif %}{% endmacro %}

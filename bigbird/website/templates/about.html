@@ -1,0 +1,15 @@
+{#- About: what a Big Year is, what Big Bird does for one, and how the numbers work (the words are
+    bigbird/wording/welcome.py about_page). Linked from the band and every footer. One ruled section per topic; from
+    1024 px its heading sits to the left of its text, as on My Setup. #}
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block main %}
+<article class="prose">
+<h1>About Big Bird</h1>
+{% for part, sections in w.about_page(elsewhere) %}{% if part %}<h2 class="prose-part">{{ part }}</h2>{% endif %}
+{% for heading, paragraphs in sections %}<section class="prose-section"><h3>{{ heading }}</h3><div>
+{% for paragraph in paragraphs %}<p>{{ paragraph|links }}</p>
+{% endfor %}</div></section>
+{% endfor %}{% endfor %}
+</article>
+{% endblock %}

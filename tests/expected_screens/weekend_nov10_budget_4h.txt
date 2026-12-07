@@ -1,0 +1,42 @@
+Big Bird · This week · Mon Nov 10 · Week 45 of 52, Nov 5–11
+Stanford birder (car, $400 a year) · 1 outing a week · Up to 4 h door to door · $56 left
+Year list 170 species
+This week ends Tue Nov 11. The days after it are in next week’s plan.
+
+Stay home this week
+  Spending $53 now finds about 5 new birds. Saved for Nov 19–25, the money finds more new birds over the year.
+7 new birds expected by Dec 31 with this plan
+
+Alternative outings this week (not valued over the year, the plan above is)
+Most new birds this week
+  Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only]
+  3 h 10 min door to door · 1 h 40 min by car · 1 stop of 1 h 30 min · $53
+  About 5 new birds expected · Over 99% chance of at least 1
+  Targets   Short-billed Gull 70% · Glaucous-winged Gull 65% · Pacific Loon 50% · Iceland Gull 45%
+            Common Murre 35% · Bonaparte's Gull 30% · Greater Scaup 30%
+  Data      Fair data: 24 checklists
+  Alerts    Black Scoter
+Short morning
+  MLK Jr. Regional Shoreline
+  3 h 9 min door to door · 1 h 39 min by car · 1 stop of 1 h 30 min · $47
+  About 5 new birds expected · Over 99% chance of at least 1
+  Targets   Ridgway's Rail 70% · Glaucous-winged Gull 50% · Greater Scaup 50% · Blue-winged Teal 50%
+            Black Turnstone 35% · Belted Kingfisher 35% · Horned Grebe 35%
+  Data      Good data: 106 checklists
+
+Rare-bird alerts
+  Bar-tailed Godwit · Hayward Regional Shoreline · Reported Mon Nov 10 · Not planned
+  Black Scoter · Ocean Beach—across from Oceanside Water Polution Plant [Seawatch only] · Reported Mon Nov 10 · Not planned
+  Harlequin Duck · Coyote Point County Park · Reported Mon Nov 10 · Not planned
+  Cannot afford: Lawrence's Goldfinch and Rusty Blackbird
+  Out of reach: Least Bittern and Yellow-headed Blackbird
+  Chase card: python -m bigbird.recommend chase --alert NAME
+
+Rest of the year (redone every week, alerts still to come are not in it)
+  Nov 19–25     Shoreline Park—Shoreline Lake area → Palo Alto Baylands
+  Nov 26–Dec 2  Shoreline Park—Shoreline Lake area → Palo Alto Baylands
+  Dec 17–23     Stanford University—campus → Palo Alto Baylands
+  $55 planned · $56 left
+
+Expect fewer: on real 2025 checklists, picked outings found 13–34% fewer new birds than shown.
+Travel times: openrouteservice.org by HeiGIT. Map data © OpenStreetMap contributors

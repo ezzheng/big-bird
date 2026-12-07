@@ -1,0 +1,16 @@
+{
+  "ceiling": {
+    "years": 8,
+    "species": 457.0,
+    "money": 7990.76809062812,
+    "nights_away": 20.0,
+    "first_stay_week": 0.0,
+    "skips": {
+      "past_this_week": 44.75,
+      "no_stays_or_infeasible": 1.125,
+      "starts_later": 4.125,
+      "went_home": 2.0
+    },
+    "forecast_january_1_species": 436.0842159564372
+  }
+}

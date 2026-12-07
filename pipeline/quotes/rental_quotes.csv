@@ -1,0 +1,30 @@
+airport,airport_name,why,winter_total_usd,spring_total_usd,summer_total_usd,fall_total_usd,winter_total_shown,spring_total_shown,summer_total_shown,fall_total_shown,currency_shown,car_class,site,quoted_on,note
+YVR,Vancouver,Canada (no survey),91,,279,,,,,,,,Kayak,2026-11-26,winter requoted 2026-11-26 (the first round's $71 looked wrong)
+YLW,Kelowna,Canada (no survey),200,,367,,,,,,,,Kayak,2026-11,
+YYC,Calgary,Canada (no survey),92,,296,,,,,,,,Kayak,2026-11,
+YXY,Whitehorse,Canada (no survey),253,,679,,,,,,,,Kayak,2026-11,
+YQR,Regina,Canada (no survey),173,,348,,,,,,,,Kayak,2026-11,
+YWG,Winnipeg,Canada (no survey),170,,337,,,,,,,,Kayak,2026-11,
+YYQ,Churchill,Canada (no survey); may have no rental desk,360,,540,,,,,,,,Kayak,2026-11-26,"second round of quotes (2026-11-26, the user), local outfits where Kayak had nothing"
+YQG,Windsor,Canada (no survey),195,,288,,,,,,,,Kayak,2026-11,
+YYZ,Toronto Pearson,Canada (no survey),103,,185,,,,,,,,Kayak,2026-11,
+YUL,Montreal Trudeau,Canada (no survey),156,,353,,,,,,,,Kayak,2026-11,
+YQB,Quebec City,Canada (no survey),131,,341,,,,,,,,Kayak,2026-11,
+YHZ,Halifax,Canada (no survey),159,,386,,,,,,,,Kayak,2026-11,
+YYT,St. John's,Canada (no survey),195,,389,,,,,,,,Kayak,2026-11,
+FSP,Saint-Pierre,Saint-Pierre (no survey); may have no rental desk,380,,540,,,,,,,,Kayak,2026-11-26,"second round of quotes (2026-11-26, the user), local outfits where Kayak had nothing"
+FAI,Fairbanks,US airport not in the survey (season mean used),272,,703,,,,,,,,Kayak,2026-11,
+JNU,Juneau,US airport not in the survey (season mean used),299,,992,,,,,,,,Kayak,2026-11,
+HOM,Homer,US airport not in the survey (season mean used),299,,1650,,,,,,,,Kayak,2026-11,
+OME,Nome,US airport not in the survey; local outfits only (Aurora/Stampede); road system closed in winter,400,,700,,,,,,,,Kayak,2026-11-26,"second round of quotes (2026-11-26, the user), local outfits where Kayak had nothing"
+BRW,Utqiagvik,US airport not in the survey; may have no rental desk,800,,1000,,,,,,,,Kayak,2026-11-26,"second round of quotes (2026-11-26, the user), local outfits where Kayak had nothing"
+DUT,Unalaska,US airport not in the survey; local outfits only,350,,600,,,,,,,,Kayak,2026-11-26,"second round of quotes (2026-11-26, the user), local outfits where Kayak had nothing"
+ITO,Hilo,US airport not in the survey (season mean used),314,,324,,,,,,,,Kayak,2026-11,
+SEA,Seattle,CALIBRATION: in the survey,162,,384,,,,,,,,Kayak,2026-11-26,second round of calibration quotes (2026-11-26)
+BOS,Boston,CALIBRATION: in the survey,216,,439,,,,,,,,Kayak,2026-11-26,second round of calibration quotes (2026-11-26)
+MSP,Minneapolis,CALIBRATION: in the survey,297,,388,,,,,,,,Kayak,2026-11,
+DEN,Denver,CALIBRATION: in the survey,157,,300,,,,,,,,Kayak,2026-11-26,second round of calibration quotes (2026-11-26)
+ANC,Anchorage,CALIBRATION: in the survey,264,,903,,,,,,,,Kayak,2026-11,
+SFO,San Francisco,CALIBRATION: in the survey,193,,314,,,,,,,,Kayak,2026-11-26,second round of calibration quotes (2026-11-26)
+PHX,Phoenix,CALIBRATION: in the survey,213,,318,,,,,,,,Kayak,2026-11-26,second round of calibration quotes (2026-11-26)
+ORD,Chicago O'Hare,CALIBRATION: in the survey,208,,294,,,,,,,,Kayak,2026-11-26,second round of calibration quotes (2026-11-26)

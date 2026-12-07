@@ -1,0 +1,64 @@
+region,dollars_per_gallon,source,as_of
+CA-AB,3.796,"Statistics Canada, Calgary, Alberta + Edmonton, Alberta",average of 2023-01-01 to 2025-12-31
+CA-BC,4.953,"Statistics Canada, Vancouver, British Columbia + Victoria, British Columbia",average of 2023-01-01 to 2025-12-31
+CA-MB,3.921,"Statistics Canada, Winnipeg, Manitoba",average of 2023-01-01 to 2025-12-31
+CA-NB,4.365,"Statistics Canada, Saint John, New Brunswick",average of 2023-01-01 to 2025-12-31
+CA-NL,4.6,"Statistics Canada, St. John's, Newfoundland and Labrador",average of 2023-01-01 to 2025-12-31
+CA-NS,4.353,"Statistics Canada, Halifax, Nova Scotia",average of 2023-01-01 to 2025-12-31
+CA-ON,4.148,"Statistics Canada, Toronto, Ontario",average of 2023-01-01 to 2025-12-31
+CA-QC,4.513,"Statistics Canada, Montréal, Quebec + Québec, Quebec",average of 2023-01-01 to 2025-12-31
+CA-SK,4.057,"Statistics Canada, Regina, Saskatchewan + Saskatoon, Saskatchewan",average of 2023-01-01 to 2025-12-31
+CA-YT,4.886,"Statistics Canada, Whitehorse, Yukon",average of 2023-01-01 to 2025-12-31
+PM,4.6,"Statistics Canada, St. John's, Newfoundland and Labrador (rough: not published for this place)",average of 2023-01-01 to 2025-12-31
+US-AK,3.928,"EIA weekly, West Coast (PADD 5) Except California (rough: not published for this place)",average of 2023-01-01 to 2025-12-31
+US-AL,2.885,"EIA weekly, Gulf Coast",average of 2023-01-01 to 2025-12-31
+US-AR,2.885,"EIA weekly, Gulf Coast",average of 2023-01-01 to 2025-12-31
+US-AZ,3.928,"EIA weekly, West Coast (PADD 5) Except California",average of 2023-01-01 to 2025-12-31
+US-CA,4.569,"EIA weekly, California",average of 2023-01-01 to 2025-12-31
+US-CO,3.148,"EIA weekly, Colorado",average of 2023-01-01 to 2025-12-31
+US-CT,3.234,"EIA weekly, New England (PADD 1A)",average of 2023-01-01 to 2025-12-31
+US-DC,3.345,"EIA weekly, Central Atlantic (PADD 1B)",average of 2023-01-01 to 2025-12-31
+US-DE,3.345,"EIA weekly, Central Atlantic (PADD 1B)",average of 2023-01-01 to 2025-12-31
+US-FL,3.177,"EIA weekly, Florida",average of 2023-01-01 to 2025-12-31
+US-GA,3.104,"EIA weekly, Lower Atlantic (PADD 1C)",average of 2023-01-01 to 2025-12-31
+US-HI,3.928,"EIA weekly, West Coast (PADD 5) Except California (rough: not published for this place)",average of 2023-01-01 to 2025-12-31
+US-IA,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-ID,3.264,"EIA weekly, Rocky Mountain",average of 2023-01-01 to 2025-12-31
+US-IL,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-IN,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-KS,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-KY,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-LA,2.885,"EIA weekly, Gulf Coast",average of 2023-01-01 to 2025-12-31
+US-MA,3.217,"EIA weekly, Massachusetts",average of 2023-01-01 to 2025-12-31
+US-MD,3.345,"EIA weekly, Central Atlantic (PADD 1B)",average of 2023-01-01 to 2025-12-31
+US-ME,3.234,"EIA weekly, New England (PADD 1A)",average of 2023-01-01 to 2025-12-31
+US-MI,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-MN,3.157,"EIA weekly, Minnesota",average of 2023-01-01 to 2025-12-31
+US-MO,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-MS,2.885,"EIA weekly, Gulf Coast",average of 2023-01-01 to 2025-12-31
+US-MT,3.264,"EIA weekly, Rocky Mountain",average of 2023-01-01 to 2025-12-31
+US-NC,3.104,"EIA weekly, Lower Atlantic (PADD 1C)",average of 2023-01-01 to 2025-12-31
+US-ND,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-NE,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-NH,3.234,"EIA weekly, New England (PADD 1A)",average of 2023-01-01 to 2025-12-31
+US-NJ,3.345,"EIA weekly, Central Atlantic (PADD 1B)",average of 2023-01-01 to 2025-12-31
+US-NM,2.885,"EIA weekly, Gulf Coast",average of 2023-01-01 to 2025-12-31
+US-NV,3.928,"EIA weekly, West Coast (PADD 5) Except California",average of 2023-01-01 to 2025-12-31
+US-NY,3.302,"EIA weekly, New York",average of 2023-01-01 to 2025-12-31
+US-OH,3.161,"EIA weekly, Ohio",average of 2023-01-01 to 2025-12-31
+US-OK,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-OR,3.928,"EIA weekly, West Coast (PADD 5) Except California",average of 2023-01-01 to 2025-12-31
+US-PA,3.345,"EIA weekly, Central Atlantic (PADD 1B)",average of 2023-01-01 to 2025-12-31
+US-RI,3.234,"EIA weekly, New England (PADD 1A)",average of 2023-01-01 to 2025-12-31
+US-SC,3.104,"EIA weekly, Lower Atlantic (PADD 1C)",average of 2023-01-01 to 2025-12-31
+US-SD,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-TN,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-TX,2.86,"EIA weekly, Texas",average of 2023-01-01 to 2025-12-31
+US-UT,3.264,"EIA weekly, Rocky Mountain",average of 2023-01-01 to 2025-12-31
+US-VA,3.104,"EIA weekly, Lower Atlantic (PADD 1C)",average of 2023-01-01 to 2025-12-31
+US-VT,3.234,"EIA weekly, New England (PADD 1A)",average of 2023-01-01 to 2025-12-31
+US-WA,4.217,"EIA weekly, Washington",average of 2023-01-01 to 2025-12-31
+US-WI,3.157,"EIA weekly, Midwest",average of 2023-01-01 to 2025-12-31
+US-WY,3.264,"EIA weekly, Rocky Mountain",average of 2023-01-01 to 2025-12-31
+US,3.307,"EIA weekly, U.S.",average of 2023-01-01 to 2025-12-31
+CA,4.216,"Statistics Canada, Canada",average of 2023-01-01 to 2025-12-31

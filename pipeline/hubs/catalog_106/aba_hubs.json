@@ -1,0 +1,1075 @@
+{
+ "_about": "The ABA Area hubs (status update: about 100). Base coordinates are approximate city/site centres, to be checked. A hotspot belongs to the nearest hub base within radius_km. fly_only: no road access (islands, bush Alaska). access_cost_dollars: an extra cost per visit (tours, ferries); the nonzero ones are ASSUMED placeholders, not measured.",
+ "radius_km": 120,
+ "hubs": [
+  {
+   "id": "ak-anchorage",
+   "name": "Anchorage",
+   "latitude": 61.22,
+   "longitude": -149.9,
+   "airport": "ANC",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-kenai",
+   "name": "Seward and Kenai Fjords",
+   "latitude": 60.1,
+   "longitude": -149.44,
+   "airport": "ANC",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-homer",
+   "name": "Homer and Kachemak Bay",
+   "latitude": 59.64,
+   "longitude": -151.55,
+   "airport": "HOM",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-fairbanks",
+   "name": "Fairbanks",
+   "latitude": 64.84,
+   "longitude": -147.72,
+   "airport": "FAI",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-denali",
+   "name": "Denali and the Denali Highway",
+   "latitude": 63.73,
+   "longitude": -148.91,
+   "airport": "FAI",
+   "region": "US-AK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ak-nome",
+   "name": "Nome and the Seward Peninsula",
+   "latitude": 64.5,
+   "longitude": -165.41,
+   "airport": "OME",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-gambell",
+   "name": "Gambell, St. Lawrence Island",
+   "latitude": 63.78,
+   "longitude": -171.74,
+   "airport": "GAM",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 1000,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-st-paul",
+   "name": "St. Paul Island, Pribilofs",
+   "latitude": 57.12,
+   "longitude": -170.28,
+   "airport": "SNP",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 2000,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-utqiagvik",
+   "name": "Utqiagvik (Barrow)",
+   "latitude": 71.29,
+   "longitude": -156.79,
+   "airport": "BRW",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-adak",
+   "name": "Adak, Aleutians",
+   "latitude": 51.88,
+   "longitude": -176.66,
+   "airport": "ADK",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-unalaska",
+   "name": "Unalaska and Dutch Harbor",
+   "latitude": 53.89,
+   "longitude": -166.54,
+   "airport": "DUT",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "ak-juneau",
+   "name": "Juneau and Southeast Alaska",
+   "latitude": 58.3,
+   "longitude": -134.42,
+   "airport": "JNU",
+   "region": "US-AK",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "yt-whitehorse",
+   "name": "Whitehorse, Yukon",
+   "latitude": 60.72,
+   "longitude": -135.06,
+   "airport": "YXY",
+   "region": "CA-YT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-oahu",
+   "name": "Oahu",
+   "latitude": 21.31,
+   "longitude": -157.86,
+   "airport": "HNL",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-kauai",
+   "name": "Kauai",
+   "latitude": 22.05,
+   "longitude": -159.5,
+   "airport": "LIH",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-maui",
+   "name": "Maui",
+   "latitude": 20.8,
+   "longitude": -156.33,
+   "airport": "OGG",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-hawaii",
+   "name": "Hawaii Island: Hilo and Volcano",
+   "latitude": 19.72,
+   "longitude": -155.08,
+   "airport": "ITO",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "hi-kona",
+   "name": "Kona and Kohala Coast",
+   "latitude": 19.64,
+   "longitude": -155.99,
+   "airport": "KOA",
+   "region": "US-HI",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-vancouver",
+   "name": "Vancouver and the Fraser Delta",
+   "latitude": 49.28,
+   "longitude": -123.12,
+   "airport": "YVR",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "bc-okanagan",
+   "name": "Okanagan Valley",
+   "latitude": 49.89,
+   "longitude": -119.5,
+   "airport": "YLW",
+   "region": "CA-BC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ab-calgary",
+   "name": "Calgary and the Alberta Foothills",
+   "latitude": 51.05,
+   "longitude": -114.07,
+   "airport": "YYC",
+   "region": "CA-AB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sk-regina",
+   "name": "Southern Saskatchewan Grasslands",
+   "latitude": 50.45,
+   "longitude": -104.61,
+   "airport": "YQR",
+   "region": "CA-SK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mb-winnipeg",
+   "name": "Winnipeg and Southern Manitoba",
+   "latitude": 49.9,
+   "longitude": -97.14,
+   "airport": "YWG",
+   "region": "CA-MB",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mb-churchill",
+   "name": "Churchill, Manitoba",
+   "latitude": 58.77,
+   "longitude": -94.17,
+   "airport": "YYQ",
+   "region": "CA-MB",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "on-point-pelee",
+   "name": "Point Pelee and Lake Erie North Shore",
+   "latitude": 42.05,
+   "longitude": -82.6,
+   "airport": "YQG",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-toronto",
+   "name": "Toronto",
+   "latitude": 43.65,
+   "longitude": -79.38,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "on-algonquin",
+   "name": "Algonquin Park",
+   "latitude": 45.84,
+   "longitude": -78.38,
+   "airport": "YYZ",
+   "region": "CA-ON",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-montreal",
+   "name": "Montreal",
+   "latitude": 45.5,
+   "longitude": -73.57,
+   "airport": "YUL",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "qc-tadoussac",
+   "name": "Tadoussac and the North Shore",
+   "latitude": 48.14,
+   "longitude": -69.72,
+   "airport": "YQB",
+   "region": "CA-QC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ns-halifax",
+   "name": "Halifax, Nova Scotia",
+   "latitude": 44.65,
+   "longitude": -63.58,
+   "airport": "YHZ",
+   "region": "CA-NS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nl-st-johns",
+   "name": "St. John's, Newfoundland",
+   "latitude": 47.56,
+   "longitude": -52.71,
+   "airport": "YYT",
+   "region": "CA-NL",
+   "fly_only": true,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "pm-saint-pierre",
+   "name": "Saint-Pierre and Miquelon",
+   "latitude": 46.78,
+   "longitude": -56.18,
+   "airport": "FSP",
+   "region": "PM",
+   "fly_only": true,
+   "access_cost_dollars": 0,
+   "min_checklists": 30
+  },
+  {
+   "id": "wa-seattle",
+   "name": "Seattle and Puget Sound",
+   "latitude": 47.61,
+   "longitude": -122.33,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-coast",
+   "name": "Washington Coast",
+   "latitude": 46.97,
+   "longitude": -124.16,
+   "airport": "SEA",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wa-okanogan",
+   "name": "Okanogan Highlands",
+   "latitude": 48.41,
+   "longitude": -119.53,
+   "airport": "EAT",
+   "region": "US-WA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-portland",
+   "name": "Portland and the Willamette Valley",
+   "latitude": 45.52,
+   "longitude": -122.68,
+   "airport": "PDX",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-coast",
+   "name": "Oregon Coast",
+   "latitude": 44.64,
+   "longitude": -124.05,
+   "airport": "PDX",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-malheur",
+   "name": "Malheur and Harney Basin",
+   "latitude": 43.59,
+   "longitude": -119.05,
+   "airport": "BOI",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "or-klamath",
+   "name": "Klamath Basin",
+   "latitude": 42.22,
+   "longitude": -121.78,
+   "airport": "LMT",
+   "region": "US-OR",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-humboldt",
+   "name": "Humboldt Bay and the North Coast",
+   "latitude": 40.87,
+   "longitude": -124.08,
+   "airport": "ACV",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-sacramento",
+   "name": "Sacramento Valley",
+   "latitude": 38.58,
+   "longitude": -121.49,
+   "airport": "SMF",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-bay-area",
+   "name": "San Francisco Bay Area",
+   "latitude": 37.77,
+   "longitude": -122.42,
+   "airport": "SFO",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-monterey",
+   "name": "Monterey Bay",
+   "latitude": 36.6,
+   "longitude": -121.89,
+   "airport": "MRY",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-eastern-sierra",
+   "name": "Eastern Sierra and Mono Lake",
+   "latitude": 37.96,
+   "longitude": -119.12,
+   "airport": "MMH",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-kern",
+   "name": "Kern County and the Southern Sierra",
+   "latitude": 35.37,
+   "longitude": -119.02,
+   "airport": "BFL",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-ventura",
+   "name": "Ventura and the Channel Islands",
+   "latitude": 34.28,
+   "longitude": -119.29,
+   "airport": "LAX",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-los-angeles",
+   "name": "Los Angeles",
+   "latitude": 34.05,
+   "longitude": -118.24,
+   "airport": "LAX",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-san-diego",
+   "name": "San Diego",
+   "latitude": 32.72,
+   "longitude": -117.16,
+   "airport": "SAN",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ca-salton-sea",
+   "name": "Salton Sea and Imperial Valley",
+   "latitude": 32.98,
+   "longitude": -115.53,
+   "airport": "PSP",
+   "region": "US-CA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nv-las-vegas",
+   "name": "Las Vegas and Southern Nevada",
+   "latitude": 36.17,
+   "longitude": -115.14,
+   "airport": "LAS",
+   "region": "US-NV",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-phoenix",
+   "name": "Phoenix",
+   "latitude": 33.45,
+   "longitude": -112.07,
+   "airport": "PHX",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-tucson",
+   "name": "Tucson",
+   "latitude": 32.22,
+   "longitude": -110.97,
+   "airport": "TUS",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-southeast",
+   "name": "Southeast Arizona (Huachucas, Chiricahuas)",
+   "latitude": 31.55,
+   "longitude": -110.3,
+   "airport": "TUS",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "az-flagstaff",
+   "name": "Flagstaff and the Mogollon Rim",
+   "latitude": 35.2,
+   "longitude": -111.65,
+   "airport": "FLG",
+   "region": "US-AZ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ut-salt-lake",
+   "name": "Salt Lake City and the Great Salt Lake",
+   "latitude": 40.76,
+   "longitude": -111.89,
+   "airport": "SLC",
+   "region": "US-UT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ut-southwest",
+   "name": "St. George and Southwest Utah",
+   "latitude": 37.1,
+   "longitude": -113.58,
+   "airport": "SGU",
+   "region": "US-UT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-albuquerque",
+   "name": "Albuquerque and the Middle Rio Grande",
+   "latitude": 35.08,
+   "longitude": -106.65,
+   "airport": "ABQ",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nm-southwest",
+   "name": "Southwest New Mexico",
+   "latitude": 32.77,
+   "longitude": -108.28,
+   "airport": "ELP",
+   "region": "US-NM",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-el-paso",
+   "name": "El Paso and the Trans-Pecos",
+   "latitude": 31.76,
+   "longitude": -106.49,
+   "airport": "ELP",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-big-bend",
+   "name": "Big Bend",
+   "latitude": 30.36,
+   "longitude": -103.66,
+   "airport": "MAF",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-hill-country",
+   "name": "Texas Hill Country",
+   "latitude": 30.05,
+   "longitude": -99.14,
+   "airport": "SAT",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-rio-grande",
+   "name": "Lower Rio Grande Valley",
+   "latitude": 26.2,
+   "longitude": -98.23,
+   "airport": "MFE",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-brownsville",
+   "name": "Brownsville and South Padre Island",
+   "latitude": 25.9,
+   "longitude": -97.5,
+   "airport": "BRO",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-coastal-bend",
+   "name": "Corpus Christi and the Coastal Bend",
+   "latitude": 27.8,
+   "longitude": -97.4,
+   "airport": "CRP",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-upper-coast",
+   "name": "Upper Texas Coast (High Island)",
+   "latitude": 29.57,
+   "longitude": -94.39,
+   "airport": "IAH",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "tx-panhandle",
+   "name": "Texas Panhandle and South Plains",
+   "latitude": 33.58,
+   "longitude": -101.86,
+   "airport": "LBB",
+   "region": "US-TX",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ok-oklahoma-city",
+   "name": "Central Oklahoma and the Wichita Mountains",
+   "latitude": 35.47,
+   "longitude": -97.52,
+   "airport": "OKC",
+   "region": "US-OK",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ks-wichita",
+   "name": "South-central Kansas",
+   "latitude": 37.69,
+   "longitude": -97.34,
+   "airport": "ICT",
+   "region": "US-KS",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ne-platte",
+   "name": "Platte River (Kearney)",
+   "latitude": 40.7,
+   "longitude": -99.08,
+   "airport": "EAR",
+   "region": "US-NE",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-denver",
+   "name": "Denver and the Front Range",
+   "latitude": 39.74,
+   "longitude": -104.99,
+   "airport": "DEN",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-gunnison",
+   "name": "Gunnison Basin",
+   "latitude": 38.55,
+   "longitude": -106.93,
+   "airport": "GUC",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "co-northeast",
+   "name": "Northeast Colorado Plains",
+   "latitude": 40.08,
+   "longitude": -102.22,
+   "airport": "DEN",
+   "region": "US-CO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "wy-jackson",
+   "name": "Jackson Hole and Yellowstone",
+   "latitude": 43.48,
+   "longitude": -110.76,
+   "airport": "JAC",
+   "region": "US-WY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-bozeman",
+   "name": "Bozeman and Southwest Montana",
+   "latitude": 45.68,
+   "longitude": -111.04,
+   "airport": "BZN",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mt-glacier",
+   "name": "Glacier and Flathead Valley",
+   "latitude": 48.2,
+   "longitude": -114.31,
+   "airport": "FCA",
+   "region": "US-MT",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "id-boise",
+   "name": "Boise and Southwest Idaho",
+   "latitude": 43.62,
+   "longitude": -116.2,
+   "airport": "BOI",
+   "region": "US-ID",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "sd-black-hills",
+   "name": "Black Hills",
+   "latitude": 44.08,
+   "longitude": -103.23,
+   "airport": "RAP",
+   "region": "US-SD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nd-prairie-potholes",
+   "name": "North Dakota Prairie Potholes",
+   "latitude": 46.91,
+   "longitude": -98.71,
+   "airport": "FAR",
+   "region": "US-ND",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-minneapolis",
+   "name": "Minneapolis and St. Paul",
+   "latitude": 44.98,
+   "longitude": -93.27,
+   "airport": "MSP",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mn-duluth",
+   "name": "Duluth and Sax-Zim Bog",
+   "latitude": 46.79,
+   "longitude": -92.1,
+   "airport": "DLH",
+   "region": "US-MN",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "il-chicago",
+   "name": "Chicago",
+   "latitude": 41.88,
+   "longitude": -87.63,
+   "airport": "ORD",
+   "region": "US-IL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mo-st-louis",
+   "name": "St. Louis",
+   "latitude": 38.63,
+   "longitude": -90.2,
+   "airport": "STL",
+   "region": "US-MO",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-grayling",
+   "name": "Northern Lower Michigan (Grayling)",
+   "latitude": 44.66,
+   "longitude": -84.71,
+   "airport": "TVC",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "mi-whitefish-point",
+   "name": "Whitefish Point and the Eastern Upper Peninsula",
+   "latitude": 46.63,
+   "longitude": -85.03,
+   "airport": "CIU",
+   "region": "US-MI",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "oh-magee-marsh",
+   "name": "Magee Marsh and Western Lake Erie",
+   "latitude": 41.63,
+   "longitude": -83.19,
+   "airport": "TOL",
+   "region": "US-OH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-adirondacks",
+   "name": "Adirondacks",
+   "latitude": 44.33,
+   "longitude": -74.13,
+   "airport": "SLK",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ny-new-york-city",
+   "name": "New York City and Long Island",
+   "latitude": 40.71,
+   "longitude": -74.01,
+   "airport": "JFK",
+   "region": "US-NY",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nj-cape-may",
+   "name": "Cape May",
+   "latitude": 38.94,
+   "longitude": -74.91,
+   "airport": "ACY",
+   "region": "US-NJ",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "md-delmarva",
+   "name": "Delmarva Peninsula",
+   "latitude": 38.37,
+   "longitude": -75.6,
+   "airport": "SBY",
+   "region": "US-MD",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-boston",
+   "name": "Boston and the North Shore",
+   "latitude": 42.36,
+   "longitude": -71.06,
+   "airport": "BOS",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ma-cape-cod",
+   "name": "Cape Cod",
+   "latitude": 41.68,
+   "longitude": -69.96,
+   "airport": "BOS",
+   "region": "US-MA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nh-white-mountains",
+   "name": "White Mountains",
+   "latitude": 44.27,
+   "longitude": -71.3,
+   "airport": "MHT",
+   "region": "US-NH",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "me-acadia",
+   "name": "Acadia and Downeast Maine",
+   "latitude": 44.39,
+   "longitude": -68.2,
+   "airport": "BHB",
+   "region": "US-ME",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-outer-banks",
+   "name": "Outer Banks (Hatteras)",
+   "latitude": 35.25,
+   "longitude": -75.53,
+   "airport": "ORF",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "nc-asheville",
+   "name": "Asheville and the Southern Appalachians",
+   "latitude": 35.6,
+   "longitude": -82.55,
+   "airport": "AVL",
+   "region": "US-NC",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "ga-savannah",
+   "name": "Savannah and the Georgia Coast",
+   "latitude": 32.08,
+   "longitude": -81.09,
+   "airport": "SAV",
+   "region": "US-GA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-tallahassee",
+   "name": "Tallahassee and the Big Bend",
+   "latitude": 30.44,
+   "longitude": -84.28,
+   "airport": "TLH",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-orlando",
+   "name": "Central Florida",
+   "latitude": 28.54,
+   "longitude": -81.38,
+   "airport": "MCO",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-tampa",
+   "name": "Tampa Bay",
+   "latitude": 27.95,
+   "longitude": -82.46,
+   "airport": "TPA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-miami",
+   "name": "Miami and Southeast Florida",
+   "latitude": 25.76,
+   "longitude": -80.19,
+   "airport": "MIA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-everglades",
+   "name": "Everglades (Homestead)",
+   "latitude": 25.47,
+   "longitude": -80.48,
+   "airport": "MIA",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-key-west",
+   "name": "Florida Keys",
+   "latitude": 24.56,
+   "longitude": -81.78,
+   "airport": "EYW",
+   "region": "US-FL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "fl-dry-tortugas",
+   "name": "Dry Tortugas",
+   "latitude": 24.63,
+   "longitude": -82.87,
+   "airport": "EYW",
+   "region": "US-FL",
+   "fly_only": true,
+   "access_cost_dollars": 200,
+   "min_checklists": 30
+  },
+  {
+   "id": "al-dauphin-island",
+   "name": "Dauphin Island and Mobile Bay",
+   "latitude": 30.25,
+   "longitude": -88.11,
+   "airport": "MOB",
+   "region": "US-AL",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "la-new-orleans",
+   "name": "New Orleans",
+   "latitude": 29.95,
+   "longitude": -90.07,
+   "airport": "MSY",
+   "region": "US-LA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  },
+  {
+   "id": "la-cameron",
+   "name": "Southwest Louisiana (Cameron Parish)",
+   "latitude": 30.23,
+   "longitude": -93.22,
+   "airport": "LCH",
+   "region": "US-LA",
+   "fly_only": false,
+   "access_cost_dollars": 0
+  }
+ ]
+}

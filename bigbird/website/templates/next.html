@@ -1,0 +1,40 @@
+{#- Next on a day with no outing (bigbird/website/next_page.py next_up): what comes next and when, then
+    its outing card (this week's next outing, with its map beside it on a laptop) or its stops (a later week), "Plan an
+    outing today", and "After that" (Year's next row). A trip that comes next is shown by trip.html instead. #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% import "changes.html" as changes with context %}
+{% block title %}Next{% endblock %}
+{% set uses_map = map_data is not none %}
+{% block main %}
+{#- an outing skipped this week, with the control that brings it back, as on Year #}
+{% for day, kind, stops in skipped or [] %}{{ changes.outing_gone(day, kind, stops) }}{% endfor -%}
+
+{% macro alert_link(species) %}{{ url_for('alerts', alert=species) }}{% endmacro %}
+{{ parts.road_notice() }}{{ parts.outside_notice() }}
+{% if request.args.skipped %}<p class="notice" role="status">{{ w.skipped_note() }}</p>{% endif %}
+{#- the kind tag ("In 2 days · an outing near home"), the summary line (its day, how far, its new
+    birds), the card with its map beside it on a laptop, the quiet action, then After that #}
+{% if coming %}{% set kind = w.kind_outing(days) %}<h1 class="kind-tag"><b>{{ kind[0] }}</b> · {{ kind[1] }}</h1>
+<dl class="context summary"><div><dt>{{ "Day" if coming.kind == "outing" else "Week" }}</dt><dd>{{ w.day(coming.date) if coming.kind == "outing" else w.date_range(coming.row.first, coming.row.last) }}</dd></div>
+<div><dt>New birds</dt><dd>{{ w.about(coming.outing.expected_new_species if coming.kind == "outing" else coming.row.new) }}</dd></div></dl>
+{% else %}{% set heading = w.next_heading(coming, days) %}<section class="hero next-hero"><h1>{{ heading[0] }}</h1><p>{{ heading[1]|links }}</p></section>{% endif %}
+<div class="week">
+<div class="col-main">
+{% if coming and coming.kind == "outing" %}{{ parts.outing_card(coming.outing, weekly, alert_link, controls=home_controls_of(coming.outing)) }}
+{% elif coming and coming.kind == "week" %}<article class="outing">
+<header><p class="kicker">{{ w.year_row_what(coming.row) }}</p><h2>{{ w.year_row_dates(coming.row.spans) }}</h2></header>
+<dl class="facts top"><div><dt>New birds</dt><dd>{{ w.about_birds(coming.row.new) }}</dd></div></dl>
+<ol class="row-outings">{% for stops in coming.row.outings %}<li>{% if coming.row.count > 1 %}<span class="outing-no" aria-label="{{ w.year_week_outing(loop.index, coming.row.count) }}">{{ loop.index }}</span>{% endif %}<span>{{ parts.stops_line(stops) }}</span></li>{% endfor %}</ol>
+<p class="trip-links"><a href="{{ url_for('year', open=coming.row.id) }}#{{ coming.row.id }}">{{ w.open_in_year() }}</a></p>
+</article>{% endif %}
+{{ parts.plan_today_form(plan_error) }}
+{{ parts.after_line(after) }}
+</div>
+{% if map_data %}<aside class="col-side"><figure class="mapbox">{{ parts.map_box("map", "Map of the next outing's stops") }}<figcaption class="note">{{ w.map_caption(1, [coming.outing]) }}</figcaption></figure></aside>{% endif %}
+</div>
+{% endblock %}
+{% block scripts %}{% if map_data %}
+<script>addEventListener("DOMContentLoaded", function () { drawMap("map", {{ map_data|tojson }}); });</script>   {#- after the deferred map scripts #}
+{% endif %}{% endblock %}
+

@@ -1,0 +1,289 @@
+genus,family
+Dendrocygna,"Ducks, Geese, and Waterfowl"
+Anser,"Ducks, Geese, and Waterfowl"
+Branta,"Ducks, Geese, and Waterfowl"
+Cygnus,"Ducks, Geese, and Waterfowl"
+Tadorna,"Ducks, Geese, and Waterfowl"
+Aix,"Ducks, Geese, and Waterfowl"
+Spatula,"Ducks, Geese, and Waterfowl"
+Mareca,"Ducks, Geese, and Waterfowl"
+Anas,"Ducks, Geese, and Waterfowl"
+Aythya,"Ducks, Geese, and Waterfowl"
+Somateria,"Ducks, Geese, and Waterfowl"
+Histrionicus,"Ducks, Geese, and Waterfowl"
+Melanitta,"Ducks, Geese, and Waterfowl"
+Clangula,"Ducks, Geese, and Waterfowl"
+Bucephala,"Ducks, Geese, and Waterfowl"
+Lophodytes,"Ducks, Geese, and Waterfowl"
+Mergus,"Ducks, Geese, and Waterfowl"
+Oxyura,"Ducks, Geese, and Waterfowl"
+Colinus,New World Quail
+Oreortyx,New World Quail
+Callipepla,New World Quail
+Meleagris,"Pheasants, Grouse, and Allies"
+Bonasa,"Pheasants, Grouse, and Allies"
+Canachites,"Pheasants, Grouse, and Allies"
+Dendragapus,"Pheasants, Grouse, and Allies"
+Lagopus,"Pheasants, Grouse, and Allies"
+Perdix,"Pheasants, Grouse, and Allies"
+Phasianus,"Pheasants, Grouse, and Allies"
+Columba,Pigeons and Doves
+Patagioenas,Pigeons and Doves
+Streptopelia,Pigeons and Doves
+Zenaida,Pigeons and Doves
+Geococcyx,Cuckoos
+Coccyzus,Cuckoos
+Cuculus,Cuckoos
+Chordeiles,Nightjars and Allies
+Phalaenoptilus,Nightjars and Allies
+Antrostomus,Nightjars and Allies
+Cypseloides,Swifts
+Chaetura,Swifts
+Aeronautes,Swifts
+Archilochus,Hummingbirds
+Calypte,Hummingbirds
+Selasphorus,Hummingbirds
+Cynanthus,Hummingbirds
+Rallus,"Rails, Gallinules, and Coots"
+Crex,"Rails, Gallinules, and Coots"
+Porzana,"Rails, Gallinules, and Coots"
+Gallinula,"Rails, Gallinules, and Coots"
+Fulica,"Rails, Gallinules, and Coots"
+Porphyrio,"Rails, Gallinules, and Coots"
+Coturnicops,"Rails, Gallinules, and Coots"
+Aramus,Limpkin
+Antigone,Cranes
+Himantopus,Stilts and Avocets
+Recurvirostra,Stilts and Avocets
+Haematopus,Oystercatchers
+Vanellus,Plovers and Lapwings
+Pluvialis,Plovers and Lapwings
+Charadrius,Plovers and Lapwings
+Anarhynchus,Plovers and Lapwings
+Bartramia,Sandpipers and Allies
+Numenius,Sandpipers and Allies
+Limosa,Sandpipers and Allies
+Limnodromus,Sandpipers and Allies
+Scolopax,Sandpipers and Allies
+Gallinago,Sandpipers and Allies
+Phalaropus,Sandpipers and Allies
+Actitis,Sandpipers and Allies
+Tringa,Sandpipers and Allies
+Arenaria,Sandpipers and Allies
+Calidris,Sandpipers and Allies
+Stercorarius,Skuas and Jaegers
+Cerorhinca,"Auks, Murres, and Puffins"
+Fratercula,"Auks, Murres, and Puffins"
+Ptychoramphus,"Auks, Murres, and Puffins"
+Aethia,"Auks, Murres, and Puffins"
+Brachyramphus,"Auks, Murres, and Puffins"
+Cepphus,"Auks, Murres, and Puffins"
+Uria,"Auks, Murres, and Puffins"
+Alle,"Auks, Murres, and Puffins"
+Alca,"Auks, Murres, and Puffins"
+Synthliboramphus,"Auks, Murres, and Puffins"
+Creagrus,"Gulls, Terns, and Skimmers"
+Hydrocoloeus,"Gulls, Terns, and Skimmers"
+Rhodostethia,"Gulls, Terns, and Skimmers"
+Rissa,"Gulls, Terns, and Skimmers"
+Pagophila,"Gulls, Terns, and Skimmers"
+Xema,"Gulls, Terns, and Skimmers"
+Chroicocephalus,"Gulls, Terns, and Skimmers"
+Leucophaeus,"Gulls, Terns, and Skimmers"
+Larus,"Gulls, Terns, and Skimmers"
+Rynchops,"Gulls, Terns, and Skimmers"
+Onychoprion,"Gulls, Terns, and Skimmers"
+Sternula,"Gulls, Terns, and Skimmers"
+Gelochelidon,"Gulls, Terns, and Skimmers"
+Hydroprogne,"Gulls, Terns, and Skimmers"
+Chlidonias,"Gulls, Terns, and Skimmers"
+Sterna,"Gulls, Terns, and Skimmers"
+Thalasseus,"Gulls, Terns, and Skimmers"
+Phoenicopterus,Flamingos
+Podilymbus,Grebes
+Podiceps,Grebes
+Aechmophorus,Grebes
+Phaethon,Tropicbirds
+Gavia,Loons
+Phoebastria,Albatrosses
+Thalassarche,Albatrosses
+Oceanites,Southern Storm-Petrels
+Hydrobates,Northern Storm-Petrels
+Fulmarus,Shearwaters and Petrels
+Pterodroma,Shearwaters and Petrels
+Calonectris,Shearwaters and Petrels
+Ardenna,Shearwaters and Petrels
+Puffinus,Shearwaters and Petrels
+Mycteria,Storks
+Fregata,Frigatebirds
+Morus,Boobies and Gannets
+Sula,Boobies and Gannets
+Anhinga,Anhingas
+Urile,Cormorants and Shags
+Nannopterum,Cormorants and Shags
+Phalacrocorax,Cormorants and Shags
+Eudocimus,Ibises and Spoonbills
+Plegadis,Ibises and Spoonbills
+Platalea,Ibises and Spoonbills
+Botaurus,"Herons, Egrets, and Bitterns"
+Nyctanassa,"Herons, Egrets, and Bitterns"
+Nycticorax,"Herons, Egrets, and Bitterns"
+Egretta,"Herons, Egrets, and Bitterns"
+Butorides,"Herons, Egrets, and Bitterns"
+Ardea,"Herons, Egrets, and Bitterns"
+Pelecanus,Pelicans
+Gymnogyps,New World Vultures
+Coragyps,New World Vultures
+Cathartes,New World Vultures
+Pandion,Osprey
+Elanus,"Hawks, Eagles, and Kites"
+Elanoides,"Hawks, Eagles, and Kites"
+Aquila,"Hawks, Eagles, and Kites"
+Accipiter,"Hawks, Eagles, and Kites"
+Astur,"Hawks, Eagles, and Kites"
+Circus,"Hawks, Eagles, and Kites"
+Haliaeetus,"Hawks, Eagles, and Kites"
+Ictinia,"Hawks, Eagles, and Kites"
+Buteogallus,"Hawks, Eagles, and Kites"
+Buteo,"Hawks, Eagles, and Kites"
+Tyto,Barn-Owls
+Megascops,Owls
+Bubo,Owls
+Glaucidium,Owls
+Athene,Owls
+Strix,Owls
+Asio,Owls
+Aegolius,Owls
+Megaceryle,Kingfishers
+Sphyrapicus,Woodpeckers
+Melanerpes,Woodpeckers
+Picoides,Woodpeckers
+Dryobates,Woodpeckers
+Leuconotopicus,Woodpeckers
+Dryocopus,Woodpeckers
+Colaptes,Woodpeckers
+Caracara,Falcons and Caracaras
+Falco,Falcons and Caracaras
+Myiopsitta,New World and African Parrots
+Psittacara,New World and African Parrots
+Contopus,Tyrant Flycatchers
+Empidonax,Tyrant Flycatchers
+Sayornis,Tyrant Flycatchers
+Pyrocephalus,Tyrant Flycatchers
+Myiarchus,Tyrant Flycatchers
+Myiodynastes,Tyrant Flycatchers
+Tyrannus,Tyrant Flycatchers
+Vireo,"Vireos, Shrike-Babblers, and Erpornis"
+Lanius,Shrikes
+Perisoreus,"Crows, Jays, and Magpies"
+Gymnorhinus,"Crows, Jays, and Magpies"
+Cyanocitta,"Crows, Jays, and Magpies"
+Aphelocoma,"Crows, Jays, and Magpies"
+Pica,"Crows, Jays, and Magpies"
+Nucifraga,"Crows, Jays, and Magpies"
+Corvus,"Crows, Jays, and Magpies"
+Poecile,"Tits, Chickadees, and Titmice"
+Baeolophus,"Tits, Chickadees, and Titmice"
+Eremophila,Larks
+Riparia,Swallows
+Tachycineta,Swallows
+Progne,Swallows
+Stelgidopteryx,Swallows
+Hirundo,Swallows
+Petrochelidon,Swallows
+Phylloscopus,Leaf Warblers
+Psaltriparus,Long-tailed Tits
+Chamaea,Parrotbills
+Corthylio,Kinglets
+Regulus,Kinglets
+Sitta,Nuthatches
+Certhia,Treecreepers
+Polioptila,Gnatcatchers
+Salpinctes,Wrens
+Catherpes,Wrens
+Troglodytes,Wrens
+Nannus,Wrens
+Cistothorus,Wrens
+Thryothorus,Wrens
+Thryomanes,Wrens
+Cinclus,Dippers
+Sturnus,Starlings
+Dumetella,Mockingbirds and Thrashers
+Toxostoma,Mockingbirds and Thrashers
+Oreoscoptes,Mockingbirds and Thrashers
+Mimus,Mockingbirds and Thrashers
+Sialia,Thrushes and Allies
+Myadestes,Thrushes and Allies
+Ixoreus,Thrushes and Allies
+Catharus,Thrushes and Allies
+Hylocichla,Thrushes and Allies
+Turdus,Thrushes and Allies
+Muscicapa,Old World Flycatchers
+Tarsiger,Old World Flycatchers
+Ficedula,Old World Flycatchers
+Oenanthe,Old World Flycatchers
+Bombycilla,Waxwings
+Phainopepla,Silky-flycatchers
+Lonchura,Waxbills and Allies
+Passer,Old World Sparrows
+Prunella,Accentors
+Motacilla,Wagtails and Pipits
+Anthus,Wagtails and Pipits
+Fringilla,"Finches, Euphonias, and Allies"
+Hesperiphona,"Finches, Euphonias, and Allies"
+Pinicola,"Finches, Euphonias, and Allies"
+Leucosticte,"Finches, Euphonias, and Allies"
+Haemorhous,"Finches, Euphonias, and Allies"
+Acanthis,"Finches, Euphonias, and Allies"
+Loxia,"Finches, Euphonias, and Allies"
+Spinus,"Finches, Euphonias, and Allies"
+Calcarius,Longspurs and Snow Buntings
+Rhynchophanes,Longspurs and Snow Buntings
+Plectrophenax,Longspurs and Snow Buntings
+Schoeniclus,Old World Buntings
+Peucaea,New World Sparrows
+Ammodramus,New World Sparrows
+Spizella,New World Sparrows
+Amphispiza,New World Sparrows
+Chondestes,New World Sparrows
+Calamospiza,New World Sparrows
+Spizelloides,New World Sparrows
+Passerella,New World Sparrows
+Junco,New World Sparrows
+Zonotrichia,New World Sparrows
+Artemisiospiza,New World Sparrows
+Pooecetes,New World Sparrows
+Centronyx,New World Sparrows
+Ammospiza,New World Sparrows
+Passerculus,New World Sparrows
+Melospiza,New World Sparrows
+Melozone,New World Sparrows
+Aimophila,New World Sparrows
+Pipilo,New World Sparrows
+Icteria,Troupials and Allies
+Xanthocephalus,Troupials and Allies
+Dolichonyx,Troupials and Allies
+Sturnella,Troupials and Allies
+Icterus,Troupials and Allies
+Agelaius,Troupials and Allies
+Molothrus,Troupials and Allies
+Euphagus,Troupials and Allies
+Quiscalus,Troupials and Allies
+Seiurus,New World Warblers
+Helmitheros,New World Warblers
+Parkesia,New World Warblers
+Vermivora,New World Warblers
+Mniotilta,New World Warblers
+Protonotaria,New World Warblers
+Limnothlypis,New World Warblers
+Leiothlypis,New World Warblers
+Oporornis,New World Warblers
+Geothlypis,New World Warblers
+Setophaga,New World Warblers
+Cardellina,New World Warblers
+Myioborus,New World Warblers
+Piranga,Cardinals and Allies
+Cardinalis,Cardinals and Allies
+Pheucticus,Cardinals and Allies
+Passerina,Cardinals and Allies
+Spiza,Cardinals and Allies

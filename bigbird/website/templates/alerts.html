@@ -1,0 +1,134 @@
+{#- Alerts: the rare birds reported near you, one row each. A row opens its chase card under it
+    (screens.chase: the verdict, then the chance on each of the next 7 days; a day links to its own verdict; "Dismiss"
+    moves the alert to the dismissed list). Then "Add an alert" (which also changes one) and the dismissed alerts, each
+    restored or deleted. On a desktop the lists are on the left and the form on the right; below 1100 px, one column. #}
+{% extends "base.html" %}
+{% import "parts.html" as parts with context %}
+{% block title %}Alerts{% endblock %}
+{% set uses_map = true %}
+{% block main %}{% set listed = scope.near if scope else weekly.alerts %}{% set shown = card_data.cards[0].species if chosen and card_data and card_data.cards else none %}{% set on_trip = scope and scope.where == "trip" %}
+{% macro alert_entry(alert, shown, rest=false) %}<div class="alert-entry" role="listitem"><a class="alert-row swap{% if alert.species == shown %} selected{% endif %}" href="{{ card_link(alert.species, none, rest) }}"{% if alert.species == shown %} aria-current="true"{% endif %}><span class="a-species"><span class="cn"{% if alert.scientific_name %} title="{{ alert.scientific_name }}"{% endif %}>{{ alert.species }}</span></span><span class="a-place">{{ parts.hotspot(alert.location) }}</span><span class="a-meta">{{ w.reported_cell(alert, weekly.date) }}</span><span class="a-meta">{{ w.alert_trip_cell(alert.trip) if alert.trip else w.alert_in_plan(alert.verdict) }}</span><span class="sum-chevron" aria-hidden="true"></span></a></div>{% endmacro %}
+{% macro card_link(species, day=none, rest=false) %}{{ url_for('alerts', alert=species, day=day, all="1" if rest or show_rest else none) }}{% endmacro %}
+{{ parts.road_notice() }}
+<section class="hero">
+{% if scope %}{% if listed %}
+<p class="hero-line"><span class="big">{{ listed|length }}</span> {{ w.trip_alerts_headline(listed|length) if on_trip else w.alerts_headline(listed|length, w.near_coming_trip(listed)) }}</p>
+<p>{% if on_trip %}{{ w.trip_fact(scope.trip) }}. {{ w.trip_alerts_line(listed) }}{% else %}{{ w.alerts_line(listed) }}{% endif %}</p>
+{% elif scope.rest %}
+<h1>{{ w.no_alerts_near(on_trip)[0] }}</h1>
+<p>{% if on_trip %}{{ w.trip_fact(scope.trip) }}. {% endif %}{{ w.no_alerts_near(on_trip)[1] }}</p>
+{% else %}
+<h1>{{ w.no_alerts()[0] }}</h1>
+<p>{{ w.no_alerts()[1] }}</p>
+{% endif %}
+{% elif weekly.alerts %}
+<p class="hero-line"><span class="big">{{ weekly.alerts|length }}</span> {{ w.alerts_headline(weekly.alerts|length) }}</p>
+<p>{{ w.alerts_line(weekly.alerts) }}</p>
+{% else %}
+<h1>{{ w.no_alerts()[0] }}</h1>
+<p>{{ w.no_alerts()[1] }}</p>
+{% endif %}
+{% if saved_elsewhere %}<p class="small">{{ w.saved_elsewhere_line(scope.rest|length, on_trip) }}</p>
+{% endif %}{% if dismissed %}<p class="small">{{ w.dismissed_line(dismissed) }}</p>{% endif %}
+{% if deleted %}<p class="small">{{ w.deleted_line(deleted) }}</p>{% endif %}
+</section>
+<div class="alerts-layout{% if not (listed or (scope and scope.rest) or dismissed_alerts or card_data) %} alone{% endif %}">
+<div class="alerts-main">
+{% if listed or (scope and scope.rest) %}{% if listed %}
+<div class="alert-list" role="list">
+<div class="alert-row head" aria-hidden="true"><span>Species</span><span>Place</span><span>Reported</span><span>In your plan</span></div>
+{% set shown = card_data.cards[0].species if chosen and card_data and card_data.cards else none %}
+{#- the first six, then "Show all N" (parts.long_list); open when the alert shown is among the rest #}
+{% set cut = 6 if listed|length > 8 else listed|length %}{% set later = listed[cut:]|map(attribute="species")|list %}
+{% for alert in listed[:cut] %}{{ alert_entry(alert, shown) }}
+{% endfor %}</div>
+{% if listed|length > cut %}<details class="show-rest"{% if shown in later %} open{% endif %}><summary><span class="show-closed">{{ w.show_all(listed|length) }}</span><span class="show-open">{{ w.show_fewer() }}</span></summary>
+<div class="alert-list" role="list">{% for alert in listed[cut:] %}{{ alert_entry(alert, shown) }}
+{% endfor %}</div></details>{% endif %}{% endif %}{% if scope and scope.rest %}
+{#- the rest, counted under one link, so a scope never hides alerts without saying how many. Open when
+    the address says so (?all=1, kept by the script below so Back closes it) or asks for one of them #}
+<details class="more rest-alerts" id="rest-alerts"{% if show_rest %} open{% endif %}><summary>{{ w.rest_heading(scope.rest|length, on_trip) }}</summary>
+<div class="alert-list" role="list">{% for alert in scope.rest %}{{ alert_entry(alert, shown, true) }}
+{% endfor %}</div></details>{% endif %}
+<p class="note">{{ w.trip_list_note() if on_trip else w.alerts_list_note() }}</p>
+{% endif %}
+{% if dismissed_alerts %}
+<details class="more" id="dismissed"><summary>{{ w.dismissed_heading(dismissed_alerts|length) }}</summary>
+<p class="note">{{ w.dismissed_note() }}</p>
+<ul class="dismissed-list">{% for alert in dismissed_alerts %}<li><div><span class="cn">{{ alert.species }}</span><span class="small">{{ parts.hotspot(alert.place) }}{{ w.DOT }}{{ w.reported_cell(alert, today.isoformat()) }}</span></div>
+<form method="post" action="{{ url_for('alerts') }}" class="dismissed-actions">{{ stamp() }}<input type="hidden" name="index" value="{{ loop.index0 }}"><input type="hidden" name="species" value="{{ alert.species }}"><button class="btn ghost" type="submit" name="action" value="delete">Delete</button><button class="btn quiet" type="submit" name="action" value="restore">Restore</button></form></li>{% endfor %}</ul>
+</details>
+{% endif %}
+</div>
+<div class="alerts-side">
+<details class="change" id="add-alert"{% if adding %} open{% endif %}>{% set changing = form.index is not none and not error %}{{ parts.change_summary(w.change_alert_heading(form.species) if changing else w.add_alert(), none if changing or not (listed or (scope and scope.rest)) else w.add_alert_values()) }}<div class="panel">
+<form method="post" action="{{ url_for('alerts') }}" class="saving">{{ stamp() }}
+{% if form.index is not none %}<input type="hidden" name="index" value="{{ form.index }}">{% endif %}
+{% if error %}<p class="error" role="alert">{{ w.form_error(error) }}</p>{% endif %}
+{% if lists_note %}<p class="hint">{{ lists_note }}</p>{% endif %}<div class="field"><span class="label">Species</span>{{ parts.picker("species", "radio", species_groups, [form.species] if form.species else [], "species", "Species", on_list=year_list) }}</div>
+<fieldset class="field"><legend>Where</legend>
+<div><span class="choice-info"><label class="choice"><input type="radio" name="where" value="hotspot"{% if form.where != "place" %} checked{% endif %}> At a hotspot</label>{{ parts.info("hotspot") }}</span><label class="choice"><input type="radio" name="where" value="place"{% if form.where == "place" %} checked{% endif %}> Somewhere else</label></div></fieldset>
+<div class="where-hotspot field">{{ parts.picker("location", "radio", hotspots, [form.location] if form.location else [], "hotspots", "The hotspot") }}</div>
+<div class="where-place field"><label for="location_name">Place name</label><input class="input" id="location_name" name="location_name" value="{{ form.location_name }}" placeholder="{{ w.place_default() }}">
+<div id="point-map" class="map small-map js-only" role="img" aria-label="Map: click where the bird was"></div>
+<div class="inline"><label class="coord">Latitude <input class="input short" name="latitude" id="latitude" inputmode="decimal" value="{{ form.latitude }}"></label><label class="coord">Longitude <input class="input short" name="longitude" id="longitude" inputmode="decimal" value="{{ form.longitude }}"></label></div>
+<p class="hint">{{ w.point_hint() }}</p></div>
+<div class="inline">
+<div class="field"><label for="first_reported">First reported</label>{{ parts.select("first_reported", report_days, form.first_reported) }}</div>
+<div class="field"><label for="last_reported">Last reported</label>{{ parts.select("last_reported", report_days, form.last_reported) }}</div>
+<div class="field"><label for="missed_on">You looked and missed it</label>{{ parts.select("missed_on", [("", "Not missed")] + report_days, form.missed_on) }}</div>
+</div>
+{{ parts.save_row(w.save_alert_button() if form.index is not none else w.add_alert_button(), False, False) }}
+</form></div></details>
+<section class="chase" id="chase" aria-label="Chase card" data-planning="{{ w.planning_card() }}"{% if not card_data %} hidden{% endif %}>{% if card_data %}
+{% if card_data.message %}<p>{{ w.chase_message(card_data.message) }}</p>{% endif %}
+{% if card_data.day_error %}<p class="warn">{{ card_data.day_error }}</p>{% endif %}
+{% if saved and not saved_elsewhere %}<p class="small">{{ w.alert_saved_line() }}</p>{% endif %}
+{% for card in card_data.cards %}
+<div class="card">
+<header><h2>{{ card.species }}</h2>{% if card.scientific_name %}<p><span class="sci">{{ card.scientific_name }}</span></p>{% endif %}</header>
+{% if card.on_list %}<p>{{ w.on_list_line() }}</p>{% else %}
+{% for item in card_data.warnings if item.code == "alert_species_in_tables" and item.species == card.species %}<p class="small">{{ w.warning(item) }}</p>{% endfor %}
+{% set verdict = w.trip_chase_verdict(card.trip) if card.trip else w.chase_verdict(card.verdict) %}
+<div class="verdict"><p class="verdict-head">{{ verdict[0] }}</p><p>{{ verdict[1] }}</p></div>
+<h3>Chance by day</h3>
+{% macro day_link(date) %}{{ card_link(card.species, date) }}{% endmacro %}
+{{ parts.day_row(card, card.judged_day, day_link) }}
+<p class="note">{{ w.chance_legend(card.detection) }} {{ w.choose_day_hint() }}</p>
+{% if card_data.week_boundary and card.success_by_day[-1].date > card_data.week_boundary.last_day %}<p class="note">{{ w.week_boundary(card_data.week_boundary) }}</p>{% endif %}
+<dl class="facts rows">
+<div><dt>Place</dt><dd>{{ parts.hotspot(card.location) }}{% if card.near %}<p class="small">{{ w.near_line(card.near) }}</p>{% endif %}</dd></div>
+<div><dt>Reported</dt><dd>{{ w.reported_span(card) }}{% if w.review(card) %}<p class="small">{{ w.review(card)|join(" · ") }}</p>{% endif %}</dd></div>
+{# How rare counts the regional hotspots, so a card judged with a trip leaves it out #}{% if not card.trip %}<div><dt>How rare</dt><dd>{{ w.how_rare(card.birds_per_year) }}</dd></div>{% endif %}
+{% if card.travel and not card.trip %}<div><dt>{{ w.travel_label(card.travel) }}{% if card.travel.estimated %}{{ parts.estimated_info() }}{% endif %}</dt><dd>{{ parts.stops_line(card.travel.stops) }}<p class="small">{{ w.chase_travel_line(card.travel) }}</p></dd></div>{% endif %}
+<div><dt>A week later</dt><dd>{{ w.week_later(card.probability_there_a_week_later * card.detection) }}</dd></div>
+</dl>
+{% endif %}
+{% set number = alert_index.get(card.species, {}).get(card.location) %}{% if number is not none %}<form method="post" action="{{ url_for('alerts') }}" class="card-actions">{{ stamp() }}<a class="btn ghost" href="{{ url_for('alerts', edit=number, alert=card.species) }}#add-alert">{{ w.change_this_alert() }}</a><input type="hidden" name="index" value="{{ number }}"><input type="hidden" name="species" value="{{ card.species }}"><button class="btn quiet" type="submit" name="action" value="dismiss">{{ w.dismiss_this_alert() }}</button></form>{% endif %}
+</div>
+{% endfor %}
+{% endif %}</section>
+</div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>addEventListener("DOMContentLoaded", function () { pickPoint("point-map", "latitude", "longitude", {{ [form.latitude or map_center[0], form.longitude or map_center[1]]|tojson }}, {{ "true" if form.latitude else "false" }}); });</script>   {#- after the deferred map scripts #}{% if scope and scope.rest %}
+<script>
+// THE REST OF THE ALERTS IS A PLACE IN THE ADDRESS (?all=1): opening the fold adds it to the browser's history, so Back closes
+// it and a reload or a shared link keeps it open (no anchor: the page never jumps)
+addEventListener("DOMContentLoaded", function () {
+  var fold = document.getElementById("rest-alerts");
+  if (!fold) return;
+  fold.addEventListener("toggle", function () {
+    var url = new URL(window.location.href);
+    if ((url.searchParams.get("all") === "1") === fold.open) return;
+    if (fold.open) url.searchParams.set("all", "1"); else url.searchParams.delete("all");
+    history.pushState(history.state, "", url.pathname + url.search);
+  });
+  addEventListener("popstate", function () {
+    var open = new URL(window.location.href).searchParams.get("all") === "1";
+    if (fold.open !== open && !(fold.open && fold.querySelector(".alert-row.selected"))) fold.open = open;
+  });
+});
+</script>{% endif %}
+{% endblock %}

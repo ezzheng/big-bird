@@ -1,0 +1,17 @@
+{
+  "command": "python -m research.experiments.run_continental --model data/continental/aba_2016_2024 --world data/continental/aba_2025 --seed 0 --years 8 --profile research/profiles/aba_car_plane_30000.json --planners paced_greedy,greedy,random,home_only --workers 1 --out data/results/aba_car_plane_30000_final_v5/baselines",
+  "seed": 0,
+  "years": 8,
+  "planners": [
+    "paced_greedy",
+    "greedy",
+    "random",
+    "home_only"
+  ],
+  "profile": "research/profiles/aba_car_plane_30000.json",
+  "settings": {},
+  "model": "data/continental/aba_2016_2024",
+  "world": "data/continental/aba_2025",
+  "commit": "ae625c5",
+  "date": "2026-12-02"
+}

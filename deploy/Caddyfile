@@ -1,0 +1,10 @@
+# The https proxy in front of the staff site (deploy/staff_site.py on port 8000). Caddy gets a free certificate for the
+# server's sslip.io name, SITE_HOST, which deploy/server_setup.sh writes to /etc/bigbird-staff.env.
+{$SITE_HOST} {
+	encode gzip
+	reverse_proxy 127.0.0.1:8000 {
+		transport http {
+			read_timeout 10m
+		}
+	}
+}

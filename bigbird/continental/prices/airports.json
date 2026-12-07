@@ -1,0 +1,1433 @@
+{
+ "_about": "Hub airports. Coordinates: OurAirports (public domain).",
+ "ABE": {
+  "name": "Lehigh Valley International Airport",
+  "latitude": 40.65177,
+  "longitude": -75.4428
+ },
+ "ABI": {
+  "name": "Abilene Regional Airport",
+  "latitude": 32.4113,
+  "longitude": -99.6819
+ },
+ "ABQ": {
+  "name": "Albuquerque International Sunport",
+  "latitude": 35.03998,
+  "longitude": -106.60892
+ },
+ "ACV": {
+  "name": "California Redwood Coast-Humboldt County Airport",
+  "latitude": 40.9781,
+  "longitude": -124.109
+ },
+ "ACY": {
+  "name": "Atlantic City International Airport",
+  "latitude": 39.4562,
+  "longitude": -74.57751
+ },
+ "ADK": {
+  "name": "Adak Airport",
+  "latitude": 51.88356,
+  "longitude": -176.64278
+ },
+ "ADQ": {
+  "name": "Kodiak Airport",
+  "latitude": 57.75,
+  "longitude": -152.494
+ },
+ "AGS": {
+  "name": "Augusta Regional At Bush Field",
+  "latitude": 33.3699,
+  "longitude": -81.9645
+ },
+ "ALB": {
+  "name": "Albany International Airport",
+  "latitude": 42.7483,
+  "longitude": -73.8017
+ },
+ "ALS": {
+  "name": "San Luis Valley Regional Airport/Bergman Field",
+  "latitude": 37.4349,
+  "longitude": -105.867
+ },
+ "AMA": {
+  "name": "Rick Husband Amarillo International Airport",
+  "latitude": 35.21786,
+  "longitude": -101.70644
+ },
+ "ANC": {
+  "name": "Ted Stevens Anchorage International Airport",
+  "latitude": 61.179,
+  "longitude": -149.99256
+ },
+ "ASE": {
+  "name": "Aspen-Pitkin County Airport (Sardy Field)",
+  "latitude": 39.2232,
+  "longitude": -106.869
+ },
+ "ATL": {
+  "name": "Hartsfield Jackson Atlanta International Airport",
+  "latitude": 33.6367,
+  "longitude": -84.4281
+ },
+ "ATW": {
+  "name": "Appleton International Airport",
+  "latitude": 44.25852,
+  "longitude": -88.519
+ },
+ "AUS": {
+  "name": "Austin Bergstrom International Airport",
+  "latitude": 30.19753,
+  "longitude": -97.66201
+ },
+ "AVL": {
+  "name": "Asheville Regional Airport",
+  "latitude": 35.43549,
+  "longitude": -82.54185
+ },
+ "BDL": {
+  "name": "Bradley International Airport",
+  "latitude": 41.93856,
+  "longitude": -72.68802
+ },
+ "BFF": {
+  "name": "Western Neb. Rgnl/William B. Heilig Airport",
+  "latitude": 41.874,
+  "longitude": -103.596
+ },
+ "BFL": {
+  "name": "Meadows Field",
+  "latitude": 35.4336,
+  "longitude": -119.057
+ },
+ "BHB": {
+  "name": "Hancock County-Bar Harbor Airport",
+  "latitude": 44.45,
+  "longitude": -68.3615
+ },
+ "BHM": {
+  "name": "Birmingham-Shuttlesworth International Airport",
+  "latitude": 33.56288,
+  "longitude": -86.75071
+ },
+ "BIL": {
+  "name": "Billings Logan International Airport",
+  "latitude": 45.80893,
+  "longitude": -108.54124
+ },
+ "BLI": {
+  "name": "Bellingham International Airport",
+  "latitude": 48.7928,
+  "longitude": -122.538
+ },
+ "BNA": {
+  "name": "Nashville International Airport",
+  "latitude": 36.1245,
+  "longitude": -86.6782
+ },
+ "BOI": {
+  "name": "Boise Air Terminal/Gowen Field",
+  "latitude": 43.5644,
+  "longitude": -116.223
+ },
+ "BOS": {
+  "name": "Boston Logan International Airport",
+  "latitude": 42.36197,
+  "longitude": -71.0079
+ },
+ "BQK": {
+  "name": "Brunswick Golden Isles Airport",
+  "latitude": 31.2588,
+  "longitude": -81.4665
+ },
+ "BRD": {
+  "name": "Brainerd Lakes Regional Airport",
+  "latitude": 46.40286,
+  "longitude": -94.12973
+ },
+ "BRO": {
+  "name": "Brownsville South Padre Island International Airport",
+  "latitude": 25.90724,
+  "longitude": -97.42524
+ },
+ "BRW": {
+  "name": "Wiley Post Will Rogers Memorial Airport",
+  "latitude": 71.2854,
+  "longitude": -156.76601
+ },
+ "BTR": {
+  "name": "Baton Rouge Metropolitan Airport",
+  "latitude": 30.5332,
+  "longitude": -91.1496
+ },
+ "BTV": {
+  "name": "Patrick Leahy Burlington International Airport",
+  "latitude": 44.4719,
+  "longitude": -73.1533
+ },
+ "BUF": {
+  "name": "Buffalo Niagara International Airport",
+  "latitude": 42.9405,
+  "longitude": -78.7322
+ },
+ "BUR": {
+  "name": "Hollywood Burbank/Bob Hope Airport",
+  "latitude": 34.20283,
+  "longitude": -118.35805
+ },
+ "BWI": {
+  "name": "Baltimore/Washington International Thurgood Marshall Airport",
+  "latitude": 39.1754,
+  "longitude": -76.6683
+ },
+ "BZN": {
+  "name": "Bozeman Yellowstone International Airport",
+  "latitude": 45.77885,
+  "longitude": -111.15371
+ },
+ "CAE": {
+  "name": "Columbia Metropolitan Airport",
+  "latitude": 33.93817,
+  "longitude": -81.12302
+ },
+ "CDC": {
+  "name": "Cedar City Regional Airport",
+  "latitude": 37.701,
+  "longitude": -113.099
+ },
+ "CHA": {
+  "name": "Chattanooga Metropolitan Airport (Lovell Field)",
+  "latitude": 35.0353,
+  "longitude": -85.2038
+ },
+ "CHS": {
+  "name": "Charleston International Airport",
+  "latitude": 32.89616,
+  "longitude": -80.03815
+ },
+ "CID": {
+  "name": "The Eastern Iowa Airport",
+  "latitude": 41.8847,
+  "longitude": -91.7108
+ },
+ "CIU": {
+  "name": "Chippewa County International Airport",
+  "latitude": 46.24204,
+  "longitude": -84.46208
+ },
+ "CLE": {
+  "name": "Cleveland Hopkins International Airport",
+  "latitude": 41.4117,
+  "longitude": -81.8498
+ },
+ "CLL": {
+  "name": "Easterwood Field",
+  "latitude": 30.5886,
+  "longitude": -96.3638
+ },
+ "CLT": {
+  "name": "Charlotte Douglas International Airport",
+  "latitude": 35.214,
+  "longitude": -80.9431
+ },
+ "CMH": {
+  "name": "John Glenn Columbus International Airport",
+  "latitude": 39.998,
+  "longitude": -82.8919
+ },
+ "CMI": {
+  "name": "University of Illinois Willard Airport",
+  "latitude": 40.03982,
+  "longitude": -88.27625
+ },
+ "CMX": {
+  "name": "Houghton County Memorial Airport",
+  "latitude": 47.1684,
+  "longitude": -88.4891
+ },
+ "CNM": {
+  "name": "Cavern City Air Terminal",
+  "latitude": 32.3375,
+  "longitude": -104.263
+ },
+ "CNY": {
+  "name": "Canyonlands Regional Airport",
+  "latitude": 38.755,
+  "longitude": -109.755
+ },
+ "COS": {
+  "name": "Colorado Springs Airport",
+  "latitude": 38.8058,
+  "longitude": -104.701
+ },
+ "COU": {
+  "name": "Columbia Regional Airport",
+  "latitude": 38.8181,
+  "longitude": -92.2196
+ },
+ "CRP": {
+  "name": "Corpus Christi International Airport",
+  "latitude": 27.7704,
+  "longitude": -97.5012
+ },
+ "CSG": {
+  "name": "Columbus Airport",
+  "latitude": 32.51642,
+  "longitude": -84.9396
+ },
+ "CVG": {
+  "name": "Cincinnati Northern Kentucky International Airport",
+  "latitude": 39.0488,
+  "longitude": -84.6678
+ },
+ "CVN": {
+  "name": "Clovis Municipal Airport",
+  "latitude": 34.42659,
+  "longitude": -103.07879
+ },
+ "CWA": {
+  "name": "Central Wisconsin Airport",
+  "latitude": 44.77745,
+  "longitude": -89.67024
+ },
+ "DBQ": {
+  "name": "Dubuque Regional Airport",
+  "latitude": 42.402,
+  "longitude": -90.7095
+ },
+ "DCA": {
+  "name": "Ronald Reagan Washington National Airport",
+  "latitude": 38.8521,
+  "longitude": -77.0377
+ },
+ "DEN": {
+  "name": "Denver International Airport",
+  "latitude": 39.86003,
+  "longitude": -104.67379
+ },
+ "DFW": {
+  "name": "Dallas Fort Worth International Airport",
+  "latitude": 32.8968,
+  "longitude": -97.038
+ },
+ "DIK": {
+  "name": "Dickinson Theodore Roosevelt Regional Airport",
+  "latitude": 46.79753,
+  "longitude": -102.80191
+ },
+ "DLH": {
+  "name": "Duluth International Airport",
+  "latitude": 46.84187,
+  "longitude": -92.19875
+ },
+ "DRO": {
+  "name": "Durango La Plata County Airport",
+  "latitude": 37.1515,
+  "longitude": -107.754
+ },
+ "DSM": {
+  "name": "Des Moines International Airport",
+  "latitude": 41.53403,
+  "longitude": -93.65672
+ },
+ "DTW": {
+  "name": "Detroit Metropolitan Wayne County Airport",
+  "latitude": 42.21377,
+  "longitude": -83.35379
+ },
+ "DUT": {
+  "name": "Tom Madsen (Dutch Harbor) Airport",
+  "latitude": 53.89881,
+  "longitude": -166.545
+ },
+ "EAR": {
+  "name": "Kearney Regional Airport",
+  "latitude": 40.727,
+  "longitude": -99.0068
+ },
+ "EAT": {
+  "name": "Pangborn Memorial Airport",
+  "latitude": 47.3989,
+  "longitude": -120.207
+ },
+ "EAU": {
+  "name": "Chippewa Valley Regional Airport",
+  "latitude": 44.8658,
+  "longitude": -91.4843
+ },
+ "ECP": {
+  "name": "Northwest Florida Beaches International Airport",
+  "latitude": 30.35711,
+  "longitude": -85.79541
+ },
+ "EKO": {
+  "name": "Elko Regional Airport",
+  "latitude": 40.8249,
+  "longitude": -115.792
+ },
+ "ELP": {
+  "name": "El Paso International Airport",
+  "latitude": 31.80991,
+  "longitude": -106.37561
+ },
+ "ERI": {
+  "name": "Erie International Tom Ridge Field",
+  "latitude": 42.08313,
+  "longitude": -80.17387
+ },
+ "EUG": {
+  "name": "Eugene Airport",
+  "latitude": 44.1246,
+  "longitude": -123.212
+ },
+ "EVV": {
+  "name": "Evansville Regional Airport",
+  "latitude": 38.037,
+  "longitude": -87.5324
+ },
+ "EWN": {
+  "name": "Coastal Carolina Regional Airport",
+  "latitude": 35.073,
+  "longitude": -77.0429
+ },
+ "EWR": {
+  "name": "Newark Liberty International Airport",
+  "latitude": 40.6894,
+  "longitude": -74.17055
+ },
+ "EYW": {
+  "name": "Key West International Airport",
+  "latitude": 24.55612,
+  "longitude": -81.75958
+ },
+ "FAI": {
+  "name": "Fairbanks International Airport",
+  "latitude": 64.8151,
+  "longitude": -147.856
+ },
+ "FAR": {
+  "name": "Hector International Airport",
+  "latitude": 46.9207,
+  "longitude": -96.8158
+ },
+ "FAT": {
+  "name": "Fresno Yosemite International Airport",
+  "latitude": 36.77577,
+  "longitude": -119.71802
+ },
+ "FCA": {
+  "name": "Glacier Park International Airport",
+  "latitude": 48.3105,
+  "longitude": -114.256
+ },
+ "FLG": {
+  "name": "Flagstaff Pulliam Airport",
+  "latitude": 35.13976,
+  "longitude": -111.66983
+ },
+ "FRD": {
+  "name": "Friday Harbor Airport",
+  "latitude": 48.52365,
+  "longitude": -123.02465
+ },
+ "FSD": {
+  "name": "Sioux Falls Regional Airport",
+  "latitude": 43.58546,
+  "longitude": -96.74115
+ },
+ "FSM": {
+  "name": "Fort Smith Regional Airport",
+  "latitude": 35.3366,
+  "longitude": -94.3674
+ },
+ "FSP": {
+  "name": "Saint-Pierre Pointe-Blanche Airport",
+  "latitude": 46.76265,
+  "longitude": -56.17499
+ },
+ "FWA": {
+  "name": "Fort Wayne International Airport",
+  "latitude": 40.9789,
+  "longitude": -85.19446
+ },
+ "GAM": {
+  "name": "Gambell Airport",
+  "latitude": 63.76769,
+  "longitude": -171.7333
+ },
+ "GCN": {
+  "name": "Grand Canyon National Park Airport",
+  "latitude": 35.9524,
+  "longitude": -112.147
+ },
+ "GEG": {
+  "name": "Spokane International Airport",
+  "latitude": 47.6199,
+  "longitude": -117.534
+ },
+ "GFK": {
+  "name": "Grand Forks International Airport",
+  "latitude": 47.9493,
+  "longitude": -97.1761
+ },
+ "GGG": {
+  "name": "East Texas Regional Airport",
+  "latitude": 32.384,
+  "longitude": -94.7115
+ },
+ "GJT": {
+  "name": "Grand Junction Regional Airport",
+  "latitude": 39.12666,
+  "longitude": -108.52939
+ },
+ "GNV": {
+  "name": "Gainesville Regional Airport",
+  "latitude": 29.6901,
+  "longitude": -82.2718
+ },
+ "GRB": {
+  "name": "Austin Straubel International Airport",
+  "latitude": 44.48346,
+  "longitude": -88.1308
+ },
+ "GRK": {
+  "name": "Killeen Regional Airport / Robert Gray Army Airfield",
+  "latitude": 31.0672,
+  "longitude": -97.8289
+ },
+ "GRR": {
+  "name": "Gerald R. Ford International Airport",
+  "latitude": 42.8808,
+  "longitude": -85.5228
+ },
+ "GSO": {
+  "name": "Piedmont Triad International Airport",
+  "latitude": 36.09937,
+  "longitude": -79.93726
+ },
+ "GSP": {
+  "name": "Greenville-Spartanburg International Airport",
+  "latitude": 34.8957,
+  "longitude": -82.2189
+ },
+ "GTF": {
+  "name": "Great Falls International Airport",
+  "latitude": 47.482,
+  "longitude": -111.371
+ },
+ "GTR": {
+  "name": "Golden Triangle Regional Airport",
+  "latitude": 33.4503,
+  "longitude": -88.5914
+ },
+ "HGR": {
+  "name": "Hagerstown Regional Richard A Henson Field",
+  "latitude": 39.70877,
+  "longitude": -77.72801
+ },
+ "HII": {
+  "name": "Lake Havasu City Airport",
+  "latitude": 34.57051,
+  "longitude": -114.35774
+ },
+ "HNL": {
+  "name": "Daniel K. Inouye International Airport",
+  "latitude": 21.31839,
+  "longitude": -157.92567
+ },
+ "HOM": {
+  "name": "Homer Airport",
+  "latitude": 59.64446,
+  "longitude": -151.47923
+ },
+ "HOU": {
+  "name": "William P. Hobby Airport",
+  "latitude": 29.64534,
+  "longitude": -95.27681
+ },
+ "HSV": {
+  "name": "Huntsville International Airport",
+  "latitude": 34.63624,
+  "longitude": -86.77438
+ },
+ "HVN": {
+  "name": "Tweed New Haven Airport",
+  "latitude": 41.26287,
+  "longitude": -72.88769
+ },
+ "HYA": {
+  "name": "Cape Cod Gateway Airport",
+  "latitude": 41.6693,
+  "longitude": -70.2804
+ },
+ "HYS": {
+  "name": "Hays Regional Airport",
+  "latitude": 38.84452,
+  "longitude": -99.27315
+ },
+ "IAD": {
+  "name": "Washington Dulles International Airport",
+  "latitude": 38.9445,
+  "longitude": -77.4558
+ },
+ "IAH": {
+  "name": "George Bush Intercontinental Airport",
+  "latitude": 29.9844,
+  "longitude": -95.3414
+ },
+ "ICT": {
+  "name": "Wichita Dwight D. Eisenhower National Airport",
+  "latitude": 37.65031,
+  "longitude": -97.42858
+ },
+ "IDA": {
+  "name": "Idaho Falls Regional Airport",
+  "latitude": 43.5146,
+  "longitude": -112.071
+ },
+ "ILM": {
+  "name": "Wilmington International Airport",
+  "latitude": 34.27235,
+  "longitude": -77.90512
+ },
+ "IMT": {
+  "name": "Ford Airport",
+  "latitude": 45.81911,
+  "longitude": -88.11456
+ },
+ "IND": {
+  "name": "Indianapolis International Airport",
+  "latitude": 39.7173,
+  "longitude": -86.2944
+ },
+ "IPT": {
+  "name": "Williamsport Regional Airport",
+  "latitude": 41.24213,
+  "longitude": -76.92245
+ },
+ "ISP": {
+  "name": "Long Island MacArthur Airport",
+  "latitude": 40.79632,
+  "longitude": -73.1017
+ },
+ "ITH": {
+  "name": "Ithaca Tompkins Regional Airport",
+  "latitude": 42.491,
+  "longitude": -76.4584
+ },
+ "ITO": {
+  "name": "Hilo International Airport",
+  "latitude": 19.72135,
+  "longitude": -155.04543
+ },
+ "JAC": {
+  "name": "Jackson Hole Airport",
+  "latitude": 43.6073,
+  "longitude": -110.738
+ },
+ "JAN": {
+  "name": "Jackson-Medgar Wiley Evers International Airport",
+  "latitude": 32.3112,
+  "longitude": -90.0759
+ },
+ "JAX": {
+  "name": "Jacksonville International Airport",
+  "latitude": 30.49247,
+  "longitude": -81.68781
+ },
+ "JBR": {
+  "name": "Jonesboro Municipal Airport",
+  "latitude": 35.8317,
+  "longitude": -90.6464
+ },
+ "JFK": {
+  "name": "John F. Kennedy International Airport",
+  "latitude": 40.63945,
+  "longitude": -73.77932
+ },
+ "JLN": {
+  "name": "Joplin Regional Airport",
+  "latitude": 37.1518,
+  "longitude": -94.4983
+ },
+ "JNU": {
+  "name": "Juneau International Airport",
+  "latitude": 58.35493,
+  "longitude": -134.57442
+ },
+ "KOA": {
+  "name": "Ellison Onizuka Kona International Airport at Keāhole",
+  "latitude": 19.73878,
+  "longitude": -156.0456
+ },
+ "LAR": {
+  "name": "Laramie Regional Airport",
+  "latitude": 41.3121,
+  "longitude": -105.675
+ },
+ "LAS": {
+  "name": "Harry Reid International Airport",
+  "latitude": 36.08336,
+  "longitude": -115.15182
+ },
+ "LAW": {
+  "name": "Lawton Fort Sill Regional Airport",
+  "latitude": 34.5677,
+  "longitude": -98.4166
+ },
+ "LBB": {
+  "name": "Lubbock Preston Smith International Airport",
+  "latitude": 33.6636,
+  "longitude": -101.823
+ },
+ "LBF": {
+  "name": "North Platte Regional Airport Lee Bird Field",
+  "latitude": 41.1262,
+  "longitude": -100.684
+ },
+ "LBL": {
+  "name": "Liberal Mid-America Regional Airport",
+  "latitude": 37.0442,
+  "longitude": -100.96
+ },
+ "LCH": {
+  "name": "Lake Charles Regional Airport",
+  "latitude": 30.1261,
+  "longitude": -93.2233
+ },
+ "LEB": {
+  "name": "Lebanon Municipal Airport",
+  "latitude": 43.6261,
+  "longitude": -72.3042
+ },
+ "LGA": {
+  "name": "LaGuardia Airport",
+  "latitude": 40.7772,
+  "longitude": -73.8726
+ },
+ "LIH": {
+  "name": "Lihue Airport",
+  "latitude": 21.97439,
+  "longitude": -159.33715
+ },
+ "LIT": {
+  "name": "Bill & Hillary Clinton National Airport/Adams Field",
+  "latitude": 34.72922,
+  "longitude": -92.22359
+ },
+ "LNS": {
+  "name": "Lancaster Airport",
+  "latitude": 40.1217,
+  "longitude": -76.2961
+ },
+ "LRD": {
+  "name": "Laredo International Airport",
+  "latitude": 27.5438,
+  "longitude": -99.4616
+ },
+ "MAF": {
+  "name": "Midland International Air and Space Port",
+  "latitude": 31.9425,
+  "longitude": -102.202
+ },
+ "MBS": {
+  "name": "MBS International Airport",
+  "latitude": 43.53318,
+  "longitude": -84.0831
+ },
+ "MCE": {
+  "name": "Merced Regional Macready Field",
+  "latitude": 37.2847,
+  "longitude": -120.514
+ },
+ "MCI": {
+  "name": "Kansas City International Airport",
+  "latitude": 39.3017,
+  "longitude": -94.71389
+ },
+ "MCN": {
+  "name": "Middle Georgia Regional Airport",
+  "latitude": 32.6928,
+  "longitude": -83.6492
+ },
+ "MCO": {
+  "name": "Orlando International Airport",
+  "latitude": 28.4294,
+  "longitude": -81.309
+ },
+ "MDT": {
+  "name": "Harrisburg International Airport",
+  "latitude": 40.19284,
+  "longitude": -76.76233
+ },
+ "MDW": {
+  "name": "Chicago Midway International Airport",
+  "latitude": 41.786,
+  "longitude": -87.7524
+ },
+ "MEM": {
+  "name": "Frederick W. Smith International Airport",
+  "latitude": 35.04384,
+  "longitude": -89.97634
+ },
+ "MFE": {
+  "name": "McAllen Miller International Airport",
+  "latitude": 26.17614,
+  "longitude": -98.23797
+ },
+ "MFR": {
+  "name": "Rogue Valley International-Medford Airport",
+  "latitude": 42.3742,
+  "longitude": -122.873
+ },
+ "MGW": {
+  "name": "Morgantown Municipal Airport Walter L. (Bill) Hart Field",
+  "latitude": 39.6433,
+  "longitude": -79.9176
+ },
+ "MIA": {
+  "name": "Miami International Airport",
+  "latitude": 25.79601,
+  "longitude": -80.28975
+ },
+ "MKE": {
+  "name": "General Mitchell International Airport",
+  "latitude": 42.9472,
+  "longitude": -87.8966
+ },
+ "MLU": {
+  "name": "Monroe Regional Airport",
+  "latitude": 32.5109,
+  "longitude": -92.0377
+ },
+ "MMH": {
+  "name": "Mammoth Yosemite Airport",
+  "latitude": 37.62538,
+  "longitude": -118.84306
+ },
+ "MOB": {
+  "name": "Mobile Regional Airport",
+  "latitude": 30.6912,
+  "longitude": -88.2428
+ },
+ "MQT": {
+  "name": "Marquette Sawyer Regional Airport",
+  "latitude": 46.3515,
+  "longitude": -87.39588
+ },
+ "MRY": {
+  "name": "Monterey Regional Airport",
+  "latitude": 36.58678,
+  "longitude": -121.84418
+ },
+ "MSN": {
+  "name": "Dane County Regional Truax Field",
+  "latitude": 43.1399,
+  "longitude": -89.3375
+ },
+ "MSO": {
+  "name": "Missoula Montana Airport",
+  "latitude": 46.91582,
+  "longitude": -114.09111
+ },
+ "MSP": {
+  "name": "Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field",
+  "latitude": 44.88008,
+  "longitude": -93.22174
+ },
+ "MSY": {
+  "name": "Louis Armstrong New Orleans International Airport",
+  "latitude": 29.9934,
+  "longitude": -90.26467
+ },
+ "MWA": {
+  "name": "Veterans Airport of Southern Illinois",
+  "latitude": 37.75121,
+  "longitude": -89.01657
+ },
+ "MYR": {
+  "name": "Myrtle Beach International Airport",
+  "latitude": 33.6797,
+  "longitude": -78.9283
+ },
+ "OGD": {
+  "name": "Ogden Hinckley Airport",
+  "latitude": 41.1959,
+  "longitude": -112.012
+ },
+ "OGG": {
+  "name": "Kahului International Airport",
+  "latitude": 20.89626,
+  "longitude": -156.43184
+ },
+ "OKC": {
+  "name": "OKC Will Rogers World Airport",
+  "latitude": 35.39339,
+  "longitude": -97.59825
+ },
+ "OMA": {
+  "name": "Eppley Airfield",
+  "latitude": 41.3032,
+  "longitude": -95.8941
+ },
+ "OME": {
+  "name": "Nome Airport",
+  "latitude": 64.5122,
+  "longitude": -165.44501
+ },
+ "ORD": {
+  "name": "Chicago O'Hare International Airport",
+  "latitude": 41.9786,
+  "longitude": -87.9048
+ },
+ "ORF": {
+  "name": "Norfolk International Airport",
+  "latitude": 36.89534,
+  "longitude": -76.201
+ },
+ "PBI": {
+  "name": "President Donald J. Trump International Airport",
+  "latitude": 26.6832,
+  "longitude": -80.0956
+ },
+ "PDT": {
+  "name": "Eastern Oregon Regional Airport at Pendleton",
+  "latitude": 45.6951,
+  "longitude": -118.841
+ },
+ "PDX": {
+  "name": "Portland International Airport",
+  "latitude": 45.5887,
+  "longitude": -122.598
+ },
+ "PHL": {
+  "name": "Philadelphia International Airport",
+  "latitude": 39.8719,
+  "longitude": -75.2411
+ },
+ "PHX": {
+  "name": "Phoenix Sky Harbor International Airport",
+  "latitude": 33.4353,
+  "longitude": -112.0059
+ },
+ "PIA": {
+  "name": "General Wayne A. Downing Peoria International Airport",
+  "latitude": 40.66384,
+  "longitude": -89.69263
+ },
+ "PIT": {
+  "name": "Pittsburgh International Airport",
+  "latitude": 40.4915,
+  "longitude": -80.2329
+ },
+ "PSC": {
+  "name": "Tri Cities Airport",
+  "latitude": 46.2647,
+  "longitude": -119.119
+ },
+ "PSM": {
+  "name": "Portsmouth International Airport at Pease",
+  "latitude": 43.0779,
+  "longitude": -70.8233
+ },
+ "PSP": {
+  "name": "Palm Springs International Airport",
+  "latitude": 33.8297,
+  "longitude": -116.507
+ },
+ "PUW": {
+  "name": "Pullman-Moscow Regional Airport",
+  "latitude": 46.7416,
+  "longitude": -117.11163
+ },
+ "PVD": {
+  "name": "Rhode Island T. F. Green International Airport",
+  "latitude": 41.72504,
+  "longitude": -71.42567
+ },
+ "PWM": {
+  "name": "Portland International Jetport",
+  "latitude": 43.6462,
+  "longitude": -70.3093
+ },
+ "RAP": {
+  "name": "Rapid City Regional Airport",
+  "latitude": 44.0453,
+  "longitude": -103.057
+ },
+ "RDD": {
+  "name": "Redding Municipal Airport",
+  "latitude": 40.509,
+  "longitude": -122.293
+ },
+ "RDM": {
+  "name": "Roberts Field",
+  "latitude": 44.2541,
+  "longitude": -121.15
+ },
+ "RDU": {
+  "name": "Raleigh-Durham International Airport",
+  "latitude": 35.87866,
+  "longitude": -78.7873
+ },
+ "RIC": {
+  "name": "Richmond International Airport",
+  "latitude": 37.5052,
+  "longitude": -77.3197
+ },
+ "RIW": {
+  "name": "Central Wyoming Regional Airport",
+  "latitude": 43.0642,
+  "longitude": -108.46
+ },
+ "RKD": {
+  "name": "Knox County Regional Airport",
+  "latitude": 44.0601,
+  "longitude": -69.0992
+ },
+ "RNO": {
+  "name": "Reno Tahoe International Airport",
+  "latitude": 39.4991,
+  "longitude": -119.768
+ },
+ "ROA": {
+  "name": "Roanoke–Blacksburg Regional Airport",
+  "latitude": 37.3255,
+  "longitude": -79.9754
+ },
+ "ROC": {
+  "name": "Frederick Douglass Greater Rochester International Airport",
+  "latitude": 43.1189,
+  "longitude": -77.6724
+ },
+ "RST": {
+  "name": "Rochester International Airport",
+  "latitude": 43.9083,
+  "longitude": -92.5
+ },
+ "RSW": {
+  "name": "Southwest Florida International Airport",
+  "latitude": 26.53468,
+  "longitude": -81.75282
+ },
+ "SAF": {
+  "name": "Santa Fe Municipal Airport",
+  "latitude": 35.6171,
+  "longitude": -106.089
+ },
+ "SAN": {
+  "name": "San Diego International Airport",
+  "latitude": 32.7336,
+  "longitude": -117.19
+ },
+ "SAT": {
+  "name": "San Antonio International Airport",
+  "latitude": 29.5337,
+  "longitude": -98.4698
+ },
+ "SBA": {
+  "name": "Santa Barbara Municipal Airport",
+  "latitude": 34.4262,
+  "longitude": -119.84
+ },
+ "SBN": {
+  "name": "South Bend International Airport",
+  "latitude": 41.7083,
+  "longitude": -86.31692
+ },
+ "SBP": {
+  "name": "San Luis County Regional Airport",
+  "latitude": 35.2368,
+  "longitude": -120.642
+ },
+ "SBY": {
+  "name": "Salisbury Ocean City Wicomico Regional Airport",
+  "latitude": 38.3405,
+  "longitude": -75.5103
+ },
+ "SCE": {
+  "name": "State College Regional Airport",
+  "latitude": 40.84937,
+  "longitude": -77.84852
+ },
+ "SCK": {
+  "name": "Stockton Metropolitan Airport",
+  "latitude": 37.89328,
+  "longitude": -121.23808
+ },
+ "SDF": {
+  "name": "Louisville Muhammad Ali International Airport",
+  "latitude": 38.1706,
+  "longitude": -85.73508
+ },
+ "SEA": {
+  "name": "Seattle–Tacoma International Airport",
+  "latitude": 47.44794,
+  "longitude": -122.31028
+ },
+ "SFO": {
+  "name": "San Francisco International Airport",
+  "latitude": 37.61981,
+  "longitude": -122.37482
+ },
+ "SGF": {
+  "name": "Springfield Branson National Airport",
+  "latitude": 37.24505,
+  "longitude": -93.3886
+ },
+ "SHD": {
+  "name": "Shenandoah Valley Regional Airport",
+  "latitude": 38.2638,
+  "longitude": -78.8964
+ },
+ "SHR": {
+  "name": "Sheridan County Airport",
+  "latitude": 44.7692,
+  "longitude": -106.98
+ },
+ "SJC": {
+  "name": "Mineta San Jose International Airport",
+  "latitude": 37.36245,
+  "longitude": -121.92919
+ },
+ "SJT": {
+  "name": "San Angelo Regional Mathis Field",
+  "latitude": 31.3577,
+  "longitude": -100.496
+ },
+ "SLC": {
+  "name": "Salt Lake City International Airport",
+  "latitude": 40.78886,
+  "longitude": -111.97987
+ },
+ "SLE": {
+  "name": "Salem-Willamette Valley Airport/McNary Field",
+  "latitude": 44.9095,
+  "longitude": -123.003
+ },
+ "SLK": {
+  "name": "Adirondack Regional Airport",
+  "latitude": 44.38691,
+  "longitude": -74.20463
+ },
+ "SMF": {
+  "name": "Sacramento International Airport",
+  "latitude": 38.6954,
+  "longitude": -121.591
+ },
+ "SNA": {
+  "name": "John Wayne Orange County International Airport",
+  "latitude": 33.67506,
+  "longitude": -117.86928
+ },
+ "SNP": {
+  "name": "St Paul Island Airport",
+  "latitude": 57.16631,
+  "longitude": -170.22255
+ },
+ "SOW": {
+  "name": "Show Low Regional Airport",
+  "latitude": 34.26406,
+  "longitude": -110.00709
+ },
+ "SRQ": {
+  "name": "Sarasota Bradenton International Airport",
+  "latitude": 27.39463,
+  "longitude": -82.55436
+ },
+ "STC": {
+  "name": "Saint Cloud Regional Airport",
+  "latitude": 45.5466,
+  "longitude": -94.0599
+ },
+ "STL": {
+  "name": "St. Louis Lambert International Airport",
+  "latitude": 38.7487,
+  "longitude": -90.37
+ },
+ "STS": {
+  "name": "Charles M. Schulz Sonoma County Airport",
+  "latitude": 38.509,
+  "longitude": -122.813
+ },
+ "SUX": {
+  "name": "Sioux Gateway Airport / Brigadier General Bud Day Field",
+  "latitude": 42.3976,
+  "longitude": -96.38224
+ },
+ "SWF": {
+  "name": "New York Stewart International Airport",
+  "latitude": 41.50421,
+  "longitude": -74.1089
+ },
+ "SYR": {
+  "name": "Syracuse Hancock International Airport",
+  "latitude": 43.1112,
+  "longitude": -76.1063
+ },
+ "TLH": {
+  "name": "Tallahassee International Airport",
+  "latitude": 30.40121,
+  "longitude": -84.35433
+ },
+ "TOL": {
+  "name": "Eugene F. Kranz Toledo Express Airport",
+  "latitude": 41.5868,
+  "longitude": -83.8078
+ },
+ "TPA": {
+  "name": "Tampa International Airport",
+  "latitude": 27.9755,
+  "longitude": -82.5332
+ },
+ "TRI": {
+  "name": "Tri-Cities Regional TN/VA Airport",
+  "latitude": 36.4752,
+  "longitude": -82.4074
+ },
+ "TSM": {
+  "name": "Taos Regional Airport",
+  "latitude": 36.45249,
+  "longitude": -105.67749
+ },
+ "TUL": {
+  "name": "Tulsa International Airport",
+  "latitude": 36.19708,
+  "longitude": -95.88622
+ },
+ "TUS": {
+  "name": "Tucson International Airport",
+  "latitude": 32.115,
+  "longitude": -110.93805
+ },
+ "TVC": {
+  "name": "Cherry Capital Airport",
+  "latitude": 44.7414,
+  "longitude": -85.5822
+ },
+ "TWF": {
+  "name": "Joslin Field Magic Valley Regional Airport",
+  "latitude": 42.4818,
+  "longitude": -114.488
+ },
+ "TYS": {
+  "name": "McGhee Tyson Airport",
+  "latitude": 35.811,
+  "longitude": -83.994
+ },
+ "VRB": {
+  "name": "Vero Beach Regional Airport",
+  "latitude": 27.6556,
+  "longitude": -80.4179
+ },
+ "WYS": {
+  "name": "Yellowstone Airport",
+  "latitude": 44.6884,
+  "longitude": -111.118
+ },
+ "XNA": {
+  "name": "Northwest Arkansas National Airport",
+  "latitude": 36.2819,
+  "longitude": -94.3068
+ },
+ "YBG": {
+  "name": "Saguenay-Bagotville Airport",
+  "latitude": 48.33012,
+  "longitude": -70.99201
+ },
+ "YBX": {
+  "name": "Lourdes-de-Blanc-Sablon Airport",
+  "latitude": 51.4436,
+  "longitude": -57.1853
+ },
+ "YCG": {
+  "name": "Castlegar/West Kootenay Regional Airport",
+  "latitude": 49.2964,
+  "longitude": -117.632
+ },
+ "YDF": {
+  "name": "Deer Lake Airport",
+  "latitude": 49.20816,
+  "longitude": -57.39615
+ },
+ "YEG": {
+  "name": "Edmonton International Airport",
+  "latitude": 53.3097,
+  "longitude": -113.58
+ },
+ "YGP": {
+  "name": "Michel-Pouliot Gaspé Airport",
+  "latitude": 48.77492,
+  "longitude": -64.48189
+ },
+ "YHM": {
+  "name": "John C. Munro Hamilton International Airport",
+  "latitude": 43.17131,
+  "longitude": -79.92942
+ },
+ "YHZ": {
+  "name": "Halifax / Stanfield International Airport",
+  "latitude": 44.8808,
+  "longitude": -63.5086
+ },
+ "YKA": {
+  "name": "Kamloops John Moose Fulton Field Regional Airport",
+  "latitude": 50.70304,
+  "longitude": -120.44864
+ },
+ "YKF": {
+  "name": "Region of Waterloo International Airport",
+  "latitude": 43.4608,
+  "longitude": -80.3786
+ },
+ "YLW": {
+  "name": "Kelowna International Airport",
+  "latitude": 49.9561,
+  "longitude": -119.378
+ },
+ "YOW": {
+  "name": "Ottawa Macdonald-Cartier International Airport",
+  "latitude": 45.3225,
+  "longitude": -75.6692
+ },
+ "YQB": {
+  "name": "Quebec Jean Lesage International Airport",
+  "latitude": 46.7911,
+  "longitude": -71.3933
+ },
+ "YQG": {
+  "name": "Windsor International Airport",
+  "latitude": 42.2756,
+  "longitude": -82.9556
+ },
+ "YQL": {
+  "name": "Lethbridge County Airport",
+  "latitude": 49.6303,
+  "longitude": -112.8
+ },
+ "YQM": {
+  "name": "Greater Moncton Roméo LeBlanc International Airport",
+  "latitude": 46.11319,
+  "longitude": -64.67719
+ },
+ "YQQ": {
+  "name": "Comox Valley International Airport / CFB Comox",
+  "latitude": 49.7108,
+  "longitude": -124.887
+ },
+ "YQR": {
+  "name": "Regina International Airport",
+  "latitude": 50.43194,
+  "longitude": -104.66091
+ },
+ "YQT": {
+  "name": "Thunder Bay International Airport",
+  "latitude": 48.3719,
+  "longitude": -89.3239
+ },
+ "YQY": {
+  "name": "Sydney / J.A. Douglas McCurdy Airport",
+  "latitude": 46.16107,
+  "longitude": -60.04976
+ },
+ "YSB": {
+  "name": "Sudbury Airport",
+  "latitude": 46.625,
+  "longitude": -80.7989
+ },
+ "YSJ": {
+  "name": "Saint John Airport",
+  "latitude": 45.3161,
+  "longitude": -65.8903
+ },
+ "YUL": {
+  "name": "Montreal / Pierre Elliott Trudeau International Airport",
+  "latitude": 45.46784,
+  "longitude": -73.74229
+ },
+ "YUY": {
+  "name": "Rouyn Noranda Airport",
+  "latitude": 48.2061,
+  "longitude": -78.8356
+ },
+ "YVR": {
+  "name": "Vancouver International Airport",
+  "latitude": 49.1939,
+  "longitude": -123.184
+ },
+ "YWG": {
+  "name": "Winnipeg / James Armstrong Richardson International Airport",
+  "latitude": 49.91,
+  "longitude": -97.2399
+ },
+ "YWL": {
+  "name": "Williams Lake Airport",
+  "latitude": 52.1831,
+  "longitude": -122.054
+ },
+ "YXE": {
+  "name": "Saskatoon John G. Diefenbaker International Airport",
+  "latitude": 52.17072,
+  "longitude": -106.70079
+ },
+ "YXH": {
+  "name": "Medicine Hat Regional Airport",
+  "latitude": 50.0189,
+  "longitude": -110.721
+ },
+ "YXS": {
+  "name": "Prince George (International) Airport",
+  "latitude": 53.88431,
+  "longitude": -122.66655
+ },
+ "YXU": {
+  "name": "London International Airport",
+  "latitude": 43.03285,
+  "longitude": -81.149
+ },
+ "YXX": {
+  "name": "Abbotsford International Airport",
+  "latitude": 49.0253,
+  "longitude": -122.361
+ },
+ "YXY": {
+  "name": "Whitehorse / Erik Nielsen International Airport",
+  "latitude": 60.70853,
+  "longitude": -135.06571
+ },
+ "YYB": {
+  "name": "North Bay Jack Garland Airport",
+  "latitude": 46.3636,
+  "longitude": -79.4228
+ },
+ "YYC": {
+  "name": "Calgary International Airport",
+  "latitude": 51.11882,
+  "longitude": -114.00993
+ },
+ "YYJ": {
+  "name": "Victoria International Airport",
+  "latitude": 48.6472,
+  "longitude": -123.42779
+ },
+ "YYQ": {
+  "name": "Churchill Airport",
+  "latitude": 58.7392,
+  "longitude": -94.065
+ },
+ "YYT": {
+  "name": "St. John's International Airport",
+  "latitude": 47.6186,
+  "longitude": -52.7519
+ },
+ "YYY": {
+  "name": "Mont Joli Airport",
+  "latitude": 48.6086,
+  "longitude": -68.2081
+ },
+ "YYZ": {
+  "name": "Toronto Pearson International Airport",
+  "latitude": 43.67594,
+  "longitude": -79.62942
+ }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+{#- The one layout: the band (logo, wordmark, the four tabs, About, the light/dark switch), the page, and
+    the footer with the data credits. Each page fills "title" and "main". A page with a map sets uses_map, which loads
+    MapLibre and map.js deferred so the page draws before the map library arrives (its map call waits for
+    DOMContentLoaded), and fills "scripts". forms.js filters the pickers and warns before leaving unsaved changes;
+    place.js animates every open and close and keeps the reader's place. After a change, the line saying what happened
+    and where it shows opens the page (changes.html change_line). #}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{% endblock %} · Big Bird</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="{{ url_for('static', filename='logo/favicon.ico') }}" sizes="32x32">
+<link rel="icon" href="{{ url_for('static', filename='logo/favicon.svg') }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ url_for('static', filename='logo/apple-touch-icon.png') }}">
+<link rel="manifest" href="{{ url_for('static', filename='site.webmanifest') }}">
+{% block head %}{% endblock %}
+{% if uses_map %}<link rel="stylesheet" href="{{ url_for('static', filename='maplibre/maplibre-gl.css') }}">{% endif %}
+<link rel="preload" href="{{ url_for('static', filename='fonts/atkinson-next-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ url_for('static', filename='fonts/national-park-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="{{ url_for('static', filename='theme.js') }}"></script>
+</head><body>
+<header class="band"><div class="band-inner"><a class="wordmark" href="{{ url_for('home') }}"><img src="{{ url_for('static', filename='logo/logo-white.svg') }}" width="40" height="40" alt="">Big Bird</a>
+<nav aria-label="Main">{% for name, title in pages %}<a href="{{ url_for(name) }}"{% if page == name %} aria-current="page"{% endif %}>{{ title }}</a>{% endfor %}</nav>
+<a class="about-link" href="{{ url_for('about') }}"{% if page == "about" %} aria-current="page"{% endif %}>About</a>
+<button class="theme" type="button" onclick="toggleTheme()" aria-label="Switch between light and dark"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.6" y1="4.6" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.4" y2="19.4"/><line x1="4.6" y1="19.4" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.4" y2="4.6"/></g></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button></div></header>
+<main>
+{% import "changes.html" as change_parts with context %}{{ change_parts.change_line(change_note) }}
+{% block main %}{% endblock %}
+</main>
+<footer><p class="note">Data: eBird Basic Dataset, Cornell Lab of Ornithology · Travel times: openrouteservice.org by HeiGIT · Map: OpenFreeMap, © OpenMapTiles, © OpenStreetMap contributors</p></footer>
+<div class="save-bar" aria-hidden="true" data-unsaved="{{ w.unsaved_changes() }}"><div class="save-bar-inner"><span>{{ w.unsaved_changes() }}</span><div class="save-bar-buttons"><button type="button" class="btn quiet" data-discard>{{ w.discard() }}</button><button type="button" class="btn" data-save>{{ w.save_changes() }}</button></div></div></div>
+<script src="{{ url_for('static', filename='forms.js') }}"></script>
+<script src="{{ url_for('static', filename='place.js') }}"></script>
+{% if uses_map %}<script defer src="{{ url_for('static', filename='maplibre/maplibre-gl.js') }}"></script>
+<script defer src="{{ url_for('static', filename='map.js') }}"></script>
+{% endif %}{% block scripts %}{% endblock %}
+</body></html>

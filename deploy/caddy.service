@@ -1,0 +1,15 @@
+# The https proxy in front of the staff site (deploy/Caddyfile)
+[Unit]
+Description=Caddy, the staff site's https proxy
+After=network-online.target
+
+[Service]
+EnvironmentFile=/etc/bigbird-staff.env
+ExecStart=/usr/local/bin/caddy run --config /srv/bigbird/deploy/Caddyfile --adapter caddyfile
+Restart=always
+RestartSec=5
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+Environment=XDG_DATA_HOME=/var/lib/caddy
+
+[Install]
+WantedBy=multi-user.target
