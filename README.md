@@ -37,37 +37,9 @@ python3.13 -m venv .venv
 
 Below, `python` means `.venv/bin/python`.
 
-## Reproducing the report
+## Running experiments
 
-Every figure and table is drawn from the saved results in `report/results/`, with no simulation and no eBird data:
-`python -m figures.make_all` writes them to `report/figures/` (`figure1.pdf`–`figure5.pdf`, the appendix figures in
-`report/figures/appendix_figures/`). Each script also runs on its own, e.g. `python -m figures.figure4 --out /tmp/figures`.
-
-| Report | Script | Drawn from (`report/results/`) | Made by |
-|---|---|---|---|
-| Fig. 1 | `figures/figure1.py` | `continental_runs/aba_car_plane_30000_final_v7/years.json` (the median year) | `experiments.run_continental` |
-| Fig. 2 | `figures/figure2.py` | (a diagram) | |
-| Fig. 3 | `figures/figure3.py` | `flyways/flyways.json` | `figure3.py --model data/continental/aba_2016_2024` |
-| Fig. 4 | `figures/figure4.py` | `64years_400budget`, `64years_unlimitedbudget`, `64years_budget_sweep`, `mcts/mcts8_64years_*` | `experiments.run compare` and `budgets` |
-| Fig. 5 | `figures/figure5.py` | `continental_runs/*_final_v7/years.json`, `continental/budget.json`, `continental/modes.json` | `experiments.run_continental`, `experiments.continental_report` |
-| Fig. C1 | `figures/appendix_trust.py` | `detection_reliability/figures.json`; panel (b) from the replay runs | held-out checklists, `experiments.run replay` |
-| Fig. C2 | `figures/appendix_calibration.py` | `continental_runs/*_final_v7_home_area/years.json` | `experiments.run_continental` |
-| Fig. C3 | `figures/appendix_mixture.py` | `rare_bird_persistence/` | `figures/appendix_mixture.py --tables` |
-| Fig. E1 | `figures/appendix_real_lists.py` | `continental/real_year_lists.json`, the continental runs | `experiments.real_year_lists` |
-| Table D1 | `figures/table_d1.py` | `64years_*{2outings,2stops,1stop,alerts}/paired_differences.csv` | `experiments.run compare` |
-
-Each run folder keeps the exact command it was run with in `run_settings.json`. Those commands use the project's earlier
-module names: `research.experiments.*` is today's `experiments.*`, `research.build.*` is `pipeline.*`, and
-`research/profiles/` and `data/experiment_profiles/` are `experiments/profiles/` and `experiments/profiles/regional_variants/`.
-
-Two notes on the figures. Fig. 3's maps show each 0.5° cell's mean detection probability, not individual hotspots, so
-that no hotspot-level eBird values are published. Fig. C1(b)'s four ratios are constants in `appendix_trust.py`, copied
-from the replay runs' `replay_found_over_expected.csv`. Those runs aren't saved here.
-
-### Running the experiments again
-
-The experiments need the tables built from the eBird Basic Dataset (next section). The regional runs, e.g. Fig. 4's
-$400 comparison:
+The experiments need the tables built from the eBird Basic Dataset (next section). The regional runs:
 
 ```bash
 P=data/tables/bay_area_2016_2024; W=data/tables/bay_area_2025
@@ -81,7 +53,7 @@ python -m experiments.run budgets --tables $P --world-tables $W --alerts \
     --profile experiments/profiles/stanford_car_budget.json --years 64 --workers 8 --out report/results/64years_budget_sweep
 ```
 
-The continental runs (8 years each; several hours per planner on 8 cores):
+The continental runs (8 years each):
 
 ```bash
 python -m experiments.run_continental --model data/continental/aba_2016_2024 --world data/continental/aba_2025 \
@@ -96,40 +68,32 @@ python -m experiments.real_year_lists --help       # real eBird ABA year lists (
 
 All of Big Bird's detection probabilities and rare-bird alerts come from the
 [eBird Basic Dataset](https://science.ebird.org/en/use-ebird-data/download-ebird-data-products) (EBD) of the Cornell Lab
-of Ornithology. eBird's terms let us use the EBD but not redistribute it. Our tables are close to a copy of it: each
-entry is the share of one hotspot's checklists in one week that report a species. So this repository has the code that
-builds the tables, but not the tables. The figures don't need them, since `report/results/` holds everything they are
-drawn from. The experiments and the website do. To build the tables yourself, take these three steps.
+of Ornithology. eBird's terms let us use the EBD but not redistribute it. To build the tables yourself, take these three steps.
 
 ### 1. Download the EBD
 
-Request access on eBird's [download page](https://ebird.org/data/download). You need an eBird account and a short
-description of what the data is for. Once you are approved, download these files, each with its sampling event data
-(every checklist, including those that report nothing):
+Request access on eBird's [download page](https://ebird.org/data/download). Download these files, each with its sampling event data:
 
 | For | Download | Our files |
 |---|---|---|
 | The Bay Area | A custom download of California (US-CA), January 2016 to December 2025 | `ebd_US-CA_201601_202512_smp_relSep-2026` |
 | The continent | The United States and Canada files, and a custom download of St. Pierre and Miquelon (PM), which the ABA Area also includes | `ebd_US_smp_relOct-2026`, `ebd_CA_smp_relOct-2026`, `ebd_PM_201601_202512_smp_relOct-2026` |
 
-Put them in `data/raw/`. Zip and tar files can stay packed. eBird corrects old records between monthly releases, so
-tables built from a later release will differ slightly from ours. The builders read the release from each file's name and
-refuse to mix two.
+Put them in `data/raw/`. Zip and tar files can remain compacted. Note that tables built from a later release will differ slightly from ours. 
 
 ### 2. Download the ABA Checklist
 
 The continental model counts only species on the American Birding Association's
 [ABA Checklist](https://www.aba.org/aba-checklist/), and treats species of ABA code 3 and above as rare birds, reached
-only through alerts. The checklist belongs to the ABA, so it isn't in this repository either. Download its CSV (version
-8.19), unzip it into `data/raw/aba_checklist_8.19/`, and turn it into the codes the builder reads:
+only through alerts. Download its CSV (version
+8.19), unzip it into `data/raw/aba_checklist_8.19/`, and turn it into the format required for our code:
 
 ```bash
 python -m pipeline.aba_codes data/raw/aba_checklist_8.19/ABA_Checklist-8.19.csv --out data/raw/aba_codes.csv
 ```
 
-eBird and the ABA name a few species differently; `pipeline/aba_codes.py` describes how `--species-names` matches
-them. The website also orders the year list by the checklist. Without it, species are listed alphabetically within each
-family.
+Note that eBird and the ABA name a few species differently; `pipeline/aba_codes.py` describes how `--species-names` matches
+them.
 
 ### 3. Build the tables
 
@@ -142,7 +106,7 @@ python -m pipeline.build_tables $R.txt.zip ${R}_sampling.txt data/tables/bay_are
 python -m pipeline.build_tables $R.txt.zip ${R}_sampling.txt data/tables/bay_area_2016_2025 --first-year 2016 --last-year 2025 \
     --hotspots-from data/tables/bay_area_2016_2024/hotspots.csv
 
-# The continent. First, once, cut each observations file down to the columns and years the builder reads
+# The continent. First, cut each observations file down to the columns and years the builder reads
 # (the US file is about 140 GB gzipped).
 for c in US CA; do
     python -m pipeline.slim_ebd data/raw/ebd_${c}_smp_relOct-2026.tar --out data/raw/slim/ebd_${c}_2016_2025_slim_relOct-2026.txt.gz
@@ -150,7 +114,7 @@ done
 python -m pipeline.slim_ebd data/raw/ebd_PM_201601_202512_smp_relOct-2026.zip \
     --out data/raw/slim/ebd_PM_2016_2025_slim_relOct-2026.txt.gz
 
-# Then one folder per span of years, each with a tables folder per hub (about 2.5 hours each on a 48 GB machine):
+# Then one folder per span of years, each with a tables folder per hub:
 # aba_2016_2024 is the planner's model, aba_2025 the held-out world, and aba_2016_2025 the website's.
 python -m pipeline.build_hub_tables --sampling data/raw/ebd_*_smp_relOct-2026.* --observations data/raw/slim/*.txt.gz \
     --aba-codes data/raw/aba_codes.csv --aba-countable-only --out data/continental/aba_2016_2024 --first-year 2016 --last-year 2024
@@ -166,8 +130,7 @@ python -m pipeline.fetch_travel_times --tables data/tables/bay_area_2016_2024
 
 The price inputs are public, so they are in the repository: BTS DB1B fare pairs (`data/flights/`), EIA and
 Statistics Canada gas prices (`data/gas/`, `data/raw/gas/`), and GSA and DTMO lodging rates (`data/raw/lodging/`).
-`pipeline/build_prices.py` turns them into `bigbird/continental/prices/`
-([sources](bigbird/continental/prices/README.md)).
+`pipeline/build_prices.py` turns them into `bigbird/continental/prices/`.
 
 ## The website
 
@@ -176,7 +139,7 @@ With the tables in `data/tables/bay_area_2016_2025` and `data/continental/aba_20
 ```bash
 python -m bigbird.website                    # then open http://127.0.0.1:8000
 python -m bigbird.website --date 2025-11-10  # pretend today is that day
-python -m bigbird.website.demo --moment january    # the demo birder on Jan 5 (also trip-week, on-trip, seattle)
+python -m bigbird.website.demo --moment january    # the demo birder on Jan 5 (other demo moments are trip-week, on-trip, seattle)
 ```
 
 Set up a home, a budget and a year list, or try the demo birder. Four tabs:
@@ -186,34 +149,17 @@ Set up a home, a budget and a year list, or try the demo birder. Four tabs:
 - **Alerts:** rare birds reported near you, each with the chance it is still there and whether to chase it.
 - **My Setup:** home, travel, money, and the calendar of free and busy days.
 
-The setup is saved in `data/my_setup.json`. The map tiles come from OpenFreeMap; everything else runs offline. The
-course staff have a hosted copy of the demo (`deploy/README.md`).
+The setup is saved in `data/my_setup.json`. The map tiles come from OpenFreeMap; everything else runs offline!
 
 ## Tests
 
 ```bash
 python -m pytest -m "not slow"     # unit tests on a toy world (bigbird/tests) and the pipeline's own tests
-python -m pytest                   # everything; tests needing the eBird tables or a browser skip without them
+python -m pytest                   # everything!
 python -m playwright install chromium webkit   # once, for the browser tests
 ruff format --check . && ruff check .
 ```
 
-## Future work
-
-The report's own future work (pelagic trips, vagrant forecasts, a World Big Year) is in its Sec. 6. In the code:
-- On Year, a home-only birder's page reloads itself every 15 s while the trips preview is worked out. That moves the
-  page under the reader, so one browser layout case is skipped (`tests/test_website_layout.py`). A small script that
-  updates that one line in place would fix it.
-- Year's weeks are fixed 7-day blocks from Jan 1, not calendar weeks.
-- Home areas beyond the eight supported ones (`bigbird/website/home_areas.py`) each need their own tables.
-
 ## Data and licenses
 
-The code is under the MIT License (`LICENSE`). The data it uses keeps its own terms.
-
-eBird data: Cornell Lab of Ornithology, eBird Basic Dataset, used under the
-[eBird Terms of Use](https://www.birds.cornell.edu/home/ebird-data-access-terms-of-use/) for noncommercial academic
-work. Road times: [openrouteservice](https://openrouteservice.org/) by HeiGIT, from OpenStreetMap data (ODbL). Prices:
-BTS DB1B, EIA, Statistics Canada, GSA and DTMO (public). The website bundles MapLibre GL JS
-(`bigbird/website/static/maplibre/LICENSE.txt`) and the Atkinson Hyperlegible Next and National Park fonts (SIL Open
-Font License, `bigbird/website/static/fonts/`).
+The code is under the MIT License (`LICENSE`).
